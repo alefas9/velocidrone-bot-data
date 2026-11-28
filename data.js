@@ -9,13 +9,22 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-28T21:05:02+00:00",
+  "generated_at": "2026-11-28T21:10:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
   "rounds_completed": 8,
   "track_display": "Sim Rush Week 9",
-  "current_leaderboard": {},
+  "current_leaderboard": {
+    "5inch": [
+      {
+        "pilot": "tomahok",
+        "time": 173.783,
+        "quad": "Five33 Switchback",
+        "pilot_id": "tomahok"
+      }
+    ]
+  },
   "season_standings": {
     "5inch": [
       {
@@ -1068,7 +1077,20 @@ const FALLBACK = {
     }
   },
   "insights": {
-    "pilots": [],
+    "pilots": [
+      {
+        "pilot": "tomahok",
+        "class": "5inch",
+        "pos": 1,
+        "time": 173.783,
+        "first_time": 173.783,
+        "prev_time": null,
+        "improvements": 0,
+        "user_id": 17641,
+        "pos_24h": null,
+        "pos_change_24h": null
+      }
+    ],
     "hours_at_top": {},
     "race_to_top": []
   },
@@ -3311,7 +3333,17 @@ const FALLBACK = {
     }
   },
   "pilot_of_the_week": null,
-  "hot_battles": [],
+  "hot_battles": [
+    {
+      "leader": "Liapos",
+      "chaser": "dimbazus",
+      "gap": 1.319,
+      "days": 0,
+      "class": "5inch",
+      "opened": true,
+      "was_gap": 1.319
+    }
+  ],
   "track_reveal": {
     "track": "SimRushWeek9",
     "track_id": 41319,
@@ -4236,7 +4268,18 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek8"
       },
-      "current_week": null,
+      "current_week": {
+        "track": "SimRushWeek9",
+        "class": "5inch",
+        "current_position": 1,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 173.783,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 173.783
+      },
       "stats": {
         "pbs": 41,
         "tracks_improved": 8,

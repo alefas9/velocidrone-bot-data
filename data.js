@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T14:30:03+00:00",
+  "generated_at": "2026-11-29T14:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -25,7 +25,7 @@ const FALLBACK = {
       },
       {
         "pilot": "tomahok",
-        "time": 173.783,
+        "time": 166.95,
         "quad": "Five33 Switchback",
         "pilot_id": "tomahok"
       },
@@ -1106,10 +1106,10 @@ const FALLBACK = {
         "pilot": "tomahok",
         "class": "5inch",
         "pos": 2,
-        "time": 173.783,
+        "time": 166.95,
         "first_time": 173.783,
-        "prev_time": null,
-        "improvements": 0,
+        "prev_time": 173.783,
+        "improvements": 1,
         "user_id": 17641,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1128,7 +1128,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 1.83
+      "DedalosFPV": 1.92
     },
     "race_to_top": [
       {
@@ -1138,6 +1138,10 @@ const FALLBACK = {
       {
         "pilot": "dimbazus",
         "improvements": 3
+      },
+      {
+        "pilot": "tomahok",
+        "improvements": 1
       }
     ]
   },
@@ -1201,6 +1205,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "tomahok",
+      "track": "SimRushWeek9",
+      "time": 166.95,
+      "delta": 6.833,
+      "date": "2026-11-29T16:30:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3293,13 +3304,6 @@ const FALLBACK = {
       "time": 214.556,
       "delta": 4.065,
       "date": "2026-10-27T00:00:00+02:00"
-    },
-    {
-      "pilot": "dimbazus",
-      "track": "SimRushWeek-4",
-      "time": 138.769,
-      "delta": 4.617,
-      "date": "2026-10-27T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3329,8 +3333,8 @@ const FALLBACK = {
       "best_improvement_pct": 11.76
     },
     "tomahok": {
-      "pbs": 41,
-      "tracks_improved": 8,
+      "pbs": 42,
+      "tracks_improved": 9,
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
@@ -3432,31 +3436,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-26T16:20:02+00:00",
-      "text": "[5inch] «SimRushWeek8»\n🧹 Η νοικοκυρά θα ζήλευε: ο **Agorastos** σκούπισε το ρεκόρ του με 214.951s!\nΗ πόρτα του #1 είναι ανοιχτή... 🚪",
-      "tag": "announcement",
-      "id": "rd-e74007a14b",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek8",
-      "class": "5inch",
-      "week": 8,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 214.951
-      },
-      "created_at": "2026-11-26T16:20:02+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-26T16:25:05+00:00",
       "text": "[5inch] «SimRushWeek8»\n🍳 Τηγάνισμα χρόνων συνεχίζεται: **Agorastos** -> 208.721s!",
@@ -3896,6 +3875,31 @@ const FALLBACK = {
         "position": 1
       },
       "created_at": "2026-11-29T13:45:05+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-29T14:30:05+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🌡️ Η θερμοκρασία ανέβηκε: ο **tomahok** έκαψε χρόνο — έμειναν 166.950s! 🔥",
+      "tag": "announcement",
+      "id": "rd-7eab1528f7",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "tomahok"
+      ],
+      "pilot_ids": [
+        "tomahok"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 166.95
+      },
+      "created_at": "2026-11-29T14:30:05+00:00",
       "expires_at": null
     }
   ],
@@ -4381,14 +4385,14 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 173.783,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 166.95,
+        "previous_best_time": 173.783,
+        "time_improvement": 6.833,
         "first_time": 173.783
       },
       "stats": {
-        "pbs": 41,
-        "tracks_improved": 8,
+        "pbs": 42,
+        "tracks_improved": 9,
         "best_improvement_pct": 33.6
       }
     },

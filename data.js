@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T12:10:03+00:00",
+  "generated_at": "2026-11-29T12:15:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -25,7 +25,7 @@ const FALLBACK = {
       },
       {
         "pilot": "DedalosFPV",
-        "time": 251.505,
+        "time": 174.679,
         "quad": "Bahamut",
         "pilot_id": "dedalosfpv"
       }
@@ -1100,10 +1100,10 @@ const FALLBACK = {
         "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 2,
-        "time": 251.505,
+        "time": 174.679,
         "first_time": 251.505,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 251.505,
+        "improvements": 2,
         "user_id": 387184,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1113,7 +1113,7 @@ const FALLBACK = {
     "race_to_top": [
       {
         "pilot": "DedalosFPV",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1177,6 +1177,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek9",
+      "time": 174.679,
+      "delta": 76.826,
+      "date": "2026-11-29T14:10:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3269,13 +3276,6 @@ const FALLBACK = {
       "time": 82.198,
       "delta": 1.989,
       "date": "2026-10-26T00:00:00+02:00"
-    },
-    {
-      "pilot": "ZOUP",
-      "track": "SimRushWeek-4",
-      "time": 82.191,
-      "delta": 0.007,
-      "date": "2026-10-26T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3310,7 +3310,7 @@ const FALLBACK = {
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 80,
+      "pbs": 81,
       "tracks_improved": 10,
       "best_improvement_pct": 34.45
     },
@@ -3358,6 +3358,14 @@ const FALLBACK = {
   "pilot_of_the_week": null,
   "hot_battles": [
     {
+      "leader": "tomahok",
+      "chaser": "DedalosFPV",
+      "gap": 0.896,
+      "days": 7,
+      "class": "5inch",
+      "opened": false
+    },
+    {
       "leader": "Liapos",
       "chaser": "dimbazus",
       "gap": 1.319,
@@ -3385,31 +3393,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-25T18:10:04+00:00",
-      "text": "[5inch] «SimRushWeek8»\n🏹 Τοξεία σε κίνηση: ο **DedalosFPV** κάρφωσε το κέντρο με 125.666s! 🎯\nΗ πόρτα του #1 είναι ανοιχτή... 🚪",
-      "tag": "announcement",
-      "id": "rd-2f19984eb8",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek8",
-      "class": "5inch",
-      "week": 8,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 125.666
-      },
-      "created_at": "2026-11-25T18:10:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-25T18:20:09+00:00",
       "text": "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «**DedalosFPV** ΣΥΝΤΡΙΒΕΙ ΤΟ ΡΕΚΟΡ» — 125.230s με κεφαλαία! 📰\nΡίξε άλλη μια μπαταρία! 🔋",
@@ -3833,6 +3816,31 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T12:05:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T12:10:03+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🏗️ Ο **DedalosFPV** χτίζει: 174.679s - το επόμενο τούβλο πότε;\nΗ πρέσσα σε περιμένει! 📶",
+      "tag": "announcement",
+      "id": "rd-95b3a2d34d",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 174.679
+      },
+      "created_at": "2026-11-29T12:10:03+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4065,13 +4073,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 251.505,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 174.679,
+        "previous_best_time": 251.505,
+        "time_improvement": 76.826,
         "first_time": 251.505
       },
       "stats": {
-        "pbs": 80,
+        "pbs": 81,
         "tracks_improved": 10,
         "best_improvement_pct": 34.45
       }

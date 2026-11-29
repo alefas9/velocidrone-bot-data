@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T20:30:11+00:00",
+  "generated_at": "2026-11-29T20:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -37,7 +37,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "time": 181.39,
+        "time": 179.274,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
       },
@@ -1142,10 +1142,10 @@ const FALLBACK = {
         "pilot": "dimbazus",
         "class": "5inch",
         "pos": 4,
-        "time": 181.39,
+        "time": 179.274,
         "first_time": 313.725,
-        "prev_time": 199.883,
-        "improvements": 6,
+        "prev_time": 181.39,
+        "improvements": 7,
         "user_id": 309918,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1164,7 +1164,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 7.84
+      "DedalosFPV": 7.92
     },
     "race_to_top": [
       {
@@ -1173,7 +1173,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "improvements": 6
+        "improvements": 7
       },
       {
         "pilot": "tomahok",
@@ -1249,6 +1249,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek9",
+      "time": 179.274,
+      "delta": 2.116,
+      "date": "2026-11-29T22:30:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3341,13 +3348,6 @@ const FALLBACK = {
       "time": 81.201,
       "delta": null,
       "date": "2026-10-31T00:00:00+02:00"
-    },
-    {
-      "pilot": "Bakarim",
-      "track": "SimRush-Week5",
-      "time": 145.299,
-      "delta": null,
-      "date": "2026-10-31T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3357,7 +3357,7 @@ const FALLBACK = {
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 95,
+      "pbs": 96,
       "tracks_improved": 10,
       "best_improvement_pct": 18.16
     },
@@ -3471,32 +3471,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T14:45:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\nΑΠΙΣΤΕΥΤΟ το πράγμα: **DedalosFPV** με 139.000s! Τι έγινε ρε παιδιά; 🤯",
-      "tag": "announcement",
-      "id": "rd-9e4f8fce9f",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 139.0,
-        "position": 1
-      },
-      "created_at": "2026-11-29T14:45:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T14:50:03+00:00",
       "text": "[5inch] «SimRushWeek9»\n🪛 Το ρεκόρ το πήρε με το στανιό ο **tomahok**: 157.242s - δεν ξαναγίνεται αυτό!\nΟ χάρτης φωνάζει το όνομά σου! 🗣️",
@@ -3977,6 +3951,31 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T20:10:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T20:30:22+00:00",
+      "text": "[5inch] «SimRushWeek9»\n⛏️ Ο **dimbazus** σκάβει χρόνο: 179.274s στην «SimRushWeek9» - θα σταματήσει;",
+      "tag": "announcement",
+      "id": "rd-c54259ef7b",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 179.274
+      },
+      "created_at": "2026-11-29T20:30:22+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4268,13 +4267,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 181.39,
-        "previous_best_time": 199.883,
-        "time_improvement": 18.493,
+        "best_time": 179.274,
+        "previous_best_time": 181.39,
+        "time_improvement": 2.116,
         "first_time": 313.725
       },
       "stats": {
-        "pbs": 95,
+        "pbs": 96,
         "tracks_improved": 10,
         "best_improvement_pct": 18.16
       }
@@ -4621,7 +4620,7 @@ const FALLBACK = {
           {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",
-            "value": 95
+            "value": 96
           }
         ]
       },

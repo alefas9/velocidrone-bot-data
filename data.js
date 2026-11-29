@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T12:30:02+00:00",
+  "generated_at": "2026-11-29T12:35:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -31,7 +31,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "time": 313.725,
+        "time": 256.76,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
       }
@@ -1118,10 +1118,10 @@ const FALLBACK = {
         "pilot": "dimbazus",
         "class": "5inch",
         "pos": 3,
-        "time": 313.725,
+        "time": 256.76,
         "first_time": 313.725,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 313.725,
+        "improvements": 2,
         "user_id": 309918,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1135,7 +1135,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1199,6 +1199,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek9",
+      "time": 256.76,
+      "delta": 56.965,
+      "date": "2026-11-29T14:30:01+02:00"
+    },
     {
       "pilot": "dimbazus",
       "track": "SimRushWeek9",
@@ -3291,13 +3298,6 @@ const FALLBACK = {
       "time": 116.869,
       "delta": 3.152,
       "date": "2026-10-26T00:00:00+02:00"
-    },
-    {
-      "pilot": "ZOUP",
-      "track": "SimRushWeek-4",
-      "time": 84.187,
-      "delta": 1.14,
-      "date": "2026-10-26T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3307,9 +3307,9 @@ const FALLBACK = {
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 90,
+      "pbs": 91,
       "tracks_improved": 10,
-      "best_improvement_pct": 17.57
+      "best_improvement_pct": 18.16
     },
     "TettixPro": {
       "pbs": 34,
@@ -3415,25 +3415,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-25T20:00:02+00:00",
-      "text": "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek8»\n🥇 **TettixPro**  118.917s\n🥈 **DedalosFPV**  125.230s  (+6.313s)\n🥉 **Cbeikos**  143.016s  (+24.099s)\n**4.** **dimbazus**  184.423s  (+65.506s)\n**5.** **Liapos**  189.346s  (+70.429s)\n**6.** **tomahok**  190.021s  (+71.104s)\n**7.** **fpvchucky**  344.457s  (+225.540s)\n\n📈 **Εβδομαδιαία στατιστικά:** 77 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (77).",
-      "tag": "announcement",
-      "id": "rd-3a29c339bd",
-      "event_type": "WEEK_RECAP",
-      "category": "championship",
-      "priority": "high",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": "SimRushWeek8",
-      "class": null,
-      "week": 8,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-11-25T20:00:02+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-25T20:00:03+00:00",
       "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **126** πόντοι\n🥈 TettixPro — **109** πόντοι\n🥉 DedalosFPV — **104** πόντοι\n**4.** Exo_FPV — **86** πόντοι\n**5.** Cbeikos — **65** πόντοι\n**6.** tomahok — **58** πόντοι\n**7.** dimbazus — **40** πόντοι\n**8.** anthunder — **36** πόντοι\n**9.** Liapos — **34** πόντοι\n**10.** Agorastos — **34** πόντοι",
@@ -3863,6 +3844,31 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T12:25:12+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T12:30:05+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🧲 Μαγνήτης ρεκόρ ο **dimbazus**: 256.760s στην «SimRushWeek9» - τραβάει τα δευτερόλεπτα!",
+      "tag": "announcement",
+      "id": "rd-a768bde017",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 256.76
+      },
+      "created_at": "2026-11-29T12:30:05+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4132,15 +4138,15 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 313.725,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 256.76,
+        "previous_best_time": 313.725,
+        "time_improvement": 56.965,
         "first_time": 313.725
       },
       "stats": {
-        "pbs": 90,
+        "pbs": 91,
         "tracks_improved": 10,
-        "best_improvement_pct": 17.57
+        "best_improvement_pct": 18.16
       }
     },
     "exo-fpv": {
@@ -4485,7 +4491,7 @@ const FALLBACK = {
           {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",
-            "value": 90
+            "value": 91
           }
         ]
       },

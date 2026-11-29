@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T14:45:03+00:00",
+  "generated_at": "2026-11-29T14:50:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "DedalosFPV",
-        "time": 147.329,
+        "time": 139.0,
         "quad": "Bahamut",
         "pilot_id": "dedalosfpv"
       },
@@ -1094,10 +1094,10 @@ const FALLBACK = {
         "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 1,
-        "time": 147.329,
+        "time": 139.0,
         "first_time": 251.505,
-        "prev_time": 151.987,
-        "improvements": 6,
+        "prev_time": 147.329,
+        "improvements": 7,
         "user_id": 387184,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1128,12 +1128,12 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 2.08
+      "DedalosFPV": 2.17
     },
     "race_to_top": [
       {
         "pilot": "DedalosFPV",
-        "improvements": 6
+        "improvements": 7
       },
       {
         "pilot": "dimbazus",
@@ -1205,6 +1205,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek9",
+      "time": 139.0,
+      "delta": 8.329,
+      "date": "2026-11-29T16:45:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3297,13 +3304,6 @@ const FALLBACK = {
       "time": 314.214,
       "delta": 4.721,
       "date": "2026-10-28T00:00:00+02:00"
-    },
-    {
-      "pilot": "Torque72",
-      "track": "SimRushWeek-4",
-      "time": 239.327,
-      "delta": 0.159,
-      "date": "2026-10-27T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3338,7 +3338,7 @@ const FALLBACK = {
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 85,
+      "pbs": 86,
       "tracks_improved": 10,
       "best_improvement_pct": 34.45
     },
@@ -3387,10 +3387,10 @@ const FALLBACK = {
     "pilot": "DedalosFPV",
     "track": "SimRushWeek9",
     "first_time": 251.505,
-    "best_time": 147.329,
-    "improvement_pct": 41.42,
+    "best_time": 139.0,
+    "improvement_pct": 44.73,
     "position": 1,
-    "pb_events": 6,
+    "pb_events": 7,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -4132,13 +4132,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 147.329,
-        "previous_best_time": 151.987,
-        "time_improvement": 4.658,
+        "best_time": 139.0,
+        "previous_best_time": 147.329,
+        "time_improvement": 8.329,
         "first_time": 251.505
       },
       "stats": {
-        "pbs": 85,
+        "pbs": 86,
         "tracks_improved": 10,
         "best_improvement_pct": 34.45
       }

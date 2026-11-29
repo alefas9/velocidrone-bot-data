@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T20:10:03+00:00",
+  "generated_at": "2026-11-29T20:15:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "DedalosFPV",
-        "time": 120.955,
+        "time": 116.492,
         "quad": "Bahamut",
         "pilot_id": "dedalosfpv"
       },
@@ -1106,10 +1106,10 @@ const FALLBACK = {
         "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 1,
-        "time": 120.955,
+        "time": 116.492,
         "first_time": 251.505,
-        "prev_time": 126.318,
-        "improvements": 12,
+        "prev_time": 120.955,
+        "improvements": 13,
         "user_id": 387184,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1164,12 +1164,12 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 7.5
+      "DedalosFPV": 7.58
     },
     "race_to_top": [
       {
         "pilot": "DedalosFPV",
-        "improvements": 12
+        "improvements": 13
       },
       {
         "pilot": "dimbazus",
@@ -1249,6 +1249,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek9",
+      "time": 116.492,
+      "delta": 4.463,
+      "date": "2026-11-29T22:10:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3341,13 +3348,6 @@ const FALLBACK = {
       "time": 145.299,
       "delta": null,
       "date": "2026-10-31T00:00:00+02:00"
-    },
-    {
-      "pilot": "TettixPro",
-      "track": "SimRush-Week5",
-      "time": 52.864,
-      "delta": null,
-      "date": "2026-10-31T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3382,7 +3382,7 @@ const FALLBACK = {
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 91,
+      "pbs": 92,
       "tracks_improved": 10,
       "best_improvement_pct": 34.45
     },
@@ -3431,10 +3431,10 @@ const FALLBACK = {
     "pilot": "DedalosFPV",
     "track": "SimRushWeek9",
     "first_time": 251.505,
-    "best_time": 120.955,
-    "improvement_pct": 51.91,
+    "best_time": 116.492,
+    "improvement_pct": 53.68,
     "position": 1,
-    "pb_events": 12,
+    "pb_events": 13,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3471,31 +3471,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T14:40:09+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🧤 Με τα γάντια πιάστηκε: ο **tomahok** έκανε 165.495s — καθαρή δουλειά! 🫧",
-      "tag": "announcement",
-      "id": "rd-c718fb687d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 165.495
-      },
-      "created_at": "2026-11-29T14:40:09+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T14:45:03+00:00",
       "text": "[5inch] «SimRushWeek9»\nΑΠΙΣΤΕΥΤΟ το πράγμα: **DedalosFPV** με 139.000s! Τι έγινε ρε παιδιά; 🤯",
@@ -3976,6 +3951,32 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T19:50:05+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T20:10:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🥊 Νοκ-άουτ στο πρώτο ριπ: **DedalosFPV** - 116.492s! Ο αντίπαλος μετράει αστέρια! 💫\nΗ πίστα ρωτάει για σένα! 📞",
+      "tag": "announcement",
+      "id": "rd-d9577f2d04",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 116.492,
+        "position": 1
+      },
+      "created_at": "2026-11-29T20:10:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4230,13 +4231,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 120.955,
-        "previous_best_time": 126.318,
-        "time_improvement": 5.363,
+        "best_time": 116.492,
+        "previous_best_time": 120.955,
+        "time_improvement": 4.463,
         "first_time": 251.505
       },
       "stats": {
-        "pbs": 91,
+        "pbs": 92,
         "tracks_improved": 10,
         "best_improvement_pct": 34.45
       }

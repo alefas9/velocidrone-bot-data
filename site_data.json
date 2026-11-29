@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T19:35:03+00:00",
+  "generated_at": "2026-11-29T19:40:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -10,7 +10,7 @@
     "5inch": [
       {
         "pilot": "DedalosFPV",
-        "time": 130.301,
+        "time": 126.318,
         "quad": "Bahamut",
         "pilot_id": "dedalosfpv"
       },
@@ -28,7 +28,7 @@
       },
       {
         "pilot": "dimbazus",
-        "time": 199.883,
+        "time": 181.39,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
       },
@@ -1097,10 +1097,10 @@
         "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 1,
-        "time": 130.301,
+        "time": 126.318,
         "first_time": 251.505,
-        "prev_time": 132.961,
-        "improvements": 10,
+        "prev_time": 130.301,
+        "improvements": 11,
         "user_id": 387184,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1133,10 +1133,10 @@
         "pilot": "dimbazus",
         "class": "5inch",
         "pos": 4,
-        "time": 199.883,
+        "time": 181.39,
         "first_time": 313.725,
-        "prev_time": 209.403,
-        "improvements": 5,
+        "prev_time": 199.883,
+        "improvements": 6,
         "user_id": 309918,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1155,16 +1155,16 @@
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 6.92
+      "DedalosFPV": 7.0
     },
     "race_to_top": [
       {
         "pilot": "DedalosFPV",
-        "improvements": 10
+        "improvements": 11
       },
       {
         "pilot": "dimbazus",
-        "improvements": 5
+        "improvements": 6
       },
       {
         "pilot": "tomahok",
@@ -1240,6 +1240,20 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek9",
+      "time": 126.318,
+      "delta": 3.983,
+      "date": "2026-11-29T21:35:02+02:00"
+    },
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek9",
+      "time": 181.39,
+      "delta": 18.493,
+      "date": "2026-11-29T21:35:02+02:00"
+    },
     {
       "pilot": "dimbazus",
       "track": "SimRushWeek9",
@@ -3325,20 +3339,6 @@
       "time": 78.915,
       "delta": 2.286,
       "date": "2026-10-31T00:00:00+02:00"
-    },
-    {
-      "pilot": "TettixPro",
-      "track": "SimRush-Week5",
-      "time": 39.86,
-      "delta": 13.004,
-      "date": "2026-10-31T00:00:00+02:00"
-    },
-    {
-      "pilot": "TettixPro",
-      "track": "SimRush-Week5",
-      "time": 39.783,
-      "delta": 0.077,
-      "date": "2026-10-31T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3348,7 +3348,7 @@
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 94,
+      "pbs": 95,
       "tracks_improved": 10,
       "best_improvement_pct": 18.16
     },
@@ -3373,7 +3373,7 @@
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 89,
+      "pbs": 90,
       "tracks_improved": 10,
       "best_improvement_pct": 34.45
     },
@@ -3422,10 +3422,10 @@
     "pilot": "DedalosFPV",
     "track": "SimRushWeek9",
     "first_time": 251.505,
-    "best_time": 130.301,
-    "improvement_pct": 48.19,
+    "best_time": 126.318,
+    "improvement_pct": 49.78,
     "position": 1,
-    "pb_events": 10,
+    "pb_events": 11,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3471,57 +3471,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T13:45:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🥇 ΤΟ ΠΗΡΕ! **DedalosFPV** κλειδώνει το #1 στην «SimRushWeek9» με 151.987s!\nΤο #1 έχει μοναξιά - πήγαινέ το! 🫂",
-      "tag": "announcement",
-      "id": "rd-7ebd362d8f",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 151.987,
-        "position": 1
-      },
-      "created_at": "2026-11-29T13:45:05+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-29T14:30:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🌡️ Η θερμοκρασία ανέβηκε: ο **tomahok** έκαψε χρόνο — έμειναν 166.950s! 🔥",
-      "tag": "announcement",
-      "id": "rd-7eab1528f7",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 166.95
-      },
-      "created_at": "2026-11-29T14:30:05+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T14:40:04+00:00",
       "text": "[5inch] «SimRushWeek9»\nΣΟΚ! Μόλις έπεσε ο ουρανός στην «SimRushWeek9»: **DedalosFPV** -> 147.329s! 😱",
@@ -3976,6 +3925,57 @@
       },
       "created_at": "2026-11-29T19:25:15+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T19:35:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🧊 Πάγος στις καρδιές των αντιπάλων: **DedalosFPV** με 126.318s στην «SimRushWeek9»!\nΣε παρακολουθούν... 👁️",
+      "tag": "announcement",
+      "id": "rd-a7da365542",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 126.318,
+        "position": 1
+      },
+      "created_at": "2026-11-29T19:35:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-29T19:35:08+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🚿 Καθάρισε! **dimbazus** - 181.390s στην «SimRushWeek9»!",
+      "tag": "announcement",
+      "id": "rd-494591dbca",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 181.39
+      },
+      "created_at": "2026-11-29T19:35:08+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4230,13 +4230,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 130.301,
-        "previous_best_time": 132.961,
-        "time_improvement": 2.66,
+        "best_time": 126.318,
+        "previous_best_time": 130.301,
+        "time_improvement": 3.983,
         "first_time": 251.505
       },
       "stats": {
-        "pbs": 89,
+        "pbs": 90,
         "tracks_improved": 10,
         "best_improvement_pct": 34.45
       }
@@ -4267,13 +4267,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 199.883,
-        "previous_best_time": 209.403,
-        "time_improvement": 9.52,
+        "best_time": 181.39,
+        "previous_best_time": 199.883,
+        "time_improvement": 18.493,
         "first_time": 313.725
       },
       "stats": {
-        "pbs": 94,
+        "pbs": 95,
         "tracks_improved": 10,
         "best_improvement_pct": 18.16
       }
@@ -4620,7 +4620,7 @@
           {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",
-            "value": 94
+            "value": 95
           }
         ]
       },

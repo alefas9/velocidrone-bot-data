@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T18:30:03+00:00",
+  "generated_at": "2026-11-29T18:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -10,7 +10,7 @@
     "5inch": [
       {
         "pilot": "DedalosFPV",
-        "time": 132.961,
+        "time": 130.301,
         "quad": "Bahamut",
         "pilot_id": "dedalosfpv"
       },
@@ -1091,10 +1091,10 @@
         "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 1,
-        "time": 132.961,
+        "time": 130.301,
         "first_time": 251.505,
-        "prev_time": 135.513,
-        "improvements": 9,
+        "prev_time": 132.961,
+        "improvements": 10,
         "user_id": 387184,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1137,12 +1137,12 @@
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 5.83
+      "DedalosFPV": 5.92
     },
     "race_to_top": [
       {
         "pilot": "DedalosFPV",
-        "improvements": 9
+        "improvements": 10
       },
       {
         "pilot": "tomahok",
@@ -1218,6 +1218,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek9",
+      "time": 130.301,
+      "delta": 2.66,
+      "date": "2026-11-29T20:30:02+02:00"
+    },
     {
       "pilot": "Cbeikos",
       "track": "SimRushWeek9",
@@ -3310,13 +3317,6 @@
       "time": 268.545,
       "delta": 20.622,
       "date": "2026-10-29T00:00:00+02:00"
-    },
-    {
-      "pilot": "Agorastos",
-      "track": "SimRushWeek-4",
-      "time": 264.611,
-      "delta": 3.934,
-      "date": "2026-10-29T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3351,7 +3351,7 @@
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 88,
+      "pbs": 89,
       "tracks_improved": 10,
       "best_improvement_pct": 34.45
     },
@@ -3400,10 +3400,10 @@
     "pilot": "DedalosFPV",
     "track": "SimRushWeek9",
     "first_time": 251.505,
-    "best_time": 132.961,
-    "improvement_pct": 47.13,
+    "best_time": 130.301,
+    "improvement_pct": 48.19,
     "position": 1,
-    "pb_events": 9,
+    "pb_events": 10,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3449,31 +3449,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T12:05:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🕳️ Μαύρη τρύπα στο χρόνο: ο **DedalosFPV** ρούφηξε τα δευτερόλεπτα — έμειναν 251.505s! 🌌",
-      "tag": "announcement",
-      "id": "rd-c10dc3844d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 251.505
-      },
-      "created_at": "2026-11-29T12:05:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T12:10:03+00:00",
       "text": "[5inch] «SimRushWeek9»\n🏗️ Ο **DedalosFPV** χτίζει: 174.679s - το επόμενο τούβλο πότε;\nΗ πρέσσα σε περιμένει! 📶",
@@ -3957,6 +3932,32 @@
       },
       "created_at": "2026-11-29T17:35:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T18:30:03+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🎪 Σόου δίχως εισιτήριο: ο **DedalosFPV** με 130.301s στη «SimRushWeek9»!\nΗ σεζόν δεν κερδίζεται στον καναπέ! 🛋️❌",
+      "tag": "announcement",
+      "id": "rd-9f648b2c44",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 130.301,
+        "position": 1
+      },
+      "created_at": "2026-11-29T18:30:03+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4200,13 +4201,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 132.961,
-        "previous_best_time": 135.513,
-        "time_improvement": 2.552,
+        "best_time": 130.301,
+        "previous_best_time": 132.961,
+        "time_improvement": 2.66,
         "first_time": 251.505
       },
       "stats": {
-        "pbs": 88,
+        "pbs": 89,
         "tracks_improved": 10,
         "best_improvement_pct": 34.45
       }

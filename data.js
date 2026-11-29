@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T20:00:03+00:00",
+  "generated_at": "2026-11-29T20:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1164,7 +1164,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 7.33
+      "DedalosFPV": 7.42
     },
     "race_to_top": [
       {
@@ -3451,15 +3451,6 @@ const FALLBACK = {
       "class": "5inch",
       "opened": true,
       "was_gap": 0.896
-    },
-    {
-      "leader": "Liapos",
-      "chaser": "dimbazus",
-      "gap": 1.319,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 1.319
     }
   ],
   "track_reveal": {

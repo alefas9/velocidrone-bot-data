@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T17:35:02+00:00",
+  "generated_at": "2026-11-29T17:40:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -31,7 +31,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Cbeikos",
-        "time": 207.474,
+        "time": 176.824,
         "quad": "Five33 Switchback",
         "pilot_id": "cbeikos"
       },
@@ -1124,10 +1124,10 @@ const FALLBACK = {
         "pilot": "Cbeikos",
         "class": "5inch",
         "pos": 3,
-        "time": 207.474,
+        "time": 176.824,
         "first_time": 237.583,
-        "prev_time": 213.091,
-        "improvements": 3,
+        "prev_time": 207.474,
+        "improvements": 4,
         "user_id": 258063,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1146,7 +1146,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 4.92
+      "DedalosFPV": 5.0
     },
     "race_to_top": [
       {
@@ -1159,7 +1159,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Cbeikos",
-        "improvements": 3
+        "improvements": 4
       },
       {
         "pilot": "dimbazus",
@@ -1227,6 +1227,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Cbeikos",
+      "track": "SimRushWeek9",
+      "time": 176.824,
+      "delta": 30.65,
+      "date": "2026-11-29T19:35:02+02:00"
+    },
     {
       "pilot": "Cbeikos",
       "track": "SimRushWeek9",
@@ -3319,13 +3326,6 @@ const FALLBACK = {
       "time": 264.611,
       "delta": 3.934,
       "date": "2026-10-29T00:00:00+02:00"
-    },
-    {
-      "pilot": "Agorastos",
-      "track": "SimRushWeek-4",
-      "time": 245.132,
-      "delta": 19.479,
-      "date": "2026-10-29T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3380,7 +3380,7 @@ const FALLBACK = {
       "best_improvement_pct": null
     },
     "Cbeikos": {
-      "pbs": 61,
+      "pbs": 62,
       "tracks_improved": 8,
       "best_improvement_pct": 20.38
     },
@@ -3458,25 +3458,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-28T20:07:49+00:00",
-      "text": "📢 Άνοιξε ο διάδρομος: «SimRushWeek9»! Καλημέρα και καλές προσγειώσεις! 🛬\n(Auto Leaderboard Upload: ON)",
-      "tag": "announcement",
-      "id": "rd-965a811585",
-      "event_type": "WEEK_ANNOUNCE",
-      "category": "track_reveal",
-      "priority": "high",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": "SimRushWeek9",
-      "class": null,
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-11-28T20:07:49+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T12:05:03+00:00",
       "text": "[5inch] «SimRushWeek9»\n🕳️ Μαύρη τρύπα στο χρόνο: ο **DedalosFPV** ρούφηξε τα δευτερόλεπτα — έμειναν 251.505s! 🌌",
@@ -3960,6 +3941,31 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T17:20:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T17:35:03+00:00",
+      "text": "[5inch] «SimRushWeek9»\n📦 Παράδοση σε record time: **Cbeikos** έφερε 176.824s — πεντάστερη κριτική! ⭐",
+      "tag": "announcement",
+      "id": "rd-aa10902319",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Cbeikos"
+      ],
+      "pilot_ids": [
+        "cbeikos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 176.824
+      },
+      "created_at": "2026-11-29T17:35:03+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4166,13 +4172,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 207.474,
-        "previous_best_time": 213.091,
-        "time_improvement": 5.617,
+        "best_time": 176.824,
+        "previous_best_time": 207.474,
+        "time_improvement": 30.65,
         "first_time": 237.583
       },
       "stats": {
-        "pbs": 61,
+        "pbs": 62,
         "tracks_improved": 8,
         "best_improvement_pct": 20.38
       }

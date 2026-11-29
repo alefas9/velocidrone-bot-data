@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T15:25:03+00:00",
+  "generated_at": "2026-11-29T15:30:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -16,7 +16,7 @@
       },
       {
         "pilot": "tomahok",
-        "time": 157.242,
+        "time": 149.39,
         "quad": "Five33 Switchback",
         "pilot_id": "tomahok"
       },
@@ -1097,10 +1097,10 @@
         "pilot": "tomahok",
         "class": "5inch",
         "pos": 2,
-        "time": 157.242,
+        "time": 149.39,
         "first_time": 173.783,
-        "prev_time": 165.495,
-        "improvements": 3,
+        "prev_time": 157.242,
+        "improvements": 4,
         "user_id": 17641,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1119,7 +1119,7 @@
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 2.75
+      "DedalosFPV": 2.83
     },
     "race_to_top": [
       {
@@ -1128,7 +1128,7 @@
       },
       {
         "pilot": "tomahok",
-        "improvements": 3
+        "improvements": 4
       },
       {
         "pilot": "dimbazus",
@@ -1196,6 +1196,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "tomahok",
+      "track": "SimRushWeek9",
+      "time": 149.39,
+      "delta": 7.852,
+      "date": "2026-11-29T17:25:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek9",
@@ -3288,13 +3295,6 @@
       "time": 413.692,
       "delta": 9.624,
       "date": "2026-10-28T00:00:00+02:00"
-    },
-    {
-      "pilot": "Gaston_FPV",
-      "track": "SimRushWeek-4",
-      "time": 372.476,
-      "delta": 41.216,
-      "date": "2026-10-28T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3324,7 +3324,7 @@
       "best_improvement_pct": 11.76
     },
     "tomahok": {
-      "pbs": 44,
+      "pbs": 45,
       "tracks_improved": 9,
       "best_improvement_pct": 33.6
     },
@@ -3427,31 +3427,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-28T09:30:03+00:00",
-      "text": "[5inch] «SimRushWeek8»\n🗞️ ΠΡΩΤΟΣΕΛΙΔΟ: «**tomahok** ΣΥΝΤΡΙΒΕΙ ΤΟ ΡΕΚΟΡ» — 168.493s με κεφαλαία! 📰",
-      "tag": "announcement",
-      "id": "rd-7c9a1a3cb2",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek8",
-      "class": "5inch",
-      "week": 8,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 168.493
-      },
-      "created_at": "2026-11-28T09:30:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-28T16:06:01+00:00",
       "text": "🏆 Εβδομάδα ολοκληρώθηκε: «SimRushWeek8» [5inch]\n🥇 **ZOUP**  111.895s  (+25)\n🥈 **TettixPro**  118.917s  (+18)\n🥉 **DedalosFPV**  125.230s  (+15)\n#4 **Cbeikos**  143.016s  (+12)\n#5 **tomahok**  168.493s  (+10)\n#6 **Liapos**  183.104s  (+8)\n#7 **dimbazus**  184.423s  (+6)\n#8 **Agorastos**  208.721s  (+4)\n#9 **fpvchucky**  344.457s  (+2)",
@@ -3903,6 +3878,31 @@
         "position": 1
       },
       "created_at": "2026-11-29T15:05:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-29T15:25:05+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🏗️ Νέα πτήση στον χάρτη: ο **tomahok** ανακοίνωσε 149.390s — τα εγκαίνια δικά σας! 🏗️\nΑυτά. Καλό βράδυ Ελλάδα - κάποιοι έχουν δουλειά να κάνουν! 🌙",
+      "tag": "announcement",
+      "id": "rd-c44820992f",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "tomahok"
+      ],
+      "pilot_ids": [
+        "tomahok"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 149.39
+      },
+      "created_at": "2026-11-29T15:25:05+00:00",
       "expires_at": null
     }
   ],
@@ -4388,13 +4388,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 157.242,
-        "previous_best_time": 165.495,
-        "time_improvement": 8.253,
+        "best_time": 149.39,
+        "previous_best_time": 157.242,
+        "time_improvement": 7.852,
         "first_time": 173.783
       },
       "stats": {
-        "pbs": 44,
+        "pbs": 45,
         "tracks_improved": 9,
         "best_improvement_pct": 33.6
       }

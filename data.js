@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-29T17:20:02+00:00",
+  "generated_at": "2026-11-29T17:25:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -31,7 +31,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Cbeikos",
-        "time": 213.091,
+        "time": 207.474,
         "quad": "Five33 Switchback",
         "pilot_id": "cbeikos"
       },
@@ -1124,10 +1124,10 @@ const FALLBACK = {
         "pilot": "Cbeikos",
         "class": "5inch",
         "pos": 3,
-        "time": 213.091,
+        "time": 207.474,
         "first_time": 237.583,
-        "prev_time": 237.583,
-        "improvements": 2,
+        "prev_time": 213.091,
+        "improvements": 3,
         "user_id": 258063,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1146,7 +1146,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 4.67
+      "DedalosFPV": 4.75
     },
     "race_to_top": [
       {
@@ -1158,12 +1158,12 @@ const FALLBACK = {
         "improvements": 4
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "Cbeikos",
         "improvements": 3
       },
       {
-        "pilot": "Cbeikos",
-        "improvements": 2
+        "pilot": "dimbazus",
+        "improvements": 3
       }
     ]
   },
@@ -1227,6 +1227,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Cbeikos",
+      "track": "SimRushWeek9",
+      "time": 207.474,
+      "delta": 5.617,
+      "date": "2026-11-29T19:20:02+02:00"
+    },
     {
       "pilot": "Cbeikos",
       "track": "SimRushWeek9",
@@ -3319,13 +3326,6 @@ const FALLBACK = {
       "time": 245.132,
       "delta": 19.479,
       "date": "2026-10-29T00:00:00+02:00"
-    },
-    {
-      "pilot": "Agorastos",
-      "track": "SimRushWeek-4",
-      "time": 222.813,
-      "delta": 22.319,
-      "date": "2026-10-29T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3380,7 +3380,7 @@ const FALLBACK = {
       "best_improvement_pct": null
     },
     "Cbeikos": {
-      "pbs": 60,
+      "pbs": 61,
       "tracks_improved": 8,
       "best_improvement_pct": 20.38
     },
@@ -3458,25 +3458,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-28T16:06:05+00:00",
-      "text": "🎖️ Τίτλοι εβδομάδας\n🏆 Week Champion — @ZOUP · το στέμμα της εβδομάδας έχει κάτοχο 👑\n🟢 PB Machine — @dimbazus · μηχανή βελτιώσεων σε πλήρη ισχύ\n🔵 Rising Star — @DedalosFPV · η μεγαλύτερη άνοδος της εβδομάδας",
-      "tag": "announcement",
-      "id": "rd-5a11163b08",
-      "event_type": "unknown",
-      "category": "general",
-      "priority": "normal",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": null,
-      "class": null,
-      "week": null,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-11-28T16:06:05+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-28T20:07:49+00:00",
       "text": "📢 Άνοιξε ο διάδρομος: «SimRushWeek9»! Καλημέρα και καλές προσγειώσεις! 🛬\n(Auto Leaderboard Upload: ON)",
@@ -3954,6 +3935,31 @@ const FALLBACK = {
       },
       "created_at": "2026-11-29T17:00:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-29T17:20:03+00:00",
+      "text": "[5inch] «SimRushWeek9»\n📦 Νέα props στον **Cbeikos**; Όχι, νέα αυτοπεποίθηση: 207.474s στην «SimRushWeek9»!",
+      "tag": "announcement",
+      "id": "rd-c50531178e",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Cbeikos"
+      ],
+      "pilot_ids": [
+        "cbeikos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 207.474
+      },
+      "created_at": "2026-11-29T17:20:03+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4160,13 +4166,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 213.091,
-        "previous_best_time": 237.583,
-        "time_improvement": 24.492,
+        "best_time": 207.474,
+        "previous_best_time": 213.091,
+        "time_improvement": 5.617,
         "first_time": 237.583
       },
       "stats": {
-        "pbs": 60,
+        "pbs": 61,
         "tracks_improved": 8,
         "best_improvement_pct": 20.38
       }

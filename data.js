@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T19:55:03+00:00",
+  "generated_at": "2026-11-30T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1164,7 +1164,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 31.25
+      "DedalosFPV": 31.33
     },
     "race_to_top": [
       {
@@ -3462,56 +3462,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-11-29T19:05:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🎻 Βιολί δεύτερο: ο **Agorastos** συνοδεύει την ορχήστρα με 289.734s! 🎼",
-      "tag": "announcement",
-      "id": "rd-4a47178684",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 289.734
-      },
-      "created_at": "2026-11-29T19:05:04+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-29T19:10:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🪤 Παγίδευσε τον χρόνο ο **Agorastos**: 281.386s — δεν ξεφεύγει με τίποτα! 🧀",
-      "tag": "announcement",
-      "id": "rd-eab81dc5c5",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 281.386
-      },
-      "created_at": "2026-11-29T19:10:03+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-11-29T19:15:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🪁 Sent it! Ο **dimbazus** το έστειλε: 209.403s στην «SimRushWeek9»!",
       "tag": "announcement",
@@ -3963,6 +3913,44 @@ const FALLBACK = {
         "time": 206.818
       },
       "created_at": "2026-11-30T19:15:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-30T20:00:02+00:00",
+      "text": "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek9»\n🥇 **DedalosFPV**  115.125s\n🥈 **tomahok**  149.390s  (+34.265s)\n🥉 **Cbeikos**  160.423s  (+45.298s)\n**4.** **dimbazus**  170.320s  (+55.195s)\n**5.** **Agorastos**  206.818s  (+91.693s)\n\n📈 **Εβδομαδιαία στατιστικά:** 80 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (80).",
+      "tag": "announcement",
+      "id": "rd-1e2cd4e775",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-11-30T20:00:02+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-30T20:00:03+00:00",
+      "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **151** πόντοι\n🥈 TettixPro — **127** πόντοι\n🥉 DedalosFPV — **119** πόντοι\n**4.** Exo_FPV — **86** πόντοι\n**5.** Cbeikos — **77** πόντοι\n**6.** tomahok — **68** πόντοι\n**7.** dimbazus — **46** πόντοι\n**8.** Liapos — **42** πόντοι\n**9.** Agorastos — **38** πόντοι\n**10.** anthunder — **36** πόντοι",
+      "tag": "announcement",
+      "id": "rd-7e59764b94",
+      "event_type": "SEASON_STANDINGS",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": "5inch",
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-11-30T20:00:03+00:00",
       "expires_at": null
     }
   ],

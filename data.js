@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T21:10:03+00:00",
+  "generated_at": "2026-11-30T21:15:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1182,7 +1182,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 32.5
+      "DedalosFPV": 32.58
     },
     "race_to_top": [
       {
@@ -3484,31 +3484,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-11-29T19:25:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🪟 Γείτονας από πάνω: ο **dimbazus** πέρασε με 199.883s — έντυσε τον τοίχο μας! 🏠",
-      "tag": "announcement",
-      "id": "rd-c0bf6cd97d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "dimbazus"
-      ],
-      "pilot_ids": [
-        "dimbazus"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 199.883
-      },
-      "created_at": "2026-11-29T19:25:04+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-11-29T19:25:15+00:00",
       "text": "[5inch] «SimRushWeek9»\n🏥 Το χειρουργείο πήγε καλά: ο **Agorastos** αφαίρεσε χρόνο και έμεινε στα 252.033s!\nΤο τρένο δεν περιμένει! 🚂",
       "tag": "announcement",
@@ -3973,6 +3948,31 @@ const FALLBACK = {
         "time": 267.202
       },
       "created_at": "2026-11-30T21:00:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-30T21:10:05+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🥁 Νταούλι και ζουρνάς για τον **Liapos**: 243.053s στην «SimRushWeek9» - γλέντι ως το πρωί!\nΗ πίστα ρωτάει για σένα! 📞",
+      "tag": "announcement",
+      "id": "rd-4a22be77fa",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Liapos"
+      ],
+      "pilot_ids": [
+        "liapos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 243.053
+      },
+      "created_at": "2026-11-30T21:10:05+00:00",
       "expires_at": null
     }
   ],

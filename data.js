@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T20:00:03+00:00",
+  "generated_at": "2026-11-30T20:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1164,7 +1164,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 31.33
+      "DedalosFPV": 31.42
     },
     "race_to_top": [
       {
@@ -3462,31 +3462,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-11-29T19:15:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🪁 Sent it! Ο **dimbazus** το έστειλε: 209.403s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-ccdbff67a8",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "dimbazus"
-      ],
-      "pilot_ids": [
-        "dimbazus"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 209.403
-      },
-      "created_at": "2026-11-29T19:15:04+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-11-29T19:15:11+00:00",
       "text": "[5inch] «SimRushWeek9»\n🔋 Η μπαταρία ζορίστηκε, ο **Agorastos** όχι: 276.450s στην «SimRushWeek9»!",
       "tag": "announcement",
@@ -3951,6 +3926,31 @@ const FALLBACK = {
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-11-30T20:00:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-30T20:05:03+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🪜 Σκάλα ανέβηκε ο **Agorastos**: 187.464s - οι σκαλωσιές έπεσαν πίσω του!",
+      "tag": "announcement",
+      "id": "rd-f326c5f2f5",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 187.464
+      },
+      "created_at": "2026-11-30T20:05:03+00:00",
       "expires_at": null
     }
   ],

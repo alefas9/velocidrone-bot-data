@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T20:05:03+00:00",
+  "generated_at": "2026-11-30T20:10:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -43,7 +43,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Agorastos",
-        "time": 206.818,
+        "time": 187.464,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       }
@@ -1154,17 +1154,17 @@ const FALLBACK = {
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 5,
-        "time": 206.818,
+        "time": 187.464,
         "first_time": 289.734,
-        "prev_time": 222.769,
-        "improvements": 7,
+        "prev_time": 206.818,
+        "improvements": 8,
         "user_id": 128161,
         "pos_24h": 5,
         "pos_change_24h": 0
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 31.42
+      "DedalosFPV": 31.5
     },
     "race_to_top": [
       {
@@ -1176,11 +1176,11 @@ const FALLBACK = {
         "improvements": 9
       },
       {
-        "pilot": "Cbeikos",
-        "improvements": 7
+        "pilot": "Agorastos",
+        "improvements": 8
       },
       {
-        "pilot": "Agorastos",
+        "pilot": "Cbeikos",
         "improvements": 7
       },
       {
@@ -1249,6 +1249,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek9",
+      "time": 187.464,
+      "delta": 19.354,
+      "date": "2026-11-30T22:05:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek9",
@@ -3341,13 +3348,6 @@ const FALLBACK = {
       "time": 73.5,
       "delta": 9.604,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "Torque72",
-      "track": "SimRush-Week5",
-      "time": 67.616,
-      "delta": 5.884,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3372,7 +3372,7 @@ const FALLBACK = {
       "best_improvement_pct": 11.06
     },
     "Agorastos": {
-      "pbs": 84,
+      "pbs": 85,
       "tracks_improved": 10,
       "best_improvement_pct": 11.76
     },
@@ -4080,13 +4080,13 @@ const FALLBACK = {
         "previous_position": 5,
         "position_change": 0,
         "comparison_period": "previous_24h",
-        "best_time": 206.818,
-        "previous_best_time": 222.769,
-        "time_improvement": 15.951,
+        "best_time": 187.464,
+        "previous_best_time": 206.818,
+        "time_improvement": 19.354,
         "first_time": 289.734
       },
       "stats": {
-        "pbs": 84,
+        "pbs": 85,
         "tracks_improved": 10,
         "best_improvement_pct": 11.76
       }

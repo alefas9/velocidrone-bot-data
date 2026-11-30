@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T21:00:03+00:00",
+  "generated_at": "2026-11-30T21:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -37,6 +37,12 @@
         "time": 187.464,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
+      },
+      {
+        "pilot": "Liapos",
+        "time": 267.202,
+        "quad": "Bahamut",
+        "pilot_id": "liapos"
       }
     ]
   },
@@ -1152,10 +1158,22 @@
         "user_id": 128161,
         "pos_24h": 5,
         "pos_change_24h": 0
+      },
+      {
+        "pilot": "Liapos",
+        "class": "5inch",
+        "pos": 6,
+        "time": 267.202,
+        "first_time": 267.202,
+        "prev_time": null,
+        "improvements": 1,
+        "user_id": 155181,
+        "pos_24h": null,
+        "pos_change_24h": null
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 32.33
+      "DedalosFPV": 32.42
     },
     "race_to_top": [
       {
@@ -1177,6 +1195,10 @@
       {
         "pilot": "tomahok",
         "improvements": 4
+      },
+      {
+        "pilot": "Liapos",
+        "improvements": 1
       }
     ]
   },
@@ -1240,6 +1262,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "Liapos",
+      "track": "SimRushWeek9",
+      "time": 267.202,
+      "delta": null,
+      "date": "2026-11-30T23:00:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek9",
@@ -3332,13 +3361,6 @@
       "time": 83.104,
       "delta": null,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "Torque72",
-      "track": "SimRush-Week5",
-      "time": 73.5,
-      "delta": 9.604,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3358,8 +3380,8 @@
       "best_improvement_pct": 30.77
     },
     "Liapos": {
-      "pbs": 34,
-      "tracks_improved": 9,
+      "pbs": 35,
+      "tracks_improved": 10,
       "best_improvement_pct": 11.06
     },
     "Agorastos": {
@@ -4364,10 +4386,21 @@
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek8"
       },
-      "current_week": null,
+      "current_week": {
+        "track": "SimRushWeek9",
+        "class": "5inch",
+        "current_position": 6,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 267.202,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 267.202
+      },
       "stats": {
-        "pbs": 34,
-        "tracks_improved": 9,
+        "pbs": 35,
+        "tracks_improved": 10,
         "best_improvement_pct": 11.06
       }
     },

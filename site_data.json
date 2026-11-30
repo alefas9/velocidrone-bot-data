@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T00:35:03+00:00",
+  "generated_at": "2026-11-30T00:40:10+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1155,7 +1155,7 @@
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 11.92
+      "DedalosFPV": 12.0
     },
     "race_to_top": [
       {

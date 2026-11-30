@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-11-30T23:00:02+00:00",
+  "generated_at": "2026-11-30T23:05:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -43,6 +43,12 @@
         "time": 211.483,
         "quad": "Bahamut",
         "pilot_id": "liapos"
+      },
+      {
+        "pilot": "mpiskotaki",
+        "time": 239.552,
+        "quad": "Five33 Switchback",
+        "pilot_id": "mpiskotaki"
       }
     ]
   },
@@ -1170,10 +1176,22 @@
         "user_id": 155181,
         "pos_24h": null,
         "pos_change_24h": null
+      },
+      {
+        "pilot": "mpiskotaki",
+        "class": "5inch",
+        "pos": 7,
+        "time": 239.552,
+        "first_time": 239.552,
+        "prev_time": null,
+        "improvements": 1,
+        "user_id": 320097,
+        "pos_24h": null,
+        "pos_change_24h": null
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 34.33
+      "DedalosFPV": 34.42
     },
     "race_to_top": [
       {
@@ -1199,6 +1217,10 @@
       {
         "pilot": "Liapos",
         "improvements": 4
+      },
+      {
+        "pilot": "mpiskotaki",
+        "improvements": 1
       }
     ]
   },
@@ -1262,6 +1284,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "mpiskotaki",
+      "track": "SimRushWeek9",
+      "time": 239.552,
+      "delta": null,
+      "date": "2026-12-01T01:00:02+02:00"
+    },
     {
       "pilot": "Liapos",
       "track": "SimRushWeek9",
@@ -3354,13 +3383,6 @@
       "time": 37.279,
       "delta": 2.504,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "tomahok",
-      "track": "SimRush-Week5",
-      "time": 142.241,
-      "delta": null,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3438,6 +3460,11 @@
       "pbs": 14,
       "tracks_improved": 4,
       "best_improvement_pct": 33.61
+    },
+    "mpiskotaki": {
+      "pbs": 1,
+      "tracks_improved": 1,
+      "best_improvement_pct": null
     }
   },
   "pilot_of_the_week": {
@@ -3474,58 +3501,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T19:50:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🎪 Τσίρκο δεν είναι: είναι ο **DedalosFPV** να κάνει 120.955s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-2fefd6dfab",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 120.955,
-        "position": 1
-      },
-      "created_at": "2026-11-29T19:50:05+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-29T20:10:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🥊 Νοκ-άουτ στο πρώτο ριπ: **DedalosFPV** - 116.492s! Ο αντίπαλος μετράει αστέρια! 💫\nΗ πίστα ρωτάει για σένα! 📞",
-      "tag": "announcement",
-      "id": "rd-d9577f2d04",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 116.492,
-        "position": 1
-      },
-      "created_at": "2026-11-29T20:10:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-29T20:30:22+00:00",
       "text": "[5inch] «SimRushWeek9»\n⛏️ Ο **dimbazus** σκάβει χρόνο: 179.274s στην «SimRushWeek9» - θα σταματήσει;",
@@ -3964,6 +3939,54 @@
       },
       "created_at": "2026-11-30T21:25:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-11-30T23:00:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🎪 Ο ρingleader **mpiskotaki** σάρωσε την πίστα: 239.552s — το τσίρκο δεν έχει τέλος! 🤹",
+      "tag": "announcement",
+      "id": "rd-ddad65560b",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "mpiskotaki"
+      ],
+      "pilot_ids": [
+        "mpiskotaki"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 239.552
+      },
+      "created_at": "2026-11-30T23:00:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-11-30T23:00:08+00:00",
+      "text": "👋 Καλωσήρθες, **mpiskotaki**! Η πίστα σε περίμενε - δείξε τι μπορείς! ⏱️",
+      "tag": "announcement",
+      "id": "rd-d357895a22",
+      "event_type": "WELCOME",
+      "category": "community",
+      "priority": "normal",
+      "pilots": [
+        "mpiskotaki"
+      ],
+      "pilot_ids": [
+        "mpiskotaki"
+      ],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-11-30T23:00:08+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4401,6 +4424,31 @@
         "pbs": 38,
         "tracks_improved": 10,
         "best_improvement_pct": 12.03
+      }
+    },
+    "mpiskotaki": {
+      "pilot_id": "mpiskotaki",
+      "callsign": "mpiskotaki",
+      "avatar_url": null,
+      "discord": null,
+      "user_id": 320097,
+      "season": null,
+      "current_week": {
+        "track": "SimRushWeek9",
+        "class": "5inch",
+        "current_position": 7,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 239.552,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 239.552
+      },
+      "stats": {
+        "pbs": 1,
+        "tracks_improved": 1,
+        "best_improvement_pct": null
       }
     },
     "pontikos": {

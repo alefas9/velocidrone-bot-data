@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-01T13:30:03+00:00",
+  "generated_at": "2026-12-01T13:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -48,16 +48,16 @@ const FALLBACK = {
         "pilot_id": "agorastos"
       },
       {
+        "pilot": "mpiskotaki",
+        "time": 206.973,
+        "quad": "Five33 Switchback",
+        "pilot_id": "mpiskotaki"
+      },
+      {
         "pilot": "Liapos",
         "time": 211.483,
         "quad": "Bahamut",
         "pilot_id": "liapos"
-      },
-      {
-        "pilot": "mpiskotaki",
-        "time": 238.305,
-        "quad": "Five33 Switchback",
-        "pilot_id": "mpiskotaki"
       }
     ]
   },
@@ -1175,9 +1175,21 @@ const FALLBACK = {
         "pos_change_24h": 0
       },
       {
-        "pilot": "Liapos",
+        "pilot": "mpiskotaki",
         "class": "5inch",
         "pos": 6,
+        "time": 206.973,
+        "first_time": 239.552,
+        "prev_time": 238.305,
+        "improvements": 3,
+        "user_id": 320097,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "Liapos",
+        "class": "5inch",
+        "pos": 7,
         "time": 211.483,
         "first_time": 267.202,
         "prev_time": 240.406,
@@ -1185,22 +1197,10 @@ const FALLBACK = {
         "user_id": 155181,
         "pos_24h": null,
         "pos_change_24h": null
-      },
-      {
-        "pilot": "mpiskotaki",
-        "class": "5inch",
-        "pos": 7,
-        "time": 238.305,
-        "first_time": 239.552,
-        "prev_time": 239.552,
-        "improvements": 2,
-        "user_id": 320097,
-        "pos_24h": null,
-        "pos_change_24h": null
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 48.83
+      "DedalosFPV": 48.92
     },
     "race_to_top": [
       {
@@ -1229,7 +1229,7 @@ const FALLBACK = {
       },
       {
         "pilot": "mpiskotaki",
-        "improvements": 2
+        "improvements": 3
       }
     ]
   },
@@ -1293,6 +1293,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "mpiskotaki",
+      "track": "SimRushWeek9",
+      "time": 206.973,
+      "delta": 31.332,
+      "date": "2026-12-01T15:30:02+02:00"
+    },
     {
       "pilot": "mpiskotaki",
       "track": "SimRushWeek9",
@@ -3385,13 +3392,6 @@ const FALLBACK = {
       "time": 41.047,
       "delta": 1.729,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "Bakarim",
-      "track": "SimRush-Week5",
-      "time": 143.136,
-      "delta": 2.163,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3471,9 +3471,9 @@ const FALLBACK = {
       "best_improvement_pct": 33.61
     },
     "mpiskotaki": {
-      "pbs": 2,
+      "pbs": 3,
       "tracks_improved": 1,
-      "best_improvement_pct": 0.52
+      "best_improvement_pct": 13.15
     }
   },
   "pilot_of_the_week": {
@@ -4420,7 +4420,7 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 6,
+        "current_position": 7,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
@@ -4445,19 +4445,19 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 7,
+        "current_position": 6,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 238.305,
-        "previous_best_time": 239.552,
-        "time_improvement": 1.247,
+        "best_time": 206.973,
+        "previous_best_time": 238.305,
+        "time_improvement": 31.332,
         "first_time": 239.552
       },
       "stats": {
-        "pbs": 2,
+        "pbs": 3,
         "tracks_improved": 1,
-        "best_improvement_pct": 0.52
+        "best_improvement_pct": 13.15
       }
     },
     "pontikos": {

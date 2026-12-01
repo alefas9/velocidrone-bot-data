@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-01T19:45:02+00:00",
+  "generated_at": "2026-12-01T19:50:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -42,16 +42,16 @@ const FALLBACK = {
         "pilot_id": "cbeikos"
       },
       {
+        "pilot": "Liapos",
+        "time": 170.004,
+        "quad": "Bahamut",
+        "pilot_id": "liapos"
+      },
+      {
         "pilot": "dimbazus",
         "time": 170.32,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
-      },
-      {
-        "pilot": "Liapos",
-        "time": 172.088,
-        "quad": "Bahamut",
-        "pilot_id": "liapos"
       },
       {
         "pilot": "Agorastos",
@@ -1169,28 +1169,28 @@ const FALLBACK = {
         "pos_change_24h": -1
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "Liapos",
         "class": "5inch",
         "pos": 5,
+        "time": 170.004,
+        "first_time": 267.202,
+        "prev_time": 172.088,
+        "improvements": 8,
+        "user_id": 155181,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "dimbazus",
+        "class": "5inch",
+        "pos": 6,
         "time": 170.32,
         "first_time": 313.725,
         "prev_time": 173.573,
         "improvements": 9,
         "user_id": 309918,
         "pos_24h": 4,
-        "pos_change_24h": -1
-      },
-      {
-        "pilot": "Liapos",
-        "class": "5inch",
-        "pos": 6,
-        "time": 172.088,
-        "first_time": 267.202,
-        "prev_time": 191.942,
-        "improvements": 7,
-        "user_id": 155181,
-        "pos_24h": null,
-        "pos_change_24h": null
+        "pos_change_24h": -2
       },
       {
         "pilot": "Agorastos",
@@ -1219,7 +1219,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 3.42
+      "TettixPro": 3.5
     },
     "race_to_top": [
       {
@@ -1231,15 +1231,15 @@ const FALLBACK = {
         "improvements": 9
       },
       {
+        "pilot": "Liapos",
+        "improvements": 8
+      },
+      {
         "pilot": "Agorastos",
         "improvements": 8
       },
       {
         "pilot": "Cbeikos",
-        "improvements": 7
-      },
-      {
-        "pilot": "Liapos",
         "improvements": 7
       },
       {
@@ -1316,6 +1316,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Liapos",
+      "track": "SimRushWeek9",
+      "time": 170.004,
+      "delta": 2.084,
+      "date": "2026-12-01T21:45:02+02:00"
+    },
     {
       "pilot": "Liapos",
       "track": "SimRushWeek9",
@@ -3408,13 +3415,6 @@ const FALLBACK = {
       "time": 58.118,
       "delta": 19.888,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "DedalosFPV",
-      "track": "SimRush-Week5",
-      "time": 50.916,
-      "delta": 7.202,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3434,7 +3434,7 @@ const FALLBACK = {
       "best_improvement_pct": 34.85
     },
     "Liapos": {
-      "pbs": 41,
+      "pbs": 42,
       "tracks_improved": 10,
       "best_improvement_pct": 12.03
     },
@@ -3516,9 +3516,9 @@ const FALLBACK = {
   },
   "hot_battles": [
     {
-      "leader": "dimbazus",
-      "chaser": "Liapos",
-      "gap": 1.768,
+      "leader": "Liapos",
+      "chaser": "dimbazus",
+      "gap": 0.316,
       "days": 0,
       "class": "5inch",
       "opened": false
@@ -3540,6 +3540,15 @@ const FALLBACK = {
       "class": "5inch",
       "opened": true,
       "was_gap": 1.37
+    },
+    {
+      "leader": "dimbazus",
+      "chaser": "Liapos",
+      "gap": 1.768,
+      "days": 0,
+      "class": "5inch",
+      "opened": true,
+      "was_gap": 1.768
     }
   ],
   "track_reveal": {
@@ -3560,56 +3569,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-30T18:55:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🧪 Το πείραμα πέτυχε: **Agorastos** -> 222.769s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-315ed2ee56",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 222.769
-      },
-      "created_at": "2026-11-30T18:55:04+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-30T19:15:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🧾 Το αποδεικτικό, κύριε: **Agorastos** με 206.818s. Σφραγίδα και υπογραφή!",
-      "tag": "announcement",
-      "id": "rd-1db9d29e4d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 206.818
-      },
-      "created_at": "2026-11-30T19:15:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-30T20:00:02+00:00",
       "text": "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek9»\n🥇 **DedalosFPV**  115.125s\n🥈 **tomahok**  149.390s  (+34.265s)\n🥉 **Cbeikos**  160.423s  (+45.298s)\n**4.** **dimbazus**  170.320s  (+55.195s)\n**5.** **Agorastos**  206.818s  (+91.693s)\n\n📈 **Εβδομαδιαία στατιστικά:** 80 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (80).",
@@ -4048,6 +4007,56 @@ const FALLBACK = {
       },
       "created_at": "2026-12-01T19:35:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-01T19:45:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🧗 Ο **Liapos** σκαρφάλωσε στον χρόνο: 170.004s στην «SimRushWeek9»!",
+      "tag": "announcement",
+      "id": "rd-bb6351b220",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Liapos"
+      ],
+      "pilot_ids": [
+        "liapos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 170.004
+      },
+      "created_at": "2026-12-01T19:45:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-01T19:45:10+00:00",
+      "text": "🐈‍⬛ Γάτα με ποντίκι: Liapos τρέχει, ο @dimbazus κυνηγάει - 0.316s!",
+      "tag": "announcement",
+      "id": "rd-8b258b9f20",
+      "event_type": "TEASER",
+      "category": "rivalries",
+      "priority": "normal",
+      "pilots": [
+        "Liapos",
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "liapos",
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-01T19:45:10+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4335,9 +4344,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 5,
+        "current_position": 6,
         "previous_position": 4,
-        "position_change": -1,
+        "position_change": -2,
         "comparison_period": "previous_24h",
         "best_time": 170.32,
         "previous_best_time": 173.573,
@@ -4472,17 +4481,17 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 6,
+        "current_position": 5,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 172.088,
-        "previous_best_time": 191.942,
-        "time_improvement": 19.854,
+        "best_time": 170.004,
+        "previous_best_time": 172.088,
+        "time_improvement": 2.084,
         "first_time": 267.202
       },
       "stats": {
-        "pbs": 41,
+        "pbs": 42,
         "tracks_improved": 10,
         "best_improvement_pct": 12.03
       }

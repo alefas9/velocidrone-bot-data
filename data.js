@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-01T16:35:03+00:00",
+  "generated_at": "2026-12-01T16:40:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -54,16 +54,16 @@ const FALLBACK = {
         "pilot_id": "agorastos"
       },
       {
+        "pilot": "Liapos",
+        "time": 205.924,
+        "quad": "Bahamut",
+        "pilot_id": "liapos"
+      },
+      {
         "pilot": "mpiskotaki",
         "time": 206.973,
         "quad": "Five33 Switchback",
         "pilot_id": "mpiskotaki"
-      },
-      {
-        "pilot": "Liapos",
-        "time": 211.483,
-        "quad": "Bahamut",
-        "pilot_id": "liapos"
       }
     ]
   },
@@ -1193,9 +1193,21 @@ const FALLBACK = {
         "pos_change_24h": -1
       },
       {
-        "pilot": "mpiskotaki",
+        "pilot": "Liapos",
         "class": "5inch",
         "pos": 7,
+        "time": 205.924,
+        "first_time": 267.202,
+        "prev_time": 211.483,
+        "improvements": 5,
+        "user_id": 155181,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "mpiskotaki",
+        "class": "5inch",
+        "pos": 8,
         "time": 206.973,
         "first_time": 239.552,
         "prev_time": 238.305,
@@ -1203,23 +1215,11 @@ const FALLBACK = {
         "user_id": 320097,
         "pos_24h": null,
         "pos_change_24h": null
-      },
-      {
-        "pilot": "Liapos",
-        "class": "5inch",
-        "pos": 8,
-        "time": 211.483,
-        "first_time": 267.202,
-        "prev_time": 240.406,
-        "improvements": 4,
-        "user_id": 155181,
-        "pos_24h": null,
-        "pos_change_24h": null
       }
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 0.25
+      "TettixPro": 0.33
     },
     "race_to_top": [
       {
@@ -1239,11 +1239,11 @@ const FALLBACK = {
         "improvements": 7
       },
       {
-        "pilot": "tomahok",
-        "improvements": 4
+        "pilot": "Liapos",
+        "improvements": 5
       },
       {
-        "pilot": "Liapos",
+        "pilot": "tomahok",
         "improvements": 4
       },
       {
@@ -1316,6 +1316,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Liapos",
+      "track": "SimRushWeek9",
+      "time": 205.924,
+      "delta": 5.559,
+      "date": "2026-12-01T18:35:02+02:00"
+    },
     {
       "pilot": "TettixPro",
       "track": "SimRushWeek9",
@@ -3408,13 +3415,6 @@ const FALLBACK = {
       "time": 46.45,
       "delta": 3.172,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "DedalosFPV",
-      "track": "SimRush-Week5",
-      "time": 44.394,
-      "delta": 2.056,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3434,7 +3434,7 @@ const FALLBACK = {
       "best_improvement_pct": 34.85
     },
     "Liapos": {
-      "pbs": 38,
+      "pbs": 39,
       "tracks_improved": 10,
       "best_improvement_pct": 12.03
     },
@@ -3515,6 +3515,14 @@ const FALLBACK = {
     "week": 9
   },
   "hot_battles": [
+    {
+      "leader": "Liapos",
+      "chaser": "mpiskotaki",
+      "gap": 1.049,
+      "days": 0,
+      "class": "5inch",
+      "opened": false
+    },
     {
       "leader": "dimbazus",
       "chaser": "TettixPro",
@@ -4455,17 +4463,17 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 8,
+        "current_position": 7,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 211.483,
-        "previous_best_time": 240.406,
-        "time_improvement": 28.923,
+        "best_time": 205.924,
+        "previous_best_time": 211.483,
+        "time_improvement": 5.559,
         "first_time": 267.202
       },
       "stats": {
-        "pbs": 38,
+        "pbs": 39,
         "tracks_improved": 10,
         "best_improvement_pct": 12.03
       }
@@ -4480,7 +4488,7 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 7,
+        "current_position": 8,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,

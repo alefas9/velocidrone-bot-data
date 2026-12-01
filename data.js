@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-01T16:20:03+00:00",
+  "generated_at": "2026-12-01T16:25:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -17,6 +17,12 @@ const FALLBACK = {
   "track_display": "Sim Rush Week 9",
   "current_leaderboard": {
     "5inch": [
+      {
+        "pilot": "TettixPro",
+        "time": 111.848,
+        "quad": "Bahamut",
+        "pilot_id": "tettixpro"
+      },
       {
         "pilot": "DedalosFPV",
         "time": 115.125,
@@ -40,12 +46,6 @@ const FALLBACK = {
         "time": 170.32,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
-      },
-      {
-        "pilot": "TettixPro",
-        "time": 171.69,
-        "quad": "Bahamut",
-        "pilot_id": "tettixpro"
       },
       {
         "pilot": "Agorastos",
@@ -1121,64 +1121,64 @@ const FALLBACK = {
   "insights": {
     "pilots": [
       {
-        "pilot": "DedalosFPV",
+        "pilot": "TettixPro",
         "class": "5inch",
         "pos": 1,
+        "time": 111.848,
+        "first_time": 171.69,
+        "prev_time": 171.69,
+        "improvements": 2,
+        "user_id": 372096,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "DedalosFPV",
+        "class": "5inch",
+        "pos": 2,
         "time": 115.125,
         "first_time": 251.505,
         "prev_time": 116.492,
         "improvements": 14,
         "user_id": 387184,
         "pos_24h": 1,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       },
       {
         "pilot": "tomahok",
         "class": "5inch",
-        "pos": 2,
+        "pos": 3,
         "time": 149.39,
         "first_time": 173.783,
         "prev_time": 157.242,
         "improvements": 4,
         "user_id": 17641,
         "pos_24h": 2,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       },
       {
         "pilot": "Cbeikos",
         "class": "5inch",
-        "pos": 3,
+        "pos": 4,
         "time": 160.423,
         "first_time": 237.583,
         "prev_time": 163.107,
         "improvements": 7,
         "user_id": 258063,
         "pos_24h": 3,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       },
       {
         "pilot": "dimbazus",
         "class": "5inch",
-        "pos": 4,
+        "pos": 5,
         "time": 170.32,
         "first_time": 313.725,
         "prev_time": 173.573,
         "improvements": 9,
         "user_id": 309918,
         "pos_24h": 4,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "TettixPro",
-        "class": "5inch",
-        "pos": 5,
-        "time": 171.69,
-        "first_time": 171.69,
-        "prev_time": null,
-        "improvements": 1,
-        "user_id": 372096,
-        "pos_24h": null,
-        "pos_change_24h": null
+        "pos_change_24h": -1
       },
       {
         "pilot": "Agorastos",
@@ -1218,7 +1218,8 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "DedalosFPV": 51.67
+      "DedalosFPV": 51.67,
+      "TettixPro": 0.08
     },
     "race_to_top": [
       {
@@ -1251,7 +1252,7 @@ const FALLBACK = {
       },
       {
         "pilot": "TettixPro",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1315,6 +1316,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "TettixPro",
+      "track": "SimRushWeek9",
+      "time": 111.848,
+      "delta": 59.842,
+      "date": "2026-12-01T18:20:02+02:00"
+    },
     {
       "pilot": "TettixPro",
       "track": "SimRushWeek9",
@@ -3407,13 +3415,6 @@ const FALLBACK = {
       "time": 44.394,
       "delta": 2.056,
       "date": "2026-11-01T00:00:00+02:00"
-    },
-    {
-      "pilot": "DedalosFPV",
-      "track": "SimRush-Week5",
-      "time": 42.776,
-      "delta": 1.618,
-      "date": "2026-11-01T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3428,9 +3429,9 @@ const FALLBACK = {
       "best_improvement_pct": 18.16
     },
     "TettixPro": {
-      "pbs": 35,
+      "pbs": 36,
       "tracks_improved": 10,
-      "best_improvement_pct": 30.77
+      "best_improvement_pct": 34.85
     },
     "Liapos": {
       "pbs": 38,
@@ -3504,7 +3505,7 @@ const FALLBACK = {
     "first_time": 251.505,
     "best_time": 115.125,
     "improvement_pct": 54.23,
-    "position": 1,
+    "position": 2,
     "pb_events": 14,
     "criteria": {
       "top_n": 8,
@@ -3520,7 +3521,8 @@ const FALLBACK = {
       "gap": 1.37,
       "days": 0,
       "class": "5inch",
-      "opened": false
+      "opened": true,
+      "was_gap": 1.37
     }
   ],
   "track_reveal": {
@@ -3541,32 +3543,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-29T21:50:02+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🌪️ Καταιγίδα στην «SimRushWeek9»! **DedalosFPV** -> 115.125s!",
-      "tag": "announcement",
-      "id": "rd-cc42a6ba77",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 115.125,
-        "position": 1
-      },
-      "created_at": "2026-11-29T21:50:02+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-30T12:20:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🌊 Κύμα βελτίωσης για τον **Cbeikos**: 173.440s στην «SimRushWeek9»!\nΗ σεζόν δεν κερδίζεται στον καναπέ! 🛋️❌",
@@ -4027,6 +4003,34 @@ const FALLBACK = {
       },
       "created_at": "2026-12-01T15:35:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-01T16:20:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🎭 Plot twist! Ο **TettixPro** αφαίρεσε τον τίτλο από τον **DedalosFPV** - 111.848s στην «SimRushWeek9»! Το στέμμα βαραίνει... 👑\nΟ χάρτης φωνάζει το όνομά σου! 🗣️",
+      "tag": "announcement",
+      "id": "rd-6bc70fc557",
+      "event_type": "CROWN_THEFT",
+      "category": "timing",
+      "priority": "breaking",
+      "pilots": [
+        "TettixPro",
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "tettixpro",
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 111.848,
+        "position": 1
+      },
+      "created_at": "2026-12-01T16:20:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4240,9 +4244,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 3,
+        "current_position": 4,
         "previous_position": 3,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 160.423,
         "previous_best_time": 163.107,
@@ -4277,9 +4281,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 1,
+        "current_position": 2,
         "previous_position": 1,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 115.125,
         "previous_best_time": 116.492,
@@ -4314,9 +4318,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 4,
+        "current_position": 5,
         "previous_position": 4,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 170.32,
         "previous_best_time": 173.573,
@@ -4539,19 +4543,19 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 5,
+        "current_position": 1,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 171.69,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 111.848,
+        "previous_best_time": 171.69,
+        "time_improvement": 59.842,
         "first_time": 171.69
       },
       "stats": {
-        "pbs": 35,
+        "pbs": 36,
         "tracks_improved": 10,
-        "best_improvement_pct": 30.77
+        "best_improvement_pct": 34.85
       }
     },
     "tomahok": {
@@ -4576,9 +4580,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 2,
+        "current_position": 3,
         "previous_position": 2,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 149.39,
         "previous_best_time": 157.242,
@@ -4727,9 +4731,9 @@ const FALLBACK = {
         "title": "Μεγαλύτερη % βελτίωση",
         "holders": [
           {
-            "pilot_id": "dedalosfpv",
-            "callsign": "DedalosFPV",
-            "value": 34.45
+            "pilot_id": "tettixpro",
+            "callsign": "TettixPro",
+            "value": 34.85
           }
         ]
       }

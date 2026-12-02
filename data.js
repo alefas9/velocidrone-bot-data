@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-02T03:20:02+00:00",
+  "generated_at": "2026-12-02T03:25:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -37,7 +37,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Cbeikos",
-        "time": 160.423,
+        "time": 154.487,
         "quad": "Five33 Switchback",
         "pilot_id": "cbeikos"
       },
@@ -1160,10 +1160,10 @@ const FALLBACK = {
         "pilot": "Cbeikos",
         "class": "5inch",
         "pos": 4,
-        "time": 160.423,
+        "time": 154.487,
         "first_time": 237.583,
-        "prev_time": 163.107,
-        "improvements": 7,
+        "prev_time": 160.423,
+        "improvements": 8,
         "user_id": 258063,
         "pos_24h": 3,
         "pos_change_24h": -1
@@ -1219,7 +1219,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 11.0
+      "TettixPro": 11.08
     },
     "race_to_top": [
       {
@@ -1235,12 +1235,12 @@ const FALLBACK = {
         "improvements": 9
       },
       {
-        "pilot": "Liapos",
+        "pilot": "Cbeikos",
         "improvements": 8
       },
       {
-        "pilot": "Cbeikos",
-        "improvements": 7
+        "pilot": "Liapos",
+        "improvements": 8
       },
       {
         "pilot": "tomahok",
@@ -1316,6 +1316,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Cbeikos",
+      "track": "SimRushWeek9",
+      "time": 154.487,
+      "delta": 5.936,
+      "date": "2026-12-02T05:20:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek9",
@@ -3408,13 +3415,6 @@ const FALLBACK = {
       "time": 57.923,
       "delta": 2.488,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Liapos",
-      "track": "SimRushWeek-5",
-      "time": 65.848,
-      "delta": null,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3469,7 +3469,7 @@ const FALLBACK = {
       "best_improvement_pct": null
     },
     "Cbeikos": {
-      "pbs": 65,
+      "pbs": 66,
       "tracks_improved": 8,
       "best_improvement_pct": 20.38
     },
@@ -3569,81 +3569,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-11-30T21:10:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🥁 Νταούλι και ζουρνάς για τον **Liapos**: 243.053s στην «SimRushWeek9» - γλέντι ως το πρωί!\nΗ πίστα ρωτάει για σένα! 📞",
-      "tag": "announcement",
-      "id": "rd-4a22be77fa",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 243.053
-      },
-      "created_at": "2026-11-30T21:10:05+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-30T21:15:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🕹️ Combo x2 για τον **Liapos**: 243.053s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-760bd9def4",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 243.053
-      },
-      "created_at": "2026-11-30T21:15:03+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-11-30T21:20:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n😏 Ωραία, ο **Liapos** έπιασε 240.406s... Θα το πω στη μάνα μου, αυτή καταλαβαίνει!\nΤα props δεν θα αντικατασταθούν μόνα τους! 🔧",
-      "tag": "announcement",
-      "id": "rd-d8f96b8b11",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 240.406
-      },
-      "created_at": "2026-11-30T21:20:05+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-11-30T21:25:03+00:00",
       "text": "[5inch] «SimRushWeek9»\n🍀 Τυχερός στις τέσσερις ο **Liapos**: 211.483s! Το καζίνο κλαίει! 🎲",
@@ -4069,6 +3994,81 @@ const FALLBACK = {
       },
       "created_at": "2026-12-01T20:35:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-02T03:20:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🧤 Με γυμνά χέρια και γυμνή αυτοπεποίθηση: **Cbeikos** -> 154.487s!\nΤο τρένο δεν περιμένει! 🚂",
+      "tag": "announcement",
+      "id": "rd-8e042d51a2",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Cbeikos"
+      ],
+      "pilot_ids": [
+        "cbeikos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 154.487
+      },
+      "created_at": "2026-12-02T03:20:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-02T03:20:08+00:00",
+      "text": "🎯 Ο σκοπευτής @dimbazus έχει κλειδώσει: 0.316s από τον Liapos!",
+      "tag": "announcement",
+      "id": "rd-38bd40326f",
+      "event_type": "TEASER",
+      "category": "rivalries",
+      "priority": "normal",
+      "pilots": [
+        "Liapos",
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "liapos",
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-02T03:20:08+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-02T03:25:02+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🔋 Η μπαταρία ζορίστηκε, ο **Cbeikos** όχι: 143.864s στην «SimRushWeek9»!\nΜην κοιτάτε εδώ, κοιτάξτε τις πύλες σας! 👀",
+      "tag": "announcement",
+      "id": "rd-87e7a9ef74",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Cbeikos"
+      ],
+      "pilot_ids": [
+        "cbeikos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 143.864
+      },
+      "created_at": "2026-12-02T03:25:02+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4286,13 +4286,13 @@ const FALLBACK = {
         "previous_position": 3,
         "position_change": -1,
         "comparison_period": "previous_24h",
-        "best_time": 160.423,
-        "previous_best_time": 163.107,
-        "time_improvement": 2.684,
+        "best_time": 154.487,
+        "previous_best_time": 160.423,
+        "time_improvement": 5.936,
         "first_time": 237.583
       },
       "stats": {
-        "pbs": 65,
+        "pbs": 66,
         "tracks_improved": 8,
         "best_improvement_pct": 20.38
       }

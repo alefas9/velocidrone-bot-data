@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-02T19:40:03+00:00",
+  "generated_at": "2026-12-02T19:45:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1189,8 +1189,8 @@ const FALLBACK = {
         "prev_time": 172.088,
         "improvements": 8,
         "user_id": 155181,
-        "pos_24h": 6,
-        "pos_change_24h": 0
+        "pos_24h": 5,
+        "pos_change_24h": -1
       },
       {
         "pilot": "dimbazus",
@@ -1201,8 +1201,8 @@ const FALLBACK = {
         "prev_time": 173.573,
         "improvements": 9,
         "user_id": 309918,
-        "pos_24h": 5,
-        "pos_change_24h": -2
+        "pos_24h": 6,
+        "pos_change_24h": -1
       },
       {
         "pilot": "mpiskotaki",
@@ -1219,7 +1219,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 27.33
+      "TettixPro": 27.42
     },
     "race_to_top": [
       {
@@ -3530,15 +3530,6 @@ const FALLBACK = {
       "days": 25,
       "class": "5inch",
       "opened": false
-    },
-    {
-      "leader": "dimbazus",
-      "chaser": "Liapos",
-      "gap": 1.768,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 1.768
     }
   ],
   "track_reveal": {
@@ -4349,8 +4340,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 7,
-        "previous_position": 5,
-        "position_change": -2,
+        "previous_position": 6,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 170.32,
         "previous_best_time": 173.573,
@@ -4486,8 +4477,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 6,
-        "previous_position": 6,
-        "position_change": 0,
+        "previous_position": 5,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 170.004,
         "previous_best_time": 172.088,

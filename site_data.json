@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-02T19:55:02+00:00",
+  "generated_at": "2026-12-02T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1210,7 +1210,7 @@
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 27.58
+      "TettixPro": 27.67
     },
     "race_to_top": [
       {
@@ -1248,7 +1248,26 @@
     ]
   },
   "duels": {
-    "active": [],
+    "active": [
+      {
+        "id": "duel-c5b411fea82b",
+        "pilot_a": "Liapos",
+        "pilot_b": "dimbazus",
+        "pilot_a_id": "liapos",
+        "pilot_b_id": "dimbazus",
+        "track": "SimRushWeek9",
+        "class": null,
+        "status": "active",
+        "created_at": "2026-12-02T19:58:08+00:00",
+        "deadline": "2026-12-03T19:58:08+00:00",
+        "best_time_a": null,
+        "best_time_b": null,
+        "winner": null,
+        "resolved_at": null,
+        "announced_by": "race_director",
+        "related_message_id": "rd-5759190d17"
+      }
+    ],
     "recent_resolved": [
       {
         "id": "duel-c5def778f9de",
@@ -3542,56 +3561,6 @@
   },
   "race_director_messages": [
     {
-      "date": "2026-12-01T13:30:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🎯 Ακαριαίο χτύπημα: ο **mpiskotaki** με 206.973s! Δεν το είδαμε καν να 'ρχεται!",
-      "tag": "announcement",
-      "id": "rd-c7b97fd17e",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "mpiskotaki"
-      ],
-      "pilot_ids": [
-        "mpiskotaki"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 206.973
-      },
-      "created_at": "2026-12-01T13:30:03+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-01T15:35:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🧤 Με τα γάντια πιάστηκε: ο **TettixPro** έκανε 171.690s — καθαρή δουλειά! 🫧\nΤο #1 δεν υπερασπίζεται τον εαυτό του! 🛡️",
-      "tag": "announcement",
-      "id": "rd-3e75cc652f",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "TettixPro"
-      ],
-      "pilot_ids": [
-        "tettixpro"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 171.69
-      },
-      "created_at": "2026-12-01T15:35:03+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-01T16:20:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🎭 Plot twist! Ο **TettixPro** αφαίρεσε τον τίτλο από τον **DedalosFPV** - 111.848s στην «SimRushWeek9»! Το στέμμα βαραίνει... 👑\nΟ χάρτης φωνάζει το όνομά σου! 🗣️",
       "tag": "announcement",
@@ -4045,6 +4014,53 @@
         "days": 1
       },
       "created_at": "2026-12-02T19:50:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-02T19:58:09+00:00",
+      "text": "🥊 ΞΕΚΙΝΗΣΕ ΤΟ ΜΠΑΡΑΖ: @Liapos vs @dimbazus στην «SimRushWeek9»! Προθεσμία: 1 μέρες - καλή τύχη και οι δύο! 🏁",
+      "tag": "announcement",
+      "id": "rd-5759190d17",
+      "event_type": "OFFICIAL_DUEL",
+      "category": "duels",
+      "priority": "high",
+      "pilots": [
+        "Liapos",
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "liapos",
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": "duel-c5b411fea82b",
+      "metadata": {
+        "days": 1,
+        "deadline": "2026-12-03T19:58:08+00:00"
+      },
+      "created_at": "2026-12-02T19:58:09+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-02T20:00:01+00:00",
+      "text": "📰 ΤΑ ΝΕΑ ΤΗΣ ΠΙΣΤΑΣ — «SimRushWeek9»\n🥇 **TettixPro**  111.848s\n🥈 **DedalosFPV**  115.125s  (+3.277s)\n🥉 **Cbeikos**  131.815s  (+19.967s)\n**4.** **tomahok**  149.390s  (+37.542s)\n**5.** **Agorastos**  168.714s  (+56.866s)\n**6.** **Liapos**  170.004s  (+58.156s)\n**7.** **dimbazus**  170.320s  (+58.472s)\n**8.** **mpiskotaki**  206.973s  (+95.125s)\n\n📈 **Εβδομαδιαία στατιστικά:** 76 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (76).",
+      "tag": "announcement",
+      "id": "rd-30f7d712ad",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-02T20:00:01+00:00",
       "expires_at": null
     }
   ],

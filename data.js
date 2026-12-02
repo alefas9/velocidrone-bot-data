@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-02T16:15:02+00:00",
+  "generated_at": "2026-12-02T16:20:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1129,8 +1129,8 @@ const FALLBACK = {
         "prev_time": 171.69,
         "improvements": 2,
         "user_id": 372096,
-        "pos_24h": 5,
-        "pos_change_24h": 4
+        "pos_24h": 1,
+        "pos_change_24h": 0
       },
       {
         "pilot": "DedalosFPV",
@@ -1141,8 +1141,8 @@ const FALLBACK = {
         "prev_time": 116.492,
         "improvements": 14,
         "user_id": 387184,
-        "pos_24h": 1,
-        "pos_change_24h": -1
+        "pos_24h": 2,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Cbeikos",
@@ -1153,8 +1153,8 @@ const FALLBACK = {
         "prev_time": 143.864,
         "improvements": 10,
         "user_id": 258063,
-        "pos_24h": 3,
-        "pos_change_24h": 0
+        "pos_24h": 4,
+        "pos_change_24h": 1
       },
       {
         "pilot": "tomahok",
@@ -1165,8 +1165,8 @@ const FALLBACK = {
         "prev_time": 157.242,
         "improvements": 4,
         "user_id": 17641,
-        "pos_24h": 2,
-        "pos_change_24h": -2
+        "pos_24h": 3,
+        "pos_change_24h": -1
       },
       {
         "pilot": "Liapos",
@@ -1189,8 +1189,8 @@ const FALLBACK = {
         "prev_time": 173.573,
         "improvements": 9,
         "user_id": 309918,
-        "pos_24h": 4,
-        "pos_change_24h": -2
+        "pos_24h": 5,
+        "pos_change_24h": -1
       },
       {
         "pilot": "Agorastos",
@@ -1219,7 +1219,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 23.92
+      "TettixPro": 24.0
     },
     "race_to_top": [
       {
@@ -3534,15 +3534,6 @@ const FALLBACK = {
     },
     {
       "leader": "dimbazus",
-      "chaser": "TettixPro",
-      "gap": 1.37,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 1.37
-    },
-    {
-      "leader": "dimbazus",
       "chaser": "Liapos",
       "gap": 1.768,
       "days": 0,
@@ -4283,8 +4274,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 3,
-        "previous_position": 3,
-        "position_change": 0,
+        "previous_position": 4,
+        "position_change": 1,
         "comparison_period": "previous_24h",
         "best_time": 131.815,
         "previous_best_time": 143.864,
@@ -4320,8 +4311,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 2,
-        "previous_position": 1,
-        "position_change": -1,
+        "previous_position": 2,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 115.125,
         "previous_best_time": 116.492,
@@ -4357,8 +4348,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 6,
-        "previous_position": 4,
-        "position_change": -2,
+        "previous_position": 5,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 170.32,
         "previous_best_time": 173.573,
@@ -4582,8 +4573,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 1,
-        "previous_position": 5,
-        "position_change": 4,
+        "previous_position": 1,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 111.848,
         "previous_best_time": 171.69,
@@ -4619,8 +4610,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 4,
-        "previous_position": 2,
-        "position_change": -2,
+        "previous_position": 3,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 149.39,
         "previous_best_time": 157.242,

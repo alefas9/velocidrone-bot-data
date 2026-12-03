@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T03:20:03+00:00",
+  "generated_at": "2026-12-03T03:25:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1153,8 +1153,8 @@ const FALLBACK = {
         "prev_time": 143.864,
         "improvements": 10,
         "user_id": 258063,
-        "pos_24h": 4,
-        "pos_change_24h": 1
+        "pos_24h": 3,
+        "pos_change_24h": 0
       },
       {
         "pilot": "tomahok",
@@ -1165,8 +1165,8 @@ const FALLBACK = {
         "prev_time": 157.242,
         "improvements": 4,
         "user_id": 17641,
-        "pos_24h": 3,
-        "pos_change_24h": -1
+        "pos_24h": 4,
+        "pos_change_24h": 0
       },
       {
         "pilot": "dimbazus",
@@ -1219,7 +1219,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 35.0
+      "TettixPro": 35.08
     },
     "race_to_top": [
       {
@@ -4295,8 +4295,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 3,
-        "previous_position": 4,
-        "position_change": 1,
+        "previous_position": 3,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 131.815,
         "previous_best_time": 143.864,
@@ -4631,8 +4631,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 4,
-        "previous_position": 3,
-        "position_change": -1,
+        "previous_position": 4,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 149.39,
         "previous_best_time": 157.242,

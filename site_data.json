@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T08:15:02+00:00",
+  "generated_at": "2026-12-03T08:20:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1210,7 +1210,7 @@
     ],
     "hours_at_top": {
       "DedalosFPV": 51.67,
-      "TettixPro": 39.92
+      "TettixPro": 40.0
     },
     "race_to_top": [
       {

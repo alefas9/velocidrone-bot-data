@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T19:50:03+00:00",
+  "generated_at": "2026-12-03T19:55:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -48,16 +48,16 @@ const FALLBACK = {
         "pilot_id": "tomahok"
       },
       {
+        "pilot": "Agorastos",
+        "time": 161.858,
+        "quad": "Bahamut",
+        "pilot_id": "agorastos"
+      },
+      {
         "pilot": "dimbazus",
         "time": 165.761,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
-      },
-      {
-        "pilot": "Agorastos",
-        "time": 168.714,
-        "quad": "Bahamut",
-        "pilot_id": "agorastos"
       },
       {
         "pilot": "Liapos",
@@ -1187,28 +1187,28 @@ const FALLBACK = {
         "pos_change_24h": -1
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "Agorastos",
         "class": "5inch",
         "pos": 6,
+        "time": 161.858,
+        "first_time": 289.734,
+        "prev_time": 168.714,
+        "improvements": 13,
+        "user_id": 128161,
+        "pos_24h": 5,
+        "pos_change_24h": -1
+      },
+      {
+        "pilot": "dimbazus",
+        "class": "5inch",
+        "pos": 7,
         "time": 165.761,
         "first_time": 313.725,
         "prev_time": 169.836,
         "improvements": 11,
         "user_id": 309918,
         "pos_24h": 7,
-        "pos_change_24h": 1
-      },
-      {
-        "pilot": "Agorastos",
-        "class": "5inch",
-        "pos": 7,
-        "time": 168.714,
-        "first_time": 289.734,
-        "prev_time": 173.574,
-        "improvements": 12,
-        "user_id": 128161,
-        "pos_24h": 5,
-        "pos_change_24h": -2
+        "pos_change_24h": 0
       },
       {
         "pilot": "Liapos",
@@ -1238,7 +1238,7 @@ const FALLBACK = {
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 0.58
+      "ZOUP": 0.67
     },
     "race_to_top": [
       {
@@ -1247,7 +1247,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Agorastos",
-        "improvements": 12
+        "improvements": 13
       },
       {
         "pilot": "dimbazus",
@@ -1358,6 +1358,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek9",
+      "time": 161.858,
+      "delta": 6.856,
+      "date": "2026-12-03T21:50:02+02:00"
+    },
     {
       "pilot": "ZOUP",
       "track": "SimRushWeek9",
@@ -3450,13 +3457,6 @@ const FALLBACK = {
       "time": 120.871,
       "delta": 1.318,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "DedalosFPV",
-      "track": "SimRushWeek-5",
-      "time": 40.455,
-      "delta": 7.47,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3481,7 +3481,7 @@ const FALLBACK = {
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 89,
+      "pbs": 90,
       "tracks_improved": 10,
       "best_improvement_pct": 11.76
     },
@@ -3558,23 +3558,6 @@ const FALLBACK = {
   },
   "hot_battles": [
     {
-      "leader": "Agorastos",
-      "chaser": "Liapos",
-      "gap": 1.29,
-      "days": 26,
-      "class": "5inch",
-      "opened": false
-    },
-    {
-      "leader": "dimbazus",
-      "chaser": "Liapos",
-      "gap": 0.168,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 0.168
-    },
-    {
       "leader": "Liapos",
       "chaser": "dimbazus",
       "gap": 0.316,
@@ -3585,12 +3568,12 @@ const FALLBACK = {
     },
     {
       "leader": "Agorastos",
-      "chaser": "dimbazus",
-      "gap": 1.122,
+      "chaser": "Liapos",
+      "gap": 1.29,
       "days": 0,
       "class": "5inch",
       "opened": true,
-      "was_gap": 1.122
+      "was_gap": 1.29
     },
     {
       "leader": "ZOUP",
@@ -3600,6 +3583,24 @@ const FALLBACK = {
       "class": "5inch",
       "opened": true,
       "was_gap": 0.306
+    },
+    {
+      "leader": "Agorastos",
+      "chaser": "dimbazus",
+      "gap": 3.903,
+      "days": 0,
+      "class": "5inch",
+      "opened": true,
+      "was_gap": 1.122
+    },
+    {
+      "leader": "dimbazus",
+      "chaser": "Liapos",
+      "gap": 4.243,
+      "days": 0,
+      "class": "5inch",
+      "opened": true,
+      "was_gap": 0.168
     }
   ],
   "track_reveal": {
@@ -3620,31 +3621,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-01T20:30:06+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🦜 Νιάου νιάου ο **Agorastos**: 173.574s στην «SimRushWeek9» - η γατούλα βρήκε το ποντίκι!\nΚράτα γκάζι, μην κοιτάς το Discord! 📵",
-      "tag": "announcement",
-      "id": "rd-36969f2ec3",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 173.574
-      },
-      "created_at": "2026-12-01T20:30:06+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-01T20:35:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🪫 Χρειάζεται νέα μπαταρία; Όχι, νέο ρεκόρ: **Agorastos** -> 173.574s στην «SimRushWeek9»!",
@@ -4119,6 +4095,31 @@ const FALLBACK = {
       },
       "created_at": "2026-12-03T19:20:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-03T19:50:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n🪂 Ο **Agorastos** έκοψε τόσο χαμηλά που ζήτησε άδεια από το δημοτικό: 161.858s!\nΤο #1 δεν υπερασπίζεται τον εαυτό του! 🛡️",
+      "tag": "announcement",
+      "id": "rd-c6a893a684",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 161.858
+      },
+      "created_at": "2026-12-03T19:50:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4243,17 +4244,17 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 7,
+        "current_position": 6,
         "previous_position": 5,
-        "position_change": -2,
+        "position_change": -1,
         "comparison_period": "previous_24h",
-        "best_time": 168.714,
-        "previous_best_time": 173.574,
-        "time_improvement": 4.86,
+        "best_time": 161.858,
+        "previous_best_time": 168.714,
+        "time_improvement": 6.856,
         "first_time": 289.734
       },
       "stats": {
-        "pbs": 89,
+        "pbs": 90,
         "tracks_improved": 10,
         "best_improvement_pct": 11.76
       }
@@ -4406,9 +4407,9 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
-        "current_position": 6,
+        "current_position": 7,
         "previous_position": 7,
-        "position_change": 1,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 165.761,
         "previous_best_time": 169.836,

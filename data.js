@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T22:30:03+00:00",
+  "generated_at": "2026-12-03T22:35:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1195,8 +1195,8 @@ const FALLBACK = {
         "prev_time": 161.858,
         "improvements": 14,
         "user_id": 128161,
-        "pos_24h": 5,
-        "pos_change_24h": -1
+        "pos_24h": 6,
+        "pos_change_24h": 0
       },
       {
         "pilot": "dimbazus",
@@ -1207,8 +1207,8 @@ const FALLBACK = {
         "prev_time": 169.836,
         "improvements": 11,
         "user_id": 309918,
-        "pos_24h": 6,
-        "pos_change_24h": -1
+        "pos_24h": 5,
+        "pos_change_24h": -2
       },
       {
         "pilot": "Liapos",
@@ -1238,7 +1238,7 @@ const FALLBACK = {
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 3.25
+      "ZOUP": 3.33
     },
     "race_to_top": [
       {
@@ -3573,24 +3573,6 @@ const FALLBACK = {
       "class": "5inch",
       "opened": true,
       "was_gap": 0.306
-    },
-    {
-      "leader": "dimbazus",
-      "chaser": "Liapos",
-      "gap": 4.243,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 0.168
-    },
-    {
-      "leader": "Agorastos",
-      "chaser": "dimbazus",
-      "gap": 5.408,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 1.122
     }
   ],
   "track_reveal": {
@@ -4239,8 +4221,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 6,
-        "previous_position": 5,
-        "position_change": -1,
+        "previous_position": 6,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 160.353,
         "previous_best_time": 161.858,
@@ -4402,8 +4384,8 @@ const FALLBACK = {
         "track": "SimRushWeek9",
         "class": "5inch",
         "current_position": 7,
-        "previous_position": 6,
-        "position_change": -1,
+        "previous_position": 5,
+        "position_change": -2,
         "comparison_period": "previous_24h",
         "best_time": 165.761,
         "previous_best_time": 169.836,

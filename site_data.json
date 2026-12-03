@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T20:00:03+00:00",
+  "generated_at": "2026-12-03T20:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1229,7 +1229,7 @@
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 0.75
+      "ZOUP": 0.83
     },
     "race_to_top": [
       {
@@ -1271,7 +1271,8 @@
     ]
   },
   "duels": {
-    "active": [
+    "active": [],
+    "recent_resolved": [
       {
         "id": "duel-c5b411fea82b",
         "pilot_a": "Liapos",
@@ -1280,18 +1281,16 @@
         "pilot_b_id": "dimbazus",
         "track": "SimRushWeek9",
         "class": null,
-        "status": "active",
+        "status": "resolved",
         "created_at": "2026-12-02T19:58:08+00:00",
         "deadline": "2026-12-03T19:58:08+00:00",
         "best_time_a": null,
         "best_time_b": 165.761,
-        "winner": null,
-        "resolved_at": null,
+        "winner": "dimbazus",
+        "resolved_at": "2026-12-03T20:00:03.455966+00:00",
         "announced_by": "race_director",
         "related_message_id": "rd-5759190d17"
-      }
-    ],
-    "recent_resolved": [
+      },
       {
         "id": "duel-c5def778f9de",
         "pilot_a": "dimbazus",
@@ -3613,31 +3612,6 @@
   },
   "race_director_messages": [
     {
-      "date": "2026-12-01T20:35:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🪫 Χρειάζεται νέα μπαταρία; Όχι, νέο ρεκόρ: **Agorastos** -> 173.574s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-bc1e5deb1d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 173.574
-      },
-      "created_at": "2026-12-01T20:35:04+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-02T03:20:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🧤 Με γυμνά χέρια και γυμνή αυτοπεποίθηση: **Cbeikos** -> 154.487s!\nΤο τρένο δεν περιμένει! 🚂",
       "tag": "announcement",
@@ -4110,6 +4084,35 @@
         "time": 161.858
       },
       "created_at": "2026-12-03T19:50:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-03T20:00:03+00:00",
+      "text": "🥊 Duel\n🏆 Ο dimbazus κερδίζει το duel εναντίον του Liapos στο «SimRushWeek9» (ο Liapos δεν έβαλε χρόνο)!",
+      "tag": "announcement",
+      "id": "rd-913f3eb6ea",
+      "event_type": "DUEL_WIN",
+      "category": "duels",
+      "priority": "high",
+      "pilots": [
+        "Liapos",
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "liapos",
+        "dimbazus"
+      ],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": "duel-c5b411fea82b",
+      "metadata": {
+        "time_a": null,
+        "time_b": 165.761,
+        "winner": "dimbazus"
+      },
+      "created_at": "2026-12-03T20:00:03+00:00",
       "expires_at": null
     }
   ],

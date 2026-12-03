@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-03T19:20:03+00:00",
+  "generated_at": "2026-12-03T19:25:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "ZOUP",
-        "time": 103.824,
+        "time": 101.328,
         "quad": "LightSwitch",
         "pilot_id": "zoup"
       },
@@ -1130,10 +1130,10 @@ const FALLBACK = {
         "pilot": "ZOUP",
         "class": "5inch",
         "pos": 1,
-        "time": 103.824,
+        "time": 101.328,
         "first_time": 103.824,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 103.824,
+        "improvements": 2,
         "user_id": 35025,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1238,7 +1238,7 @@ const FALLBACK = {
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 0.08
+      "ZOUP": 0.17
     },
     "race_to_top": [
       {
@@ -1275,7 +1275,7 @@ const FALLBACK = {
       },
       {
         "pilot": "ZOUP",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1358,6 +1358,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "ZOUP",
+      "track": "SimRushWeek9",
+      "time": 101.328,
+      "delta": 2.496,
+      "date": "2026-12-03T21:20:02+02:00"
+    },
     {
       "pilot": "ZOUP",
       "track": "SimRushWeek9",
@@ -3450,18 +3457,11 @@ const FALLBACK = {
       "time": 40.455,
       "delta": 7.47,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "DedalosFPV",
-      "track": "SimRushWeek-5",
-      "time": 39.183,
-      "delta": 1.272,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
     "ZOUP": {
-      "pbs": 48,
+      "pbs": 49,
       "tracks_improved": 8,
       "best_improvement_pct": 5.43
     },
@@ -3558,14 +3558,6 @@ const FALLBACK = {
   },
   "hot_battles": [
     {
-      "leader": "ZOUP",
-      "chaser": "TettixPro",
-      "gap": 0.306,
-      "days": 0,
-      "class": "5inch",
-      "opened": false
-    },
-    {
       "leader": "Agorastos",
       "chaser": "Liapos",
       "gap": 1.29,
@@ -3599,6 +3591,15 @@ const FALLBACK = {
       "class": "5inch",
       "opened": true,
       "was_gap": 1.122
+    },
+    {
+      "leader": "ZOUP",
+      "chaser": "TettixPro",
+      "gap": 2.802,
+      "days": 0,
+      "class": "5inch",
+      "opened": true,
+      "was_gap": 0.306
     }
   ],
   "track_reveal": {
@@ -3619,31 +3620,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-01T20:20:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🎊 Κομφετί στην εξέδρα: ο **Agorastos** με 178.646s - το γλέντι ξεκίνησε!\nΡίξε άλλη μια μπαταρία! 🔋",
-      "tag": "announcement",
-      "id": "rd-652c4392f1",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 178.646
-      },
-      "created_at": "2026-12-01T20:20:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-01T20:30:06+00:00",
       "text": "[5inch] «SimRushWeek9»\n🦜 Νιάου νιάου ο **Agorastos**: 173.574s στην «SimRushWeek9» - η γατούλα βρήκε το ποντίκι!\nΚράτα γκάζι, μην κοιτάς το Discord! 📵",
@@ -4116,6 +4092,32 @@ const FALLBACK = {
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-12-03T19:15:08+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-03T19:20:04+00:00",
+      "text": "[5inch] «SimRushWeek9»\n💣 Έσκασε το κεφάλι του leaderboard: **ZOUP** με 101.328s!\nΗ πίστα ρωτάει για σένα! 📞",
+      "tag": "announcement",
+      "id": "rd-05fd1fd39d",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "ZOUP"
+      ],
+      "pilot_ids": [
+        "zoup"
+      ],
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 101.328,
+        "position": 1
+      },
+      "created_at": "2026-12-03T19:20:04+00:00",
       "expires_at": null
     }
   ],
@@ -4733,13 +4735,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 103.824,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 101.328,
+        "previous_best_time": 103.824,
+        "time_improvement": 2.496,
         "first_time": 103.824
       },
       "stats": {
-        "pbs": 48,
+        "pbs": 49,
         "tracks_improved": 8,
         "best_improvement_pct": 5.43
       }

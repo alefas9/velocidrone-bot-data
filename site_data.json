@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-04T19:55:03+00:00",
+  "generated_at": "2026-12-04T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1229,7 +1229,7 @@
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 24.67
+      "ZOUP": 24.75
     },
     "race_to_top": [
       {
@@ -3566,31 +3566,6 @@
   },
   "race_director_messages": [
     {
-      "date": "2026-12-02T03:35:05+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🗡️ Χρόνος κατά μέτωπο από τον **Cbeikos**: 131.815s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-52e721bbdc",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Cbeikos"
-      ],
-      "pilot_ids": [
-        "cbeikos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 131.815
-      },
-      "created_at": "2026-12-02T03:35:05+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-02T19:05:03+00:00",
       "text": "[5inch] «SimRushWeek9»\n🔋 Η μπαταρία ζορίστηκε, ο **Agorastos** όχι: 168.714s στην «SimRushWeek9»!",
       "tag": "announcement",
@@ -4067,6 +4042,25 @@
         "time": 160.033
       },
       "created_at": "2026-12-04T19:35:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-04T20:00:02+00:00",
+      "text": "📺 ΡΕΠΟΡΤΑΖ ΑΓΩΝΙΣΤΙΚΗΣ — «SimRushWeek9»\n🥇 **ZOUP**  101.328s\n🥈 **TettixPro**  104.130s  (+2.802s)\n🥉 **DedalosFPV**  115.125s  (+13.797s)\n**4.** **Cbeikos**  131.815s  (+30.487s)\n**5.** **tomahok**  149.390s  (+48.062s)\n**6.** **Agorastos**  160.033s  (+58.705s)\n**7.** **dimbazus**  165.761s  (+64.433s)\n**8.** **Liapos**  170.004s  (+68.676s)\n**9.** **mpiskotaki**  206.973s  (+105.645s)\n\n📈 **Εβδομαδιαία στατιστικά:** 78 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (78).",
+      "tag": "announcement",
+      "id": "rd-9e1daa6aac",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek9",
+      "class": null,
+      "week": 9,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-04T20:00:02+00:00",
       "expires_at": null
     }
   ],

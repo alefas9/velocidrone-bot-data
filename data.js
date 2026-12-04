@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-04T20:00:03+00:00",
+  "generated_at": "2026-12-04T20:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
@@ -1238,7 +1238,7 @@ const FALLBACK = {
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 24.75
+      "ZOUP": 24.83
     },
     "race_to_top": [
       {
@@ -3575,31 +3575,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-12-02T19:05:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🔋 Η μπαταρία ζορίστηκε, ο **Agorastos** όχι: 168.714s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-2bdbfbf786",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 168.714
-      },
-      "created_at": "2026-12-02T19:05:03+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-02T19:05:05+00:00",
       "text": "🥊 Στο ρινγκ της «»: @dimbazus απέχει 0.316s από τον Liapos!",
       "tag": "announcement",
@@ -4070,6 +4045,25 @@ const FALLBACK = {
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-12-04T20:00:02+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-04T20:00:03+00:00",
+      "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **151** πόντοι\n🥈 TettixPro — **127** πόντοι\n🥉 DedalosFPV — **119** πόντοι\n**4.** Exo_FPV — **86** πόντοι\n**5.** Cbeikos — **77** πόντοι\n**6.** tomahok — **68** πόντοι\n**7.** dimbazus — **46** πόντοι\n**8.** Liapos — **42** πόντοι\n**9.** Agorastos — **38** πόντοι\n**10.** anthunder — **36** πόντοι",
+      "tag": "announcement",
+      "id": "rd-398ef2d4b5",
+      "event_type": "SEASON_STANDINGS",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": "5inch",
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-04T20:00:03+00:00",
       "expires_at": null
     }
   ],

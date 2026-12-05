@@ -9,70 +9,13 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-05T18:15:03+00:00",
+  "generated_at": "2026-12-05T18:20:02+00:00",
   "season": 2026,
-  "current_track": "SimRushWeek9",
-  "week_no": 9,
+  "current_track": "SimRushWeek10",
+  "week_no": 10,
   "rounds_completed": 9,
-  "track_display": "Sim Rush Week 9",
-  "current_leaderboard": {
-    "5inch": [
-      {
-        "pilot": "ZOUP",
-        "time": 101.273,
-        "quad": "LightSwitch",
-        "pilot_id": "zoup"
-      },
-      {
-        "pilot": "TettixPro",
-        "time": 104.13,
-        "quad": "Bahamut",
-        "pilot_id": "tettixpro"
-      },
-      {
-        "pilot": "DedalosFPV",
-        "time": 113.791,
-        "quad": "Bahamut",
-        "pilot_id": "dedalosfpv"
-      },
-      {
-        "pilot": "Cbeikos",
-        "time": 131.815,
-        "quad": "Five33 Switchback",
-        "pilot_id": "cbeikos"
-      },
-      {
-        "pilot": "tomahok",
-        "time": 149.39,
-        "quad": "Five33 Switchback",
-        "pilot_id": "tomahok"
-      },
-      {
-        "pilot": "Agorastos",
-        "time": 160.033,
-        "quad": "Bahamut",
-        "pilot_id": "agorastos"
-      },
-      {
-        "pilot": "dimbazus",
-        "time": 165.761,
-        "quad": "Bahamut",
-        "pilot_id": "dimbazus"
-      },
-      {
-        "pilot": "Liapos",
-        "time": 170.004,
-        "quad": "Bahamut",
-        "pilot_id": "liapos"
-      },
-      {
-        "pilot": "mpiskotaki",
-        "time": 206.973,
-        "quad": "Five33 Switchback",
-        "pilot_id": "mpiskotaki"
-      }
-    ]
-  },
+  "track_display": "Sim Rush Week 10",
+  "current_leaderboard": {},
   "season_standings": {
     "5inch": [
       {
@@ -1241,159 +1184,9 @@ const FALLBACK = {
     }
   },
   "insights": {
-    "pilots": [
-      {
-        "pilot": "ZOUP",
-        "class": "5inch",
-        "pos": 1,
-        "time": 101.273,
-        "first_time": 103.824,
-        "prev_time": 101.328,
-        "improvements": 3,
-        "user_id": 35025,
-        "pos_24h": 1,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "TettixPro",
-        "class": "5inch",
-        "pos": 2,
-        "time": 104.13,
-        "first_time": 171.69,
-        "prev_time": 107.428,
-        "improvements": 4,
-        "user_id": 372096,
-        "pos_24h": 2,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "DedalosFPV",
-        "class": "5inch",
-        "pos": 3,
-        "time": 113.791,
-        "first_time": 251.505,
-        "prev_time": 115.125,
-        "improvements": 15,
-        "user_id": 387184,
-        "pos_24h": 3,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "Cbeikos",
-        "class": "5inch",
-        "pos": 4,
-        "time": 131.815,
-        "first_time": 237.583,
-        "prev_time": 143.864,
-        "improvements": 10,
-        "user_id": 258063,
-        "pos_24h": 4,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "tomahok",
-        "class": "5inch",
-        "pos": 5,
-        "time": 149.39,
-        "first_time": 173.783,
-        "prev_time": 157.242,
-        "improvements": 4,
-        "user_id": 17641,
-        "pos_24h": 5,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "Agorastos",
-        "class": "5inch",
-        "pos": 6,
-        "time": 160.033,
-        "first_time": 289.734,
-        "prev_time": 160.353,
-        "improvements": 15,
-        "user_id": 128161,
-        "pos_24h": 6,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "dimbazus",
-        "class": "5inch",
-        "pos": 7,
-        "time": 165.761,
-        "first_time": 313.725,
-        "prev_time": 169.836,
-        "improvements": 11,
-        "user_id": 309918,
-        "pos_24h": 7,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "Liapos",
-        "class": "5inch",
-        "pos": 8,
-        "time": 170.004,
-        "first_time": 267.202,
-        "prev_time": 172.088,
-        "improvements": 8,
-        "user_id": 155181,
-        "pos_24h": 8,
-        "pos_change_24h": 0
-      },
-      {
-        "pilot": "mpiskotaki",
-        "class": "5inch",
-        "pos": 9,
-        "time": 206.973,
-        "first_time": 239.552,
-        "prev_time": 238.305,
-        "improvements": 3,
-        "user_id": 320097,
-        "pos_24h": 9,
-        "pos_change_24h": 0
-      }
-    ],
-    "hours_at_top": {
-      "DedalosFPV": 51.67,
-      "TettixPro": 50.92,
-      "ZOUP": 47.0
-    },
-    "race_to_top": [
-      {
-        "pilot": "DedalosFPV",
-        "improvements": 15
-      },
-      {
-        "pilot": "Agorastos",
-        "improvements": 15
-      },
-      {
-        "pilot": "dimbazus",
-        "improvements": 11
-      },
-      {
-        "pilot": "Cbeikos",
-        "improvements": 10
-      },
-      {
-        "pilot": "Liapos",
-        "improvements": 8
-      },
-      {
-        "pilot": "TettixPro",
-        "improvements": 4
-      },
-      {
-        "pilot": "tomahok",
-        "improvements": 4
-      },
-      {
-        "pilot": "ZOUP",
-        "improvements": 3
-      },
-      {
-        "pilot": "mpiskotaki",
-        "improvements": 3
-      }
-    ]
+    "pilots": [],
+    "hours_at_top": {},
+    "race_to_top": []
   },
   "duels": {
     "active": [],
@@ -3656,65 +3449,26 @@ const FALLBACK = {
       "best_improvement_pct": 13.15
     }
   },
-  "pilot_of_the_week": {
-    "pilot": "DedalosFPV",
-    "track": "SimRushWeek9",
-    "first_time": 251.505,
-    "best_time": 113.791,
-    "improvement_pct": 54.76,
-    "position": 3,
-    "pb_events": 15,
-    "criteria": {
-      "top_n": 8,
-      "min_pb_events": 3,
-      "rule": "Μεγαλύτερη % βελτίωση μεταξύ πιλότων του top-8 με >= 3 PBs στην πίστα."
-    },
-    "week": 9
-  },
+  "pilot_of_the_week": null,
   "hot_battles": [],
   "track_reveal": {
-    "track": "SimRushWeek9",
-    "track_id": 41319,
-    "title": "TRACK REVEAL · SimRushWeek9",
-    "youtube": "https://www.youtube.com/watch?v=I3KX6b2DDkg&t=1s",
-    "youtube_id": "I3KX6b2DDkg",
-    "youtube_url": "https://www.youtube.com/watch?v=I3KX6b2DDkg",
-    "reveal_date": "2026-11-28T22:07:48.988207",
+    "track": "SimRushWeek10",
+    "track_id": 41596,
+    "title": "TRACK REVEAL · SimRushWeek10",
+    "youtube": "https://www.youtube.com/watch?v=n7uuTI6yq-4",
+    "youtube_id": "n7uuTI6yq-4",
+    "youtube_url": "https://www.youtube.com/watch?v=n7uuTI6yq-4",
+    "reveal_date": "2026-12-05T20:15:48.075964",
     "race_start": null,
-    "race_end": "2026-12-05T18:06:05.399373",
-    "status": "ended",
+    "race_end": null,
+    "status": "active",
     "briefing": {
-      "id": "rd-965a811585",
-      "text": "📢 Άνοιξε ο διάδρομος: «SimRushWeek9»! Καλημέρα και καλές προσγειώσεις! 🛬\n(Auto Leaderboard Upload: ON)",
-      "created_at": "2026-11-28T20:07:49+00:00"
+      "id": "rd-3a8ff81e70",
+      "text": "📢 Ετοιμαστείτε: «SimRushWeek10» περιμένει! Όριο το ταλέντο σας (και τα props σας). 🔥\n(Auto Leaderboard Upload: ON)",
+      "created_at": "2026-12-05T18:15:48+00:00"
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-02T21:40:07+00:00",
-      "text": "🎬 Κλιφχάνγκερ! @Liapos vs dimbazus - 0.168s! Η συνέχεια στο επόμενο επεισόδιο!",
-      "tag": "announcement",
-      "id": "rd-516c374904",
-      "event_type": "TEASER",
-      "category": "rivalries",
-      "priority": "normal",
-      "pilots": [
-        "dimbazus",
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "dimbazus",
-        "liapos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-02T21:40:07+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-02T22:35:05+00:00",
       "text": "[5inch] «SimRushWeek9»\n🔋 Η μπαταρία ζορίστηκε, ο **dimbazus** όχι: 165.761s στην «SimRushWeek9»!\nΜην κοιτάτε εδώ, κοιτάξτε τις πύλες σας! 👀",
@@ -4164,6 +3918,25 @@ const FALLBACK = {
       "metadata": {},
       "created_at": "2026-12-05T16:06:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-05T18:15:48+00:00",
+      "text": "📢 Ετοιμαστείτε: «SimRushWeek10» περιμένει! Όριο το ταλέντο σας (και τα props σας). 🔥\n(Auto Leaderboard Upload: ON)",
+      "tag": "announcement",
+      "id": "rd-3a8ff81e70",
+      "event_type": "WEEK_ANNOUNCE",
+      "category": "track_reveal",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek10",
+      "class": null,
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-05T18:15:48+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4315,18 +4088,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 6,
-        "previous_position": 6,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 160.033,
-        "previous_best_time": 160.353,
-        "time_improvement": 0.32,
-        "first_time": 289.734
-      },
+      "current_week": null,
       "stats": {
         "pbs": 92,
         "tracks_improved": 10,
@@ -4404,18 +4166,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 4,
-        "previous_position": 4,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 131.815,
-        "previous_best_time": 143.864,
-        "time_improvement": 12.049,
-        "first_time": 237.583
-      },
+      "current_week": null,
       "stats": {
         "pbs": 68,
         "tracks_improved": 8,
@@ -4441,18 +4192,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 3,
-        "previous_position": 3,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 113.791,
-        "previous_best_time": 115.125,
-        "time_improvement": 1.334,
-        "first_time": 251.505
-      },
+      "current_week": null,
       "stats": {
         "pbs": 94,
         "tracks_improved": 10,
@@ -4478,18 +4218,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 7,
-        "previous_position": 7,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 165.761,
-        "previous_best_time": 169.836,
-        "time_improvement": 4.075,
-        "first_time": 313.725
-      },
+      "current_week": null,
       "stats": {
         "pbs": 100,
         "tracks_improved": 10,
@@ -4615,18 +4344,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 8,
-        "previous_position": 8,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 170.004,
-        "previous_best_time": 172.088,
-        "time_improvement": 2.084,
-        "first_time": 267.202
-      },
+      "current_week": null,
       "stats": {
         "pbs": 42,
         "tracks_improved": 10,
@@ -4652,18 +4370,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 9,
-        "previous_position": 9,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 206.973,
-        "previous_best_time": 238.305,
-        "time_improvement": 31.332,
-        "first_time": 239.552
-      },
+      "current_week": null,
       "stats": {
         "pbs": 3,
         "tracks_improved": 1,
@@ -4715,18 +4422,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 2,
-        "previous_position": 2,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 104.13,
-        "previous_best_time": 107.428,
-        "time_improvement": 3.298,
-        "first_time": 171.69
-      },
+      "current_week": null,
       "stats": {
         "pbs": 38,
         "tracks_improved": 10,
@@ -4752,18 +4448,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 5,
-        "previous_position": 5,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 149.39,
-        "previous_best_time": 157.242,
-        "time_improvement": 7.852,
-        "first_time": 173.783
-      },
+      "current_week": null,
       "stats": {
         "pbs": 45,
         "tracks_improved": 9,
@@ -4815,18 +4500,7 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": {
-        "track": "SimRushWeek9",
-        "class": "5inch",
-        "current_position": 1,
-        "previous_position": 1,
-        "position_change": 0,
-        "comparison_period": "previous_24h",
-        "best_time": 101.273,
-        "previous_best_time": 101.328,
-        "time_improvement": 0.055,
-        "first_time": 103.824
-      },
+      "current_week": null,
       "stats": {
         "pbs": 50,
         "tracks_improved": 8,

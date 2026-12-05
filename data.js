@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-05T18:30:02+00:00",
+  "generated_at": "2026-12-05T18:35:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -153,6 +153,48 @@ const FALLBACK = {
         "podiums": 0,
         "best": null,
         "pilot_id": "gkfpv13"
+      }
+    ]
+  },
+  "championship_rules": {
+    "version": 1,
+    "points_table": [
+      25,
+      18,
+      15,
+      12,
+      10,
+      8,
+      6,
+      4,
+      2,
+      1
+    ],
+    "award_rule": "Οι βαθμοί απονέμονται ανά κλάση κατά την οριστικοποίηση της εβδομάδας, με βάση τον καλύτερο χρόνο κάθε πιλότου.",
+    "outside_table_rule": "Οι θέσεις πέρα από τον πίνακα βαθμών λαμβάνουν 0 βαθμούς.",
+    "season_rule": "Η βαθμολογία σεζόν είναι το άθροισμα των βαθμών που έχουν απονεμηθεί ανά κλάση.",
+    "tie_break": [
+      "Περισσότεροι βαθμοί",
+      "Περισσότερες νίκες",
+      "Περισσότερα βάθρα",
+      "Καλύτερος χρόνος",
+      "Όνομα (αλφαβητικά, χωρίς διάκριση πεζών/κεφαλαίων)"
+    ]
+  },
+  "participation_guidance": {
+    "version": 1,
+    "steps": [
+      {
+        "title": "Βρες την ενεργή πίστα",
+        "text": "Το Bot ανακοινώνει την πίστα της εβδομάδας στο Discord."
+      },
+      {
+        "title": "Ενεργοποίησε την αυτόματη καταγραφή",
+        "text": "Velocidrone → Options → Main Settings → Auto Leaderboard Upload: Yes."
+      },
+      {
+        "title": "Πέταξε και δες τον χρόνο σου",
+        "text": "Το Bot παρακολουθεί το leaderboard και ανακοινώνει τους νέους χρόνους ανά κλάση."
       }
     ]
   },

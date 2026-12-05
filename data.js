@@ -9,11 +9,11 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-05T16:05:02+00:00",
+  "generated_at": "2026-12-05T16:10:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek9",
   "week_no": 9,
-  "rounds_completed": 8,
+  "rounds_completed": 9,
   "track_display": "Sim Rush Week 9",
   "current_leaderboard": {
     "5inch": [
@@ -77,27 +77,35 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "ZOUP",
-        "points": 151,
-        "wins": 4,
-        "podiums": 7,
+        "points": 176,
+        "wins": 5,
+        "podiums": 8,
         "best": 40.165,
         "pilot_id": "zoup"
       },
       {
         "pilot": "TettixPro",
-        "points": 127,
+        "points": 145,
         "wins": 1,
-        "podiums": 6,
+        "podiums": 7,
         "best": 34.337,
         "pilot_id": "tettixpro"
       },
       {
         "pilot": "DedalosFPV",
-        "points": 119,
+        "points": 134,
         "wins": 1,
-        "podiums": 4,
+        "podiums": 5,
         "best": 38.398,
         "pilot_id": "dedalosfpv"
+      },
+      {
+        "pilot": "Cbeikos",
+        "points": 89,
+        "wins": 0,
+        "podiums": 1,
+        "best": 50.665,
+        "pilot_id": "cbeikos"
       },
       {
         "pilot": "Exo_FPV",
@@ -108,16 +116,8 @@ const FALLBACK = {
         "pilot_id": "exo-fpv"
       },
       {
-        "pilot": "Cbeikos",
-        "points": 77,
-        "wins": 0,
-        "podiums": 1,
-        "best": 50.665,
-        "pilot_id": "cbeikos"
-      },
-      {
         "pilot": "tomahok",
-        "points": 68,
+        "points": 78,
         "wins": 0,
         "podiums": 0,
         "best": 49.423,
@@ -125,27 +125,27 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "points": 46,
+        "points": 52,
         "wins": 0,
         "podiums": 0,
         "best": 61.365,
         "pilot_id": "dimbazus"
       },
       {
-        "pilot": "Liapos",
-        "points": 42,
-        "wins": 0,
-        "podiums": 0,
-        "best": 56.973,
-        "pilot_id": "liapos"
-      },
-      {
         "pilot": "Agorastos",
-        "points": 38,
+        "points": 46,
         "wins": 0,
         "podiums": 0,
         "best": 54.528,
         "pilot_id": "agorastos"
+      },
+      {
+        "pilot": "Liapos",
+        "points": 46,
+        "wins": 0,
+        "podiums": 0,
+        "best": 56.973,
+        "pilot_id": "liapos"
       },
       {
         "pilot": "anthunder",
@@ -178,6 +178,14 @@ const FALLBACK = {
         "podiums": 0,
         "best": 70.324,
         "pilot_id": "torque72"
+      },
+      {
+        "pilot": "mpiskotaki",
+        "points": 2,
+        "wins": 0,
+        "podiums": 0,
+        "best": 206.973,
+        "pilot_id": "mpiskotaki"
       },
       {
         "pilot": "Bakarim",
@@ -948,6 +956,86 @@ const FALLBACK = {
       },
       "week": 8,
       "season": 2026
+    },
+    {
+      "date": "2026-12-05T18:06:02.303460",
+      "track": "SimRushWeek9",
+      "class": "5inch",
+      "results": [
+        {
+          "pilot": "ZOUP",
+          "time": 101.273,
+          "points": 25,
+          "pilot_id": "zoup"
+        },
+        {
+          "pilot": "TettixPro",
+          "time": 104.13,
+          "points": 18,
+          "pilot_id": "tettixpro"
+        },
+        {
+          "pilot": "DedalosFPV",
+          "time": 113.791,
+          "points": 15,
+          "pilot_id": "dedalosfpv"
+        },
+        {
+          "pilot": "Cbeikos",
+          "time": 131.815,
+          "points": 12,
+          "pilot_id": "cbeikos"
+        },
+        {
+          "pilot": "tomahok",
+          "time": 149.39,
+          "points": 10,
+          "pilot_id": "tomahok"
+        },
+        {
+          "pilot": "Agorastos",
+          "time": 160.033,
+          "points": 8,
+          "pilot_id": "agorastos"
+        },
+        {
+          "pilot": "dimbazus",
+          "time": 165.761,
+          "points": 6,
+          "pilot_id": "dimbazus"
+        },
+        {
+          "pilot": "Liapos",
+          "time": 170.004,
+          "points": 4,
+          "pilot_id": "liapos"
+        },
+        {
+          "pilot": "mpiskotaki",
+          "time": 206.973,
+          "points": 2,
+          "pilot_id": "mpiskotaki"
+        }
+      ],
+      "winner": "ZOUP",
+      "best_time": 101.273,
+      "pilots_count": 9,
+      "records_broken": 18,
+      "pb_events": 73,
+      "track_display": "Sim Rush Week 9",
+      "quads": {
+        "ZOUP": "LightSwitch",
+        "TettixPro": "Bahamut",
+        "DedalosFPV": "Bahamut",
+        "Cbeikos": "Five33 Switchback",
+        "tomahok": "Five33 Switchback",
+        "Agorastos": "Bahamut",
+        "dimbazus": "Bahamut",
+        "Liapos": "Bahamut",
+        "mpiskotaki": "Five33 Switchback"
+      },
+      "week": 9,
+      "season": 2026
     }
   ],
   "season_chart": {
@@ -959,7 +1047,8 @@ const FALLBACK = {
       "SimRushWeek-5",
       "SimRushWeek6",
       "SimRushWeek7",
-      "SimRushWeek8"
+      "SimRushWeek8",
+      "SimRushWeek9"
     ],
     "series": {
       "Agorastos": [
@@ -970,9 +1059,11 @@ const FALLBACK = {
         24,
         30,
         34,
-        38
+        38,
+        46
       ],
       "Bakarim": [
+        0,
         0,
         0,
         0,
@@ -990,7 +1081,8 @@ const FALLBACK = {
         38,
         50,
         65,
-        77
+        77,
+        89
       ],
       "DedalosFPV": [
         10,
@@ -1000,7 +1092,8 @@ const FALLBACK = {
         61,
         79,
         104,
-        119
+        119,
+        134
       ],
       "Exo_FPV": [
         25,
@@ -1010,9 +1103,11 @@ const FALLBACK = {
         86,
         86,
         86,
+        86,
         86
       ],
       "Gaston_FPV": [
+        0,
         0,
         0,
         0,
@@ -1030,7 +1125,8 @@ const FALLBACK = {
         24,
         28,
         34,
-        42
+        42,
+        46
       ],
       "Pontikos": [
         0,
@@ -1039,6 +1135,7 @@ const FALLBACK = {
         1,
         2,
         4,
+        6,
         6,
         6
       ],
@@ -1050,13 +1147,15 @@ const FALLBACK = {
         82,
         97,
         109,
-        127
+        127,
+        145
       ],
       "Torque72": [
         0,
         0,
         1,
         3,
+        5,
         5,
         5,
         5,
@@ -1070,13 +1169,15 @@ const FALLBACK = {
         83,
         108,
         126,
-        151
+        151,
+        176
       ],
       "anthunder": [
         18,
         18,
         18,
         18,
+        36,
         36,
         36,
         36,
@@ -1090,7 +1191,8 @@ const FALLBACK = {
         24,
         32,
         40,
-        46
+        46,
+        52
       ],
       "fpvchucky": [
         1,
@@ -1100,6 +1202,7 @@ const FALLBACK = {
         2,
         3,
         4,
+        6,
         6
       ],
       "gkfpv13": [
@@ -1110,7 +1213,19 @@ const FALLBACK = {
         0,
         0,
         0,
+        0,
         0
+      ],
+      "mpiskotaki": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
       ],
       "tomahok": [
         8,
@@ -1120,7 +1235,8 @@ const FALLBACK = {
         38,
         48,
         58,
-        68
+        68,
+        78
       ]
     }
   },
@@ -1238,7 +1354,7 @@ const FALLBACK = {
     "hours_at_top": {
       "DedalosFPV": 51.67,
       "TettixPro": 50.92,
-      "ZOUP": 44.83
+      "ZOUP": 44.92
     },
     "race_to_top": [
       {
@@ -1298,7 +1414,7 @@ const FALLBACK = {
         "winner": "dimbazus",
         "resolved_at": "2026-12-03T20:00:03.455966+00:00",
         "announced_by": "race_director",
-        "related_message_id": "rd-5759190d17"
+        "related_message_id": "rd-913f3eb6ea"
       },
       {
         "id": "duel-c5def778f9de",
@@ -3565,8 +3681,8 @@ const FALLBACK = {
     "youtube_url": "https://www.youtube.com/watch?v=I3KX6b2DDkg",
     "reveal_date": "2026-11-28T22:07:48.988207",
     "race_start": null,
-    "race_end": null,
-    "status": "active",
+    "race_end": "2026-12-05T18:06:05.399373",
+    "status": "ended",
     "briefing": {
       "id": "rd-965a811585",
       "text": "📢 Άνοιξε ο διάδρομος: «SimRushWeek9»! Καλημέρα και καλές προσγειώσεις! 🛬\n(Auto Leaderboard Upload: ON)",
@@ -3574,97 +3690,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-02T19:58:09+00:00",
-      "text": "🥊 ΞΕΚΙΝΗΣΕ ΤΟ ΜΠΑΡΑΖ: @Liapos vs @dimbazus στην «SimRushWeek9»! Προθεσμία: 1 μέρες - καλή τύχη και οι δύο! 🏁",
-      "tag": "announcement",
-      "id": "rd-5759190d17",
-      "event_type": "OFFICIAL_DUEL",
-      "category": "duels",
-      "priority": "high",
-      "pilots": [
-        "Liapos",
-        "dimbazus"
-      ],
-      "pilot_ids": [
-        "liapos",
-        "dimbazus"
-      ],
-      "track": "SimRushWeek9",
-      "class": null,
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": "duel-c5b411fea82b",
-      "metadata": {
-        "days": 1,
-        "deadline": "2026-12-03T19:58:08+00:00"
-      },
-      "created_at": "2026-12-02T19:58:09+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-02T20:00:01+00:00",
-      "text": "📰 ΤΑ ΝΕΑ ΤΗΣ ΠΙΣΤΑΣ — «SimRushWeek9»\n🥇 **TettixPro**  111.848s\n🥈 **DedalosFPV**  115.125s  (+3.277s)\n🥉 **Cbeikos**  131.815s  (+19.967s)\n**4.** **tomahok**  149.390s  (+37.542s)\n**5.** **Agorastos**  168.714s  (+56.866s)\n**6.** **Liapos**  170.004s  (+58.156s)\n**7.** **dimbazus**  170.320s  (+58.472s)\n**8.** **mpiskotaki**  206.973s  (+95.125s)\n\n📈 **Εβδομαδιαία στατιστικά:** 76 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (76).",
-      "tag": "announcement",
-      "id": "rd-30f7d712ad",
-      "event_type": "WEEK_RECAP",
-      "category": "championship",
-      "priority": "high",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": "SimRushWeek9",
-      "class": null,
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-02T20:00:01+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-02T20:00:04+00:00",
-      "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **151** πόντοι\n🥈 TettixPro — **127** πόντοι\n🥉 DedalosFPV — **119** πόντοι\n**4.** Exo_FPV — **86** πόντοι\n**5.** Cbeikos — **77** πόντοι\n**6.** tomahok — **68** πόντοι\n**7.** dimbazus — **46** πόντοι\n**8.** Liapos — **42** πόντοι\n**9.** Agorastos — **38** πόντοι\n**10.** anthunder — **36** πόντοι",
-      "tag": "announcement",
-      "id": "rd-336536ed65",
-      "event_type": "SEASON_STANDINGS",
-      "category": "championship",
-      "priority": "high",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": null,
-      "class": "5inch",
-      "week": null,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-02T20:00:04+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-02T21:40:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\nΝΤΑΞ, απλά ο **dimbazus** έγραψε 169.836s στην «SimRushWeek9» - ό,τι να'ναι πια! 🤷",
-      "tag": "announcement",
-      "id": "rd-0222b6d658",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "dimbazus"
-      ],
-      "pilot_ids": [
-        "dimbazus"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 169.836
-      },
-      "created_at": "2026-12-02T21:40:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-02T21:40:07+00:00",
       "text": "🎬 Κλιφχάνγκερ! @Liapos vs dimbazus - 0.168s! Η συνέχεια στο επόμενο επεισόδιο!",
@@ -4063,6 +4088,82 @@ const FALLBACK = {
       },
       "created_at": "2026-12-05T09:50:05+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-05T16:06:02+00:00",
+      "text": "🏆 Εβδομάδα ολοκληρώθηκε: «SimRushWeek9» [5inch]\n🥇 **ZOUP**  101.273s  (+25)\n🥈 **TettixPro**  104.130s  (+18)\n🥉 **DedalosFPV**  113.791s  (+15)\n#4 **Cbeikos**  131.815s  (+12)\n#5 **tomahok**  149.390s  (+10)\n#6 **Agorastos**  160.033s  (+8)\n#7 **dimbazus**  165.761s  (+6)\n#8 **Liapos**  170.004s  (+4)\n#9 **mpiskotaki**  206.973s  (+2)",
+      "tag": "announcement",
+      "id": "rd-4ff26aae6f",
+      "event_type": "unknown",
+      "category": "general",
+      "priority": "normal",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": null,
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-05T16:06:02+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-05T16:06:03+00:00",
+      "text": "📊 Βαθμολογία σεζόν [5inch]\n**1.** ZOUP — 176 βαθμοί\n**2.** TettixPro — 145 βαθμοί\n**3.** DedalosFPV — 134 βαθμοί\n**4.** Cbeikos — 89 βαθμοί\n**5.** Exo_FPV — 86 βαθμοί\n**6.** tomahok — 78 βαθμοί\n**7.** dimbazus — 52 βαθμοί\n**8.** Agorastos — 46 βαθμοί\n**9.** Liapos — 46 βαθμοί\n**10.** anthunder — 36 βαθμοί",
+      "tag": "announcement",
+      "id": "rd-b5d38c3225",
+      "event_type": "unknown",
+      "category": "general",
+      "priority": "normal",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": null,
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-05T16:06:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-05T16:06:03+00:00",
+      "text": "🌟 Πιλότος της εβδομάδας\n**DedalosFPV** — μεγαλύτερη βελτίωση στην πίστα: **+54.8%** (251.505s → 113.791s)",
+      "tag": "announcement",
+      "id": "rd-3e75692c61",
+      "event_type": "unknown",
+      "category": "general",
+      "priority": "normal",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": null,
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-05T16:06:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-05T16:06:04+00:00",
+      "text": "🎖️ Τίτλοι εβδομάδας\n🏆 Week Champion — @ZOUP · η εβδομάδα του ανήκε απλώς\n🟢 PB Machine — @DedalosFPV · το PB του δεν κοιμήθηκε ούτε βράδυ\n🔵 Rising Star — @dimbazus · ήρθε, είδε, βελτιώθηκε δραματικά 🚀\n🟠 Streak Hunter — @Agorastos · συνέπεια που κερδίζει τίτλους",
+      "tag": "announcement",
+      "id": "rd-93d38ec66f",
+      "event_type": "unknown",
+      "category": "general",
+      "priority": "normal",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": null,
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-05T16:06:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4162,6 +4263,36 @@ const FALLBACK = {
           "desc": "βελτίωση 15%+ στην πίστα"
         }
       ]
+    },
+    {
+      "week": "SimRushWeek9",
+      "awarded_at": "2026-12-05T18:06:04.500639+02:00",
+      "titles": [
+        {
+          "pilot": "ZOUP",
+          "pilot_id": "693407689119891466",
+          "title": "Week Champion",
+          "desc": "πρωταθλητής εβδομάδας"
+        },
+        {
+          "pilot": "DedalosFPV",
+          "pilot_id": "414751212458606593",
+          "title": "PB Machine",
+          "desc": "5+ βελτιώσεις στην πίστα"
+        },
+        {
+          "pilot": "dimbazus",
+          "pilot_id": "440828298269032448",
+          "title": "Rising Star",
+          "desc": "βελτίωση 15%+ στην πίστα"
+        },
+        {
+          "pilot": "Agorastos",
+          "pilot_id": "232940749778452500",
+          "title": "Streak Hunter",
+          "desc": "3+ συνεχόμενες μέρες πτήσης"
+        }
+      ]
     }
   ],
   "pilots": {
@@ -4173,16 +4304,16 @@ const FALLBACK = {
       "user_id": 128161,
       "season": {
         "class": "5inch",
-        "points": 38,
+        "points": 46,
         "wins": 0,
         "podiums": 0,
         "best": 54.528,
-        "position": 9,
+        "position": 8,
         "previous_position": 9,
-        "position_change": 0,
-        "points_change": 4,
+        "position_change": 1,
+        "points_change": 8,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4215,11 +4346,11 @@ const FALLBACK = {
         "podiums": 2,
         "best": 37.39,
         "position": 10,
-        "previous_position": 8,
-        "position_change": -2,
+        "previous_position": 10,
+        "position_change": 0,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4240,12 +4371,12 @@ const FALLBACK = {
         "wins": 0,
         "podiums": 0,
         "best": 120.871,
-        "position": 14,
+        "position": 15,
         "previous_position": 14,
-        "position_change": 0,
+        "position_change": -1,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4262,16 +4393,16 @@ const FALLBACK = {
       "user_id": 258063,
       "season": {
         "class": "5inch",
-        "points": 77,
+        "points": 89,
         "wins": 0,
         "podiums": 1,
         "best": 50.665,
-        "position": 5,
+        "position": 4,
         "previous_position": 5,
-        "position_change": 0,
+        "position_change": 1,
         "points_change": 12,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4299,16 +4430,16 @@ const FALLBACK = {
       "user_id": 387184,
       "season": {
         "class": "5inch",
-        "points": 119,
+        "points": 134,
         "wins": 1,
-        "podiums": 4,
+        "podiums": 5,
         "best": 38.398,
         "position": 3,
         "previous_position": 3,
         "position_change": 0,
         "points_change": 15,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4336,7 +4467,7 @@ const FALLBACK = {
       "user_id": 309918,
       "season": {
         "class": "5inch",
-        "points": 46,
+        "points": 52,
         "wins": 0,
         "podiums": 0,
         "best": 61.365,
@@ -4345,7 +4476,7 @@ const FALLBACK = {
         "position_change": 0,
         "points_change": 6,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4377,12 +4508,12 @@ const FALLBACK = {
         "wins": 2,
         "podiums": 4,
         "best": 38.31,
-        "position": 4,
+        "position": 5,
         "previous_position": 4,
-        "position_change": 0,
+        "position_change": -1,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4404,11 +4535,11 @@ const FALLBACK = {
         "podiums": 0,
         "best": 104.257,
         "position": 12,
-        "previous_position": 13,
-        "position_change": 1,
-        "points_change": 2,
+        "previous_position": 12,
+        "position_change": 0,
+        "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4429,12 +4560,12 @@ const FALLBACK = {
         "wins": 0,
         "podiums": 0,
         "best": 314.214,
-        "position": 15,
-        "previous_position": 15,
+        "position": 16,
+        "previous_position": 16,
         "position_change": 0,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4455,12 +4586,12 @@ const FALLBACK = {
         "wins": 0,
         "podiums": 0,
         "best": null,
-        "position": 16,
-        "previous_position": 16,
+        "position": 17,
+        "previous_position": 17,
         "position_change": 0,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": null
@@ -4473,16 +4604,16 @@ const FALLBACK = {
       "user_id": 155181,
       "season": {
         "class": "5inch",
-        "points": 42,
+        "points": 46,
         "wins": 0,
         "podiums": 0,
         "best": 56.973,
-        "position": 8,
-        "previous_position": 10,
-        "position_change": 2,
-        "points_change": 8,
+        "position": 9,
+        "previous_position": 8,
+        "position_change": -1,
+        "points_change": 4,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4508,7 +4639,19 @@ const FALLBACK = {
       "avatar_url": null,
       "discord": null,
       "user_id": 320097,
-      "season": null,
+      "season": {
+        "class": "5inch",
+        "points": 2,
+        "wins": 0,
+        "podiums": 0,
+        "best": 206.973,
+        "position": 14,
+        "previous_position": 15,
+        "position_change": 1,
+        "points_change": 2,
+        "comparison_period": "previous_completed_week",
+        "comparison_reference": "SimRushWeek9"
+      },
       "current_week": {
         "track": "SimRushWeek9",
         "class": "5inch",
@@ -4544,7 +4687,7 @@ const FALLBACK = {
         "position_change": 0,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4561,16 +4704,16 @@ const FALLBACK = {
       "user_id": 372096,
       "season": {
         "class": "5inch",
-        "points": 127,
+        "points": 145,
         "wins": 1,
-        "podiums": 6,
+        "podiums": 7,
         "best": 34.337,
         "position": 2,
         "previous_position": 2,
         "position_change": 0,
         "points_change": 18,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4598,7 +4741,7 @@ const FALLBACK = {
       "user_id": 17641,
       "season": {
         "class": "5inch",
-        "points": 68,
+        "points": 78,
         "wins": 0,
         "podiums": 0,
         "best": 49.423,
@@ -4607,7 +4750,7 @@ const FALLBACK = {
         "position_change": 0,
         "points_change": 10,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4640,11 +4783,11 @@ const FALLBACK = {
         "podiums": 0,
         "best": 70.324,
         "position": 13,
-        "previous_position": 12,
-        "position_change": -1,
+        "previous_position": 13,
+        "position_change": 0,
         "points_change": 0,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": null,
       "stats": {
@@ -4661,16 +4804,16 @@ const FALLBACK = {
       "user_id": 35025,
       "season": {
         "class": "5inch",
-        "points": 151,
-        "wins": 4,
-        "podiums": 7,
+        "points": 176,
+        "wins": 5,
+        "podiums": 8,
         "best": 40.165,
         "position": 1,
         "previous_position": 1,
         "position_change": 0,
         "points_change": 25,
         "comparison_period": "previous_completed_week",
-        "comparison_reference": "SimRushWeek8"
+        "comparison_reference": "SimRushWeek9"
       },
       "current_week": {
         "track": "SimRushWeek9",
@@ -4695,7 +4838,7 @@ const FALLBACK = {
     "period": {
       "type": "season",
       "season": 2026,
-      "weeks_completed": 8,
+      "weeks_completed": 9,
       "tracks": [
         "SimRush Week1",
         "SimRushWeek-4",
@@ -4704,7 +4847,8 @@ const FALLBACK = {
         "SimRushWeek3",
         "SimRushWeek6",
         "SimRushWeek7",
-        "SimRushWeek8"
+        "SimRushWeek8",
+        "SimRushWeek9"
       ],
       "note": "Υπολογίζεται από τα season_standings/history/pilot_stats του ίδιου export — όχι χειροκίνητες διακρίσεις."
     },
@@ -4717,7 +4861,7 @@ const FALLBACK = {
             {
               "pilot_id": "zoup",
               "callsign": "ZOUP",
-              "value": 151
+              "value": 176
             }
           ]
         },
@@ -4728,7 +4872,7 @@ const FALLBACK = {
             {
               "pilot_id": "zoup",
               "callsign": "ZOUP",
-              "value": 4
+              "value": 5
             }
           ]
         },
@@ -4739,7 +4883,7 @@ const FALLBACK = {
             {
               "pilot_id": "zoup",
               "callsign": "ZOUP",
-              "value": 7
+              "value": 8
             }
           ]
         },

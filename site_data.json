@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T14:30:02+00:00",
+  "generated_at": "2026-12-06T14:35:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1241,7 +1241,7 @@
       }
     ],
     "hours_at_top": {
-      "Agorastos": 2.0
+      "Agorastos": 2.08
     },
     "race_to_top": [
       {

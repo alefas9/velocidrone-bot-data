@@ -9,13 +9,22 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T12:25:03+00:00",
+  "generated_at": "2026-12-06T12:30:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
   "rounds_completed": 9,
   "track_display": "Sim Rush Week 10",
-  "current_leaderboard": {},
+  "current_leaderboard": {
+    "5inch": [
+      {
+        "pilot": "Agorastos",
+        "time": 183.533,
+        "quad": "Bahamut",
+        "pilot_id": "agorastos"
+      }
+    ]
+  },
   "season_standings": {
     "5inch": [
       {
@@ -1226,7 +1235,20 @@ const FALLBACK = {
     }
   },
   "insights": {
-    "pilots": [],
+    "pilots": [
+      {
+        "pilot": "Agorastos",
+        "class": "5inch",
+        "pos": 1,
+        "time": 183.533,
+        "first_time": 183.533,
+        "prev_time": null,
+        "improvements": 0,
+        "user_id": 128161,
+        "pos_24h": null,
+        "pos_change_24h": null
+      }
+    ],
     "hours_at_top": {},
     "race_to_top": []
   },
@@ -4130,7 +4152,18 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": null,
+      "current_week": {
+        "track": "SimRushWeek10",
+        "class": "5inch",
+        "current_position": 1,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 183.533,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 183.533
+      },
       "stats": {
         "pbs": 92,
         "tracks_improved": 10,

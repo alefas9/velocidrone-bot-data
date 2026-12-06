@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T12:35:03+00:00",
+  "generated_at": "2026-12-06T12:40:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "Agorastos",
-        "time": 153.68,
+        "time": 144.096,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       }
@@ -1240,22 +1240,22 @@ const FALLBACK = {
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 1,
-        "time": 153.68,
+        "time": 144.096,
         "first_time": 183.533,
-        "prev_time": 183.533,
-        "improvements": 1,
+        "prev_time": 153.68,
+        "improvements": 2,
         "user_id": 128161,
         "pos_24h": null,
         "pos_change_24h": null
       }
     ],
     "hours_at_top": {
-      "Agorastos": 0.08
+      "Agorastos": 0.17
     },
     "race_to_top": [
       {
         "pilot": "Agorastos",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1337,6 +1337,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek10",
+      "time": 144.096,
+      "delta": 9.584,
+      "date": "2026-12-06T14:35:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3429,13 +3436,6 @@ const FALLBACK = {
       "time": 57.844,
       "delta": null,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "tomahok",
-      "track": "SimRushWeek-5",
-      "time": 52.293,
-      "delta": 5.551,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3460,7 +3460,7 @@ const FALLBACK = {
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 93,
+      "pbs": 94,
       "tracks_improved": 11,
       "best_improvement_pct": 16.27
     },
@@ -3540,32 +3540,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-03T13:55:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🥊 Νοκ-άουτ στο πρώτο ριπ: **TettixPro** - 107.428s! Ο αντίπαλος μετράει αστέρια! 💫",
-      "tag": "announcement",
-      "id": "rd-33a0dc3876",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "TettixPro"
-      ],
-      "pilot_ids": [
-        "tettixpro"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 107.428,
-        "position": 1
-      },
-      "created_at": "2026-12-03T13:55:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-03T15:10:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n😤 Μηδέν ενδοιασμοί: ο **TettixPro** στα 104.130s! Μα τι θράσος, μα τι χρόνος!\nΤο #1 δεν υπερασπίζεται τον εαυτό του! 🛡️",
@@ -4009,6 +3983,32 @@ const FALLBACK = {
       },
       "created_at": "2026-12-06T12:30:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T12:35:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🤖 Ο **Agorastos** αποδείχθηκε AI drone: 144.096s - οι άνθρωποι ζητούν ρεβάνς!",
+      "tag": "announcement",
+      "id": "rd-e693550dfe",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 144.096,
+        "position": 1
+      },
+      "created_at": "2026-12-06T12:35:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4167,13 +4167,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 153.68,
-        "previous_best_time": 183.533,
-        "time_improvement": 29.853,
+        "best_time": 144.096,
+        "previous_best_time": 153.68,
+        "time_improvement": 9.584,
         "first_time": 183.533
       },
       "stats": {
-        "pbs": 93,
+        "pbs": 94,
         "tracks_improved": 11,
         "best_improvement_pct": 16.27
       }

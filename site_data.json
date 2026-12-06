@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T20:35:03+00:00",
+  "generated_at": "2026-12-06T20:40:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -16,7 +16,7 @@
       },
       {
         "pilot": "Agorastos",
-        "time": 129.742,
+        "time": 119.756,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       }
@@ -1249,10 +1249,10 @@
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 2,
-        "time": 129.742,
+        "time": 119.756,
         "first_time": 183.533,
-        "prev_time": 132.721,
-        "improvements": 4,
+        "prev_time": 129.742,
+        "improvements": 5,
         "user_id": 128161,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1260,15 +1260,15 @@
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 1.08
+      "tomahok": 1.17
     },
     "race_to_top": [
       {
-        "pilot": "tomahok",
-        "improvements": 4
+        "pilot": "Agorastos",
+        "improvements": 5
       },
       {
-        "pilot": "Agorastos",
+        "pilot": "tomahok",
         "improvements": 4
       }
     ]
@@ -1351,6 +1351,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek10",
+      "time": 119.756,
+      "delta": 9.986,
+      "date": "2026-12-06T22:35:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3443,13 +3450,6 @@
       "time": 86.118,
       "delta": 3.271,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Torque72",
-      "track": "SimRush-Week5",
-      "time": 63.878,
-      "delta": 0.737,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3474,7 +3474,7 @@
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 96,
+      "pbs": 97,
       "tracks_improved": 11,
       "best_improvement_pct": 16.27
     },
@@ -3538,10 +3538,10 @@
     "pilot": "Agorastos",
     "track": "SimRushWeek10",
     "first_time": 183.533,
-    "best_time": 129.742,
-    "improvement_pct": 29.31,
+    "best_time": 119.756,
+    "improvement_pct": 34.75,
     "position": 2,
-    "pb_events": 4,
+    "pb_events": 5,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3568,31 +3568,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-03T20:20:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🌬️ Το propwash άφησε ωραία μυρωδιά: **Agorastos** -> 160.353s στην «SimRushWeek9»!",
-      "tag": "announcement",
-      "id": "rd-35d051e49d",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 160.353
-      },
-      "created_at": "2026-12-03T20:20:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-04T19:30:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🤏 Τόσο κοντά στο #1... **Agorastos** -> 160.033s στην «SimRushWeek9» - άλλη μία μπαταρία!",
@@ -4035,6 +4010,31 @@
       },
       "created_at": "2026-12-06T20:30:05+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T20:35:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🪂 Χαμηλό πέταγμα, υψηλή ταχύτητα: **Agorastos** -> 119.756s στην «SimRushWeek10»!",
+      "tag": "announcement",
+      "id": "rd-e3e6933ac3",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 119.756
+      },
+      "created_at": "2026-12-06T20:35:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4193,13 +4193,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 129.742,
-        "previous_best_time": 132.721,
-        "time_improvement": 2.979,
+        "best_time": 119.756,
+        "previous_best_time": 129.742,
+        "time_improvement": 9.986,
         "first_time": 183.533
       },
       "stats": {
-        "pbs": 96,
+        "pbs": 97,
         "tracks_improved": 11,
         "best_improvement_pct": 16.27
       }

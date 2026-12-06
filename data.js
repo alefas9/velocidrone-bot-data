@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T17:00:03+00:00",
+  "generated_at": "2026-12-06T17:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1250,7 +1250,7 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "Agorastos": 4.5
+      "Agorastos": 4.58
     },
     "race_to_top": [
       {

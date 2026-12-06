@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T21:10:03+00:00",
+  "generated_at": "2026-12-06T21:15:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -25,7 +25,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Agorastos",
-        "time": 105.187,
+        "time": 100.124,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       }
@@ -1258,10 +1258,10 @@ const FALLBACK = {
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 2,
-        "time": 105.187,
+        "time": 100.124,
         "first_time": 183.533,
-        "prev_time": 106.971,
-        "improvements": 9,
+        "prev_time": 105.187,
+        "improvements": 10,
         "user_id": 128161,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1269,12 +1269,12 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 1.67
+      "tomahok": 1.75
     },
     "race_to_top": [
       {
         "pilot": "Agorastos",
-        "improvements": 9
+        "improvements": 10
       },
       {
         "pilot": "tomahok",
@@ -1360,6 +1360,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek10",
+      "time": 100.124,
+      "delta": 5.063,
+      "date": "2026-12-06T23:10:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3452,13 +3459,6 @@ const FALLBACK = {
       "time": 58.703,
       "delta": 3.191,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "dimbazus",
-      "track": "SimRush-Week5",
-      "time": 56.759,
-      "delta": 1.944,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3483,7 +3483,7 @@ const FALLBACK = {
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 101,
+      "pbs": 102,
       "tracks_improved": 11,
       "best_improvement_pct": 16.27
     },
@@ -3547,10 +3547,10 @@ const FALLBACK = {
     "pilot": "Agorastos",
     "track": "SimRushWeek10",
     "first_time": 183.533,
-    "best_time": 105.187,
-    "improvement_pct": 42.69,
+    "best_time": 100.124,
+    "improvement_pct": 45.45,
     "position": 2,
-    "pb_events": 9,
+    "pb_events": 10,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3577,31 +3577,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-04T20:35:03+00:00",
-      "text": "[5inch] «SimRushWeek9»\n🤑 Ρε συ **DedalosFPV**, 113.791s; Τέτοια ώρα; Εμείς κοιμόμασταν!\nΗ πίστα ρωτάει για σένα! 📞",
-      "tag": "announcement",
-      "id": "rd-80bc5a7f9c",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 113.791
-      },
-      "created_at": "2026-12-04T20:35:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-05T09:50:05+00:00",
       "text": "[5inch] «SimRushWeek9»\n🥇 ΤΟ ΠΗΡΕ! **ZOUP** κλειδώνει το #1 στην «SimRushWeek9» με 101.273s!",
@@ -4056,6 +4031,31 @@ const FALLBACK = {
       },
       "created_at": "2026-12-06T21:00:06+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T21:10:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n📉 Ο χρόνος του **Agorastos** πέφτει σαν το τάληρο: 100.124s - κι εμείς να κοιτάμε!",
+      "tag": "announcement",
+      "id": "rd-ea02b6b52a",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 100.124
+      },
+      "created_at": "2026-12-06T21:10:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4214,13 +4214,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 105.187,
-        "previous_best_time": 106.971,
-        "time_improvement": 1.784,
+        "best_time": 100.124,
+        "previous_best_time": 105.187,
+        "time_improvement": 5.063,
         "first_time": 183.533
       },
       "stats": {
-        "pbs": 101,
+        "pbs": 102,
         "tracks_improved": 11,
         "best_improvement_pct": 16.27
       }
@@ -4724,7 +4724,7 @@ const FALLBACK = {
           {
             "pilot_id": "agorastos",
             "callsign": "Agorastos",
-            "value": 101
+            "value": 102
           }
         ]
       },

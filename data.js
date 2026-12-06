@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T19:30:03+00:00",
+  "generated_at": "2026-12-06T19:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -17,6 +17,12 @@ const FALLBACK = {
   "track_display": "Sim Rush Week 10",
   "current_leaderboard": {
     "5inch": [
+      {
+        "pilot": "tomahok",
+        "time": 116.215,
+        "quad": "Five33 Switchback",
+        "pilot_id": "tomahok"
+      },
       {
         "pilot": "Agorastos",
         "time": 132.721,
@@ -1237,9 +1243,21 @@ const FALLBACK = {
   "insights": {
     "pilots": [
       {
-        "pilot": "Agorastos",
+        "pilot": "tomahok",
         "class": "5inch",
         "pos": 1,
+        "time": 116.215,
+        "first_time": 116.215,
+        "prev_time": null,
+        "improvements": 1,
+        "user_id": 17641,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "Agorastos",
+        "class": "5inch",
+        "pos": 2,
         "time": 132.721,
         "first_time": 183.533,
         "prev_time": 144.096,
@@ -1250,12 +1268,17 @@ const FALLBACK = {
       }
     ],
     "hours_at_top": {
-      "Agorastos": 7.0
+      "Agorastos": 7.0,
+      "tomahok": 0.08
     },
     "race_to_top": [
       {
         "pilot": "Agorastos",
         "improvements": 3
+      },
+      {
+        "pilot": "tomahok",
+        "improvements": 1
       }
     ]
   },
@@ -1337,6 +1360,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "tomahok",
+      "track": "SimRushWeek10",
+      "time": 116.215,
+      "delta": null,
+      "date": "2026-12-06T21:30:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3429,13 +3459,6 @@ const FALLBACK = {
       "time": 126.726,
       "delta": null,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Bakarim",
-      "track": "SimRushWeek-5",
-      "time": 124.883,
-      "delta": 1.843,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3465,8 +3488,8 @@ const FALLBACK = {
       "best_improvement_pct": 16.27
     },
     "tomahok": {
-      "pbs": 45,
-      "tracks_improved": 9,
+      "pbs": 46,
+      "tracks_improved": 10,
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
@@ -3526,7 +3549,7 @@ const FALLBACK = {
     "first_time": 183.533,
     "best_time": 132.721,
     "improvement_pct": 27.69,
-    "position": 1,
+    "position": 2,
     "pb_events": 3,
     "criteria": {
       "top_n": 8,
@@ -3554,34 +3577,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-03T19:15:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n👑 ΑΝΑΤΡΟΠΗ! Ο **ZOUP** ΞΕΚΛΕΨΕ την κορυφή από τον **TettixPro** με 103.824s στην «SimRushWeek9»! Ντράμα στη στροφή! 🎭\nΠοιος θα τον καθίσει; 👀",
-      "tag": "announcement",
-      "id": "rd-fa41a11607",
-      "event_type": "CROWN_THEFT",
-      "category": "timing",
-      "priority": "breaking",
-      "pilots": [
-        "ZOUP",
-        "TettixPro"
-      ],
-      "pilot_ids": [
-        "zoup",
-        "tettixpro"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 103.824,
-        "position": 1
-      },
-      "created_at": "2026-12-03T19:15:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-03T19:15:08+00:00",
       "text": "ΣΟΚ και ΔΕΟΣ! ZOUP vs @TettixPro: μόνο 0.306s! Ποιος θα κλάψει απόψε; 📺",
@@ -4023,6 +4018,34 @@ const FALLBACK = {
       },
       "created_at": "2026-12-06T12:40:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T19:30:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎭 Plot twist! Ο **tomahok** αφαίρεσε τον τίτλο από τον **Agorastos** - 116.215s στην «SimRushWeek10»! Το στέμμα βαραίνει... 👑",
+      "tag": "announcement",
+      "id": "rd-a554831ccb",
+      "event_type": "CROWN_THEFT",
+      "category": "timing",
+      "priority": "breaking",
+      "pilots": [
+        "tomahok",
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "tomahok",
+        "agorastos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 116.215,
+        "position": 1
+      },
+      "created_at": "2026-12-06T19:30:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4177,7 +4200,7 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 1,
+        "current_position": 2,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
@@ -4545,10 +4568,21 @@ const FALLBACK = {
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": null,
+      "current_week": {
+        "track": "SimRushWeek10",
+        "class": "5inch",
+        "current_position": 1,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 116.215,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 116.215
+      },
       "stats": {
-        "pbs": 45,
-        "tracks_improved": 9,
+        "pbs": 46,
+        "tracks_improved": 10,
         "best_improvement_pct": 33.6
       }
     },

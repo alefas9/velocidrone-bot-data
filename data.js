@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T19:35:03+00:00",
+  "generated_at": "2026-12-06T19:40:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "tomahok",
-        "time": 116.215,
+        "time": 99.465,
         "quad": "Five33 Switchback",
         "pilot_id": "tomahok"
       },
@@ -1246,10 +1246,10 @@ const FALLBACK = {
         "pilot": "tomahok",
         "class": "5inch",
         "pos": 1,
-        "time": 116.215,
+        "time": 99.465,
         "first_time": 116.215,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 116.215,
+        "improvements": 2,
         "user_id": 17641,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1269,7 +1269,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 0.08
+      "tomahok": 0.17
     },
     "race_to_top": [
       {
@@ -1278,7 +1278,7 @@ const FALLBACK = {
       },
       {
         "pilot": "tomahok",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1360,6 +1360,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "tomahok",
+      "track": "SimRushWeek10",
+      "time": 99.465,
+      "delta": 16.75,
+      "date": "2026-12-06T21:35:02+02:00"
+    },
     {
       "pilot": "tomahok",
       "track": "SimRushWeek10",
@@ -3452,13 +3459,6 @@ const FALLBACK = {
       "time": 60.142,
       "delta": 2.487,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Bakarim",
-      "track": "SimRushWeek-5",
-      "time": 126.726,
-      "delta": null,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3488,7 +3488,7 @@ const FALLBACK = {
       "best_improvement_pct": 16.27
     },
     "tomahok": {
-      "pbs": 46,
+      "pbs": 47,
       "tracks_improved": 10,
       "best_improvement_pct": 33.6
     },
@@ -3577,31 +3577,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-03T19:15:08+00:00",
-      "text": "ΣΟΚ και ΔΕΟΣ! ZOUP vs @TettixPro: μόνο 0.306s! Ποιος θα κλάψει απόψε; 📺",
-      "tag": "announcement",
-      "id": "rd-1082cba00e",
-      "event_type": "TEASER",
-      "category": "rivalries",
-      "priority": "normal",
-      "pilots": [
-        "ZOUP",
-        "TettixPro"
-      ],
-      "pilot_ids": [
-        "zoup",
-        "tettixpro"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-03T19:15:08+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-03T19:20:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n💣 Έσκασε το κεφάλι του leaderboard: **ZOUP** με 101.328s!\nΗ πίστα ρωτάει για σένα! 📞",
@@ -4045,6 +4020,32 @@ const FALLBACK = {
         "position": 1
       },
       "created_at": "2026-12-06T19:30:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-06T19:35:03+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🛬 Βαριά προσγείωση για τους υπόλοιπους: **tomahok** -> 99.465s στην «SimRushWeek10»!",
+      "tag": "announcement",
+      "id": "rd-34f7730a47",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "tomahok"
+      ],
+      "pilot_ids": [
+        "tomahok"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 99.465,
+        "position": 1
+      },
+      "created_at": "2026-12-06T19:35:03+00:00",
       "expires_at": null
     }
   ],
@@ -4575,13 +4576,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 116.215,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 99.465,
+        "previous_best_time": 116.215,
+        "time_improvement": 16.75,
         "first_time": 116.215
       },
       "stats": {
-        "pbs": 46,
+        "pbs": 47,
         "tracks_improved": 10,
         "best_improvement_pct": 33.6
       }

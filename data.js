@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T22:00:02+00:00",
+  "generated_at": "2026-12-06T22:05:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -31,7 +31,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "time": 118.895,
+        "time": 118.765,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
       }
@@ -1276,10 +1276,10 @@ const FALLBACK = {
         "pilot": "dimbazus",
         "class": "5inch",
         "pos": 3,
-        "time": 118.895,
+        "time": 118.765,
         "first_time": 118.895,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 118.895,
+        "improvements": 2,
         "user_id": 309918,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1287,7 +1287,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 2.5
+      "tomahok": 2.58
     },
     "race_to_top": [
       {
@@ -1300,7 +1300,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "improvements": 1
+        "improvements": 2
       }
     ]
   },
@@ -1382,6 +1382,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek10",
+      "time": 118.765,
+      "delta": 0.13,
+      "date": "2026-12-07T00:00:02+02:00"
+    },
     {
       "pilot": "dimbazus",
       "track": "SimRushWeek10",
@@ -3474,13 +3481,6 @@ const FALLBACK = {
       "time": 56.738,
       "delta": 1.185,
       "date": "2026-11-03T00:00:00+02:00"
-    },
-    {
-      "pilot": "Agorastos",
-      "track": "SimRushWeek-5",
-      "time": 54.528,
-      "delta": 2.21,
-      "date": "2026-11-03T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3490,7 +3490,7 @@ const FALLBACK = {
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 101,
+      "pbs": 102,
       "tracks_improved": 11,
       "best_improvement_pct": 18.16
     },
@@ -3599,44 +3599,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-05T16:06:03+00:00",
-      "text": "📊 Βαθμολογία σεζόν [5inch]\n**1.** ZOUP — 176 βαθμοί\n**2.** TettixPro — 145 βαθμοί\n**3.** DedalosFPV — 134 βαθμοί\n**4.** Cbeikos — 89 βαθμοί\n**5.** Exo_FPV — 86 βαθμοί\n**6.** tomahok — 78 βαθμοί\n**7.** dimbazus — 52 βαθμοί\n**8.** Agorastos — 46 βαθμοί\n**9.** Liapos — 46 βαθμοί\n**10.** anthunder — 36 βαθμοί",
-      "tag": "announcement",
-      "id": "rd-b5d38c3225",
-      "event_type": "unknown",
-      "category": "general",
-      "priority": "normal",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": null,
-      "class": null,
-      "week": null,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-05T16:06:03+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-05T16:06:03+00:00",
-      "text": "🌟 Πιλότος της εβδομάδας\n**DedalosFPV** — μεγαλύτερη βελτίωση στην πίστα: **+54.8%** (251.505s → 113.791s)",
-      "tag": "announcement",
-      "id": "rd-3e75692c61",
-      "event_type": "unknown",
-      "category": "general",
-      "priority": "normal",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": null,
-      "class": null,
-      "week": null,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-05T16:06:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-05T16:06:04+00:00",
       "text": "🎖️ Τίτλοι εβδομάδας\n🏆 Week Champion — @ZOUP · η εβδομάδα του ανήκε απλώς\n🟢 PB Machine — @DedalosFPV · το PB του δεν κοιμήθηκε ούτε βράδυ\n🔵 Rising Star — @dimbazus · ήρθε, είδε, βελτιώθηκε δραματικά 🚀\n🟠 Streak Hunter — @Agorastos · συνέπεια που κερδίζει τίτλους",
@@ -4084,6 +4046,56 @@ const FALLBACK = {
       },
       "created_at": "2026-12-06T21:55:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T22:00:03+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🪂 Ο **dimbazus** έκοψε τόσο χαμηλά που ζήτησε άδεια από το δημοτικό: 118.765s!",
+      "tag": "announcement",
+      "id": "rd-6f8c83be8b",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 118.765
+      },
+      "created_at": "2026-12-06T22:00:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-06T22:05:02+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🔥 Σε φωτιά ο **dimbazus**: 111.949s στην «SimRushWeek10»!",
+      "tag": "announcement",
+      "id": "rd-6505d6b203",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 111.949
+      },
+      "created_at": "2026-12-06T22:05:02+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4383,13 +4395,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 118.895,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 118.765,
+        "previous_best_time": 118.895,
+        "time_improvement": 0.13,
         "first_time": 118.895
       },
       "stats": {
-        "pbs": 101,
+        "pbs": 102,
         "tracks_improved": 11,
         "best_improvement_pct": 18.16
       }
@@ -4763,6 +4775,11 @@ const FALLBACK = {
           {
             "pilot_id": "agorastos",
             "callsign": "Agorastos",
+            "value": 102
+          },
+          {
+            "pilot_id": "dimbazus",
+            "callsign": "dimbazus",
             "value": 102
           }
         ]

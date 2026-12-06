@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T19:40:03+00:00",
+  "generated_at": "2026-12-06T19:45:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -19,7 +19,7 @@ const FALLBACK = {
     "5inch": [
       {
         "pilot": "tomahok",
-        "time": 99.465,
+        "time": 89.683,
         "quad": "Five33 Switchback",
         "pilot_id": "tomahok"
       },
@@ -1246,10 +1246,10 @@ const FALLBACK = {
         "pilot": "tomahok",
         "class": "5inch",
         "pos": 1,
-        "time": 99.465,
+        "time": 89.683,
         "first_time": 116.215,
-        "prev_time": 116.215,
-        "improvements": 2,
+        "prev_time": 99.465,
+        "improvements": 3,
         "user_id": 17641,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1269,16 +1269,16 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 0.17
+      "tomahok": 0.25
     },
     "race_to_top": [
       {
-        "pilot": "Agorastos",
+        "pilot": "tomahok",
         "improvements": 3
       },
       {
-        "pilot": "tomahok",
-        "improvements": 2
+        "pilot": "Agorastos",
+        "improvements": 3
       }
     ]
   },
@@ -1360,6 +1360,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "tomahok",
+      "track": "SimRushWeek10",
+      "time": 89.683,
+      "delta": 9.782,
+      "date": "2026-12-06T21:40:02+02:00"
+    },
     {
       "pilot": "tomahok",
       "track": "SimRushWeek10",
@@ -3452,13 +3459,6 @@ const FALLBACK = {
       "time": 62.629,
       "delta": 1.249,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Torque72",
-      "track": "SimRush-Week5",
-      "time": 60.142,
-      "delta": 2.487,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3488,7 +3488,7 @@ const FALLBACK = {
       "best_improvement_pct": 16.27
     },
     "tomahok": {
-      "pbs": 47,
+      "pbs": 48,
       "tracks_improved": 10,
       "best_improvement_pct": 33.6
     },
@@ -3577,32 +3577,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-03T19:20:04+00:00",
-      "text": "[5inch] «SimRushWeek9»\n💣 Έσκασε το κεφάλι του leaderboard: **ZOUP** με 101.328s!\nΗ πίστα ρωτάει για σένα! 📞",
-      "tag": "announcement",
-      "id": "rd-05fd1fd39d",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "ZOUP"
-      ],
-      "pilot_ids": [
-        "zoup"
-      ],
-      "track": "SimRushWeek9",
-      "class": "5inch",
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 101.328,
-        "position": 1
-      },
-      "created_at": "2026-12-03T19:20:04+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-03T19:50:04+00:00",
       "text": "[5inch] «SimRushWeek9»\n🪂 Ο **Agorastos** έκοψε τόσο χαμηλά που ζήτησε άδεια από το δημοτικό: 161.858s!\nΤο #1 δεν υπερασπίζεται τον εαυτό του! 🛡️",
@@ -4046,6 +4020,32 @@ const FALLBACK = {
         "position": 1
       },
       "created_at": "2026-12-06T19:35:03+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-06T19:40:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎰 Τζακ-ποτ στην «SimRushWeek10»! Ο **tomahok** τα σπάει όλα: 89.683s!",
+      "tag": "announcement",
+      "id": "rd-76ca8fd1ae",
+      "event_type": "NEW_TOP",
+      "category": "timing",
+      "priority": "high",
+      "pilots": [
+        "tomahok"
+      ],
+      "pilot_ids": [
+        "tomahok"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 89.683,
+        "position": 1
+      },
+      "created_at": "2026-12-06T19:40:04+00:00",
       "expires_at": null
     }
   ],
@@ -4576,13 +4576,13 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 99.465,
-        "previous_best_time": 116.215,
-        "time_improvement": 16.75,
+        "best_time": 89.683,
+        "previous_best_time": 99.465,
+        "time_improvement": 9.782,
         "first_time": 116.215
       },
       "stats": {
-        "pbs": 47,
+        "pbs": 48,
         "tracks_improved": 10,
         "best_improvement_pct": 33.6
       }

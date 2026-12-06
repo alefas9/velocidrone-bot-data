@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T20:55:03+00:00",
+  "generated_at": "2026-12-06T21:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -16,7 +16,7 @@
       },
       {
         "pilot": "Agorastos",
-        "time": 108.318,
+        "time": 106.971,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       }
@@ -1249,10 +1249,10 @@
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 2,
-        "time": 108.318,
+        "time": 106.971,
         "first_time": 183.533,
-        "prev_time": 113.047,
-        "improvements": 7,
+        "prev_time": 108.318,
+        "improvements": 8,
         "user_id": 128161,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1260,12 +1260,12 @@
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 1.42
+      "tomahok": 1.5
     },
     "race_to_top": [
       {
         "pilot": "Agorastos",
-        "improvements": 7
+        "improvements": 8
       },
       {
         "pilot": "tomahok",
@@ -1351,6 +1351,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek10",
+      "time": 106.971,
+      "delta": 1.347,
+      "date": "2026-12-06T22:55:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3443,13 +3450,6 @@
       "time": 64.615,
       "delta": 3.001,
       "date": "2026-11-02T00:00:00+02:00"
-    },
-    {
-      "pilot": "Pontikos",
-      "track": "SimRush-Week5",
-      "time": 94.192,
-      "delta": null,
-      "date": "2026-11-02T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3474,7 +3474,7 @@
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 99,
+      "pbs": 100,
       "tracks_improved": 11,
       "best_improvement_pct": 16.27
     },
@@ -3538,10 +3538,10 @@
     "pilot": "Agorastos",
     "track": "SimRushWeek10",
     "first_time": 183.533,
-    "best_time": 108.318,
-    "improvement_pct": 40.98,
+    "best_time": 106.971,
+    "improvement_pct": 41.72,
     "position": 2,
-    "pb_events": 7,
+    "pb_events": 8,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -3568,25 +3568,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-04T20:00:02+00:00",
-      "text": "📺 ΡΕΠΟΡΤΑΖ ΑΓΩΝΙΣΤΙΚΗΣ — «SimRushWeek9»\n🥇 **ZOUP**  101.328s\n🥈 **TettixPro**  104.130s  (+2.802s)\n🥉 **DedalosFPV**  115.125s  (+13.797s)\n**4.** **Cbeikos**  131.815s  (+30.487s)\n**5.** **tomahok**  149.390s  (+48.062s)\n**6.** **Agorastos**  160.033s  (+58.705s)\n**7.** **dimbazus**  165.761s  (+64.433s)\n**8.** **Liapos**  170.004s  (+68.676s)\n**9.** **mpiskotaki**  206.973s  (+105.645s)\n\n📈 **Εβδομαδιαία στατιστικά:** 78 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (78).",
-      "tag": "announcement",
-      "id": "rd-9e1daa6aac",
-      "event_type": "WEEK_RECAP",
-      "category": "championship",
-      "priority": "high",
-      "pilots": [],
-      "pilot_ids": [],
-      "track": "SimRushWeek9",
-      "class": null,
-      "week": 9,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {},
-      "created_at": "2026-12-04T20:00:02+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-04T20:00:03+00:00",
       "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **151** πόντοι\n🥈 TettixPro — **127** πόντοι\n🥉 DedalosFPV — **119** πόντοι\n**4.** Exo_FPV — **86** πόντοι\n**5.** Cbeikos — **77** πόντοι\n**6.** tomahok — **68** πόντοι\n**7.** dimbazus — **46** πόντοι\n**8.** Liapos — **42** πόντοι\n**9.** Agorastos — **38** πόντοι\n**10.** anthunder — **36** πόντοι",
@@ -4035,6 +4016,31 @@
       },
       "created_at": "2026-12-06T20:50:05+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T20:55:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n📉 Ο **Agorastos** όλο και πιο κάτω: 106.971s στην «SimRushWeek10»!\nΗ σεζόν γράφεται τώρα - πού είσαι; ✍️",
+      "tag": "announcement",
+      "id": "rd-3383c51283",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Agorastos"
+      ],
+      "pilot_ids": [
+        "agorastos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 106.971
+      },
+      "created_at": "2026-12-06T20:55:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4193,13 +4199,13 @@
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 108.318,
-        "previous_best_time": 113.047,
-        "time_improvement": 4.729,
+        "best_time": 106.971,
+        "previous_best_time": 108.318,
+        "time_improvement": 1.347,
         "first_time": 183.533
       },
       "stats": {
-        "pbs": 99,
+        "pbs": 100,
         "tracks_improved": 11,
         "best_improvement_pct": 16.27
       }
@@ -4700,6 +4706,11 @@
         "key": "most_pbs",
         "title": "Περισσότερα προσωπικά ρεκόρ",
         "holders": [
+          {
+            "pilot_id": "agorastos",
+            "callsign": "Agorastos",
+            "value": 100
+          },
           {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",

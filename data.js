@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T22:35:02+00:00",
+  "generated_at": "2026-12-06T22:40:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -24,16 +24,16 @@ const FALLBACK = {
         "pilot_id": "tomahok"
       },
       {
+        "pilot": "dimbazus",
+        "time": 99.058,
+        "quad": "Bahamut",
+        "pilot_id": "dimbazus"
+      },
+      {
         "pilot": "Agorastos",
         "time": 100.124,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
-      },
-      {
-        "pilot": "dimbazus",
-        "time": 103.119,
-        "quad": "Bahamut",
-        "pilot_id": "dimbazus"
       }
     ]
   },
@@ -1261,9 +1261,21 @@ const FALLBACK = {
         "pos_change_24h": null
       },
       {
-        "pilot": "Agorastos",
+        "pilot": "dimbazus",
         "class": "5inch",
         "pos": 2,
+        "time": 99.058,
+        "first_time": 118.895,
+        "prev_time": 103.119,
+        "improvements": 6,
+        "user_id": 309918,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "Agorastos",
+        "class": "5inch",
+        "pos": 3,
         "time": 100.124,
         "first_time": 183.533,
         "prev_time": 105.187,
@@ -1271,23 +1283,11 @@ const FALLBACK = {
         "user_id": 128161,
         "pos_24h": null,
         "pos_change_24h": null
-      },
-      {
-        "pilot": "dimbazus",
-        "class": "5inch",
-        "pos": 3,
-        "time": 103.119,
-        "first_time": 118.895,
-        "prev_time": 108.502,
-        "improvements": 5,
-        "user_id": 309918,
-        "pos_24h": null,
-        "pos_change_24h": null
       }
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 3.08
+      "tomahok": 3.17
     },
     "race_to_top": [
       {
@@ -1295,11 +1295,11 @@ const FALLBACK = {
         "improvements": 10
       },
       {
-        "pilot": "tomahok",
-        "improvements": 5
+        "pilot": "dimbazus",
+        "improvements": 6
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "tomahok",
         "improvements": 5
       }
     ]
@@ -1382,6 +1382,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek10",
+      "time": 99.058,
+      "delta": 4.061,
+      "date": "2026-12-07T00:35:02+02:00"
+    },
     {
       "pilot": "dimbazus",
       "track": "SimRushWeek10",
@@ -3474,13 +3481,6 @@ const FALLBACK = {
       "time": 38.592,
       "delta": 25.396,
       "date": "2026-11-03T00:00:00+02:00"
-    },
-    {
-      "pilot": "anthunder",
-      "track": "SimRushWeek-5",
-      "time": 38.096,
-      "delta": 0.496,
-      "date": "2026-11-03T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3490,7 +3490,7 @@ const FALLBACK = {
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 105,
+      "pbs": 106,
       "tracks_improved": 11,
       "best_improvement_pct": 18.16
     },
@@ -3571,7 +3571,7 @@ const FALLBACK = {
     "first_time": 183.533,
     "best_time": 100.124,
     "improvement_pct": 45.45,
-    "position": 2,
+    "position": 3,
     "pb_events": 10,
     "criteria": {
       "top_n": 8,
@@ -3580,7 +3580,16 @@ const FALLBACK = {
     },
     "week": 10
   },
-  "hot_battles": [],
+  "hot_battles": [
+    {
+      "leader": "dimbazus",
+      "chaser": "Agorastos",
+      "gap": 1.066,
+      "days": 0,
+      "class": "5inch",
+      "opened": false
+    }
+  ],
   "track_reveal": {
     "track": "SimRushWeek10",
     "track_id": 41596,
@@ -3599,32 +3608,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-06T12:30:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n📶 FULL ΠΡΕΣΣΑ! Ο **Agorastos** έδωσε όλο το γκάζι: 153.680s στην «SimRushWeek10»!",
-      "tag": "announcement",
-      "id": "rd-d1fb6fb174",
-      "event_type": "NEW_TOP",
-      "category": "timing",
-      "priority": "high",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 153.68,
-        "position": 1
-      },
-      "created_at": "2026-12-06T12:30:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-06T12:35:04+00:00",
       "text": "[5inch] «SimRushWeek10»\n🤖 Ο **Agorastos** αποδείχθηκε AI drone: 144.096s - οι άνθρωποι ζητούν ρεβάνς!",
@@ -4108,6 +4091,31 @@ const FALLBACK = {
       },
       "created_at": "2026-12-06T22:15:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-06T22:35:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n📯 Τρομπέτα ηχούν: ο **dimbazus** πέρασε με 99.058s! Ξύπνησαν και τα πουλιά! 🐦\nΗ πόρτα του #1 είναι ανοιχτή... 🚪",
+      "tag": "announcement",
+      "id": "rd-5cec5d0aa1",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 99.058
+      },
+      "created_at": "2026-12-06T22:35:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4262,7 +4270,7 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 2,
+        "current_position": 3,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
@@ -4403,17 +4411,17 @@ const FALLBACK = {
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 3,
+        "current_position": 2,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 103.119,
-        "previous_best_time": 108.502,
-        "time_improvement": 5.383,
+        "best_time": 99.058,
+        "previous_best_time": 103.119,
+        "time_improvement": 4.061,
         "first_time": 118.895
       },
       "stats": {
-        "pbs": 105,
+        "pbs": 106,
         "tracks_improved": 11,
         "best_improvement_pct": 18.16
       }
@@ -4787,7 +4795,7 @@ const FALLBACK = {
           {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",
-            "value": 105
+            "value": 106
           }
         ]
       },

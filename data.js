@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-06T23:25:02+00:00",
+  "generated_at": "2026-12-06T23:30:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1305,7 +1305,7 @@ const FALLBACK = {
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
-      "tomahok": 3.92
+      "tomahok": 4.0
     },
     "race_to_top": [
       {
@@ -3631,34 +3631,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-12-06T19:30:04+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🎭 Plot twist! Ο **tomahok** αφαίρεσε τον τίτλο από τον **Agorastos** - 116.215s στην «SimRushWeek10»! Το στέμμα βαραίνει... 👑",
-      "tag": "announcement",
-      "id": "rd-a554831ccb",
-      "event_type": "CROWN_THEFT",
-      "category": "timing",
-      "priority": "breaking",
-      "pilots": [
-        "tomahok",
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "tomahok",
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 116.215,
-        "position": 1
-      },
-      "created_at": "2026-12-06T19:30:04+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-06T19:35:03+00:00",
       "text": "[5inch] «SimRushWeek10»\n🛬 Βαριά προσγείωση για τους υπόλοιπους: **tomahok** -> 99.465s στην «SimRushWeek10»!",
       "tag": "announcement",
@@ -4135,6 +4107,34 @@ const FALLBACK = {
         "time": 125.234
       },
       "created_at": "2026-12-06T23:20:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-06T23:25:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎭 Plot twist! Ο **ZOUP** αφαίρεσε τον τίτλο από τον **tomahok** - 57.521s στην «SimRushWeek10»! Το στέμμα βαραίνει... 👑",
+      "tag": "announcement",
+      "id": "rd-8d02faaa02",
+      "event_type": "CROWN_THEFT",
+      "category": "timing",
+      "priority": "breaking",
+      "pilots": [
+        "ZOUP",
+        "tomahok"
+      ],
+      "pilot_ids": [
+        "zoup",
+        "tomahok"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 57.521,
+        "position": 1
+      },
+      "created_at": "2026-12-06T23:25:04+00:00",
       "expires_at": null
     }
   ],

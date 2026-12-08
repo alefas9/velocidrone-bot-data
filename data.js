@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-08T17:45:03+00:00",
+  "generated_at": "2026-12-08T17:50:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -31,7 +31,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Agorastos",
-        "time": 96.922,
+        "time": 94.95,
         "quad": "Bahamut",
         "pilot_id": "agorastos"
       },
@@ -1288,10 +1288,10 @@ const FALLBACK = {
         "pilot": "Agorastos",
         "class": "5inch",
         "pos": 3,
-        "time": 96.922,
+        "time": 94.95,
         "first_time": 183.533,
-        "prev_time": 100.124,
-        "improvements": 12,
+        "prev_time": 96.922,
+        "improvements": 13,
         "user_id": 128161,
         "pos_24h": 4,
         "pos_change_24h": 1
@@ -1324,12 +1324,12 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 42.25
+      "ZOUP": 42.33
     },
     "race_to_top": [
       {
         "pilot": "Agorastos",
-        "improvements": 12
+        "improvements": 13
       },
       {
         "pilot": "tomahok",
@@ -1427,6 +1427,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Agorastos",
+      "track": "SimRushWeek10",
+      "time": 94.95,
+      "delta": 1.972,
+      "date": "2026-12-08T19:45:02+02:00"
+    },
     {
       "pilot": "Agorastos",
       "track": "SimRushWeek10",
@@ -3519,13 +3526,6 @@ const FALLBACK = {
       "time": 64.173,
       "delta": null,
       "date": "2026-11-03T00:00:00+02:00"
-    },
-    {
-      "pilot": "Cbeikos",
-      "track": "SimRushWeek-5",
-      "time": 61.393,
-      "delta": 2.78,
-      "date": "2026-11-03T00:00:00+02:00"
     }
   ],
   "pilot_stats": {
@@ -3550,7 +3550,7 @@ const FALLBACK = {
       "best_improvement_pct": 12.03
     },
     "Agorastos": {
-      "pbs": 104,
+      "pbs": 105,
       "tracks_improved": 11,
       "best_improvement_pct": 16.27
     },
@@ -3614,10 +3614,10 @@ const FALLBACK = {
     "pilot": "Agorastos",
     "track": "SimRushWeek10",
     "first_time": 183.533,
-    "best_time": 96.922,
-    "improvement_pct": 47.19,
+    "best_time": 94.95,
+    "improvement_pct": 48.27,
     "position": 3,
-    "pb_events": 12,
+    "pb_events": 13,
     "criteria": {
       "top_n": 8,
       "min_pb_events": 3,
@@ -4308,13 +4308,13 @@ const FALLBACK = {
         "previous_position": 4,
         "position_change": 1,
         "comparison_period": "previous_24h",
-        "best_time": 96.922,
-        "previous_best_time": 100.124,
-        "time_improvement": 3.202,
+        "best_time": 94.95,
+        "previous_best_time": 96.922,
+        "time_improvement": 1.972,
         "first_time": 183.533
       },
       "stats": {
-        "pbs": 104,
+        "pbs": 105,
         "tracks_improved": 11,
         "best_improvement_pct": 16.27
       }

@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T02:20:03+00:00",
+  "generated_at": "2026-12-09T02:25:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -61,7 +61,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Torque72",
-        "time": 190.385,
+        "time": 183.319,
         "quad": "Bahamut",
         "pilot_id": "torque72"
       }
@@ -1366,10 +1366,10 @@ const FALLBACK = {
         "pilot": "Torque72",
         "class": "5inch",
         "pos": 8,
-        "time": 190.385,
+        "time": 183.319,
         "first_time": 190.385,
-        "prev_time": null,
-        "improvements": 1,
+        "prev_time": 190.385,
+        "improvements": 2,
         "user_id": 454488,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1378,7 +1378,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 50.83
+      "ZOUP": 50.92
     },
     "race_to_top": [
       {
@@ -1406,11 +1406,11 @@ const FALLBACK = {
         "improvements": 4
       },
       {
-        "pilot": "ZOUP",
-        "improvements": 1
+        "pilot": "Torque72",
+        "improvements": 2
       },
       {
-        "pilot": "Torque72",
+        "pilot": "ZOUP",
         "improvements": 1
       }
     ]
@@ -1493,6 +1493,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Torque72",
+      "track": "SimRushWeek10",
+      "time": 183.319,
+      "delta": 7.066,
+      "date": "2026-12-09T04:20:02+02:00"
+    },
     {
       "pilot": "Torque72",
       "track": "SimRushWeek10",
@@ -3585,13 +3592,6 @@ const FALLBACK = {
       "time": 116.136,
       "delta": 3.728,
       "date": "2026-11-05T00:05:02+02:00"
-    },
-    {
-      "pilot": "fpvchucky",
-      "track": "SimRushWeek-5",
-      "time": 119.864,
-      "delta": 12.353,
-      "date": "2026-11-04T23:40:02+02:00"
     }
   ],
   "pilot_stats": {
@@ -3656,9 +3656,9 @@ const FALLBACK = {
       "best_improvement_pct": 14.19
     },
     "Torque72": {
-      "pbs": 19,
+      "pbs": 20,
       "tracks_improved": 5,
-      "best_improvement_pct": null
+      "best_improvement_pct": 3.71
     },
     "Gaston_FPV": {
       "pbs": 5,
@@ -3729,31 +3729,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-07T19:10:05+00:00",
-      "text": "[5inch] «SimRushWeek10»\n😒 Λες και δεν έφτανε η μια: ο **tomahok** με 85.937s! Άντε, και στην επόμενη!\nΤο #1 δεν υπερασπίζεται τον εαυτό του! 🛡️",
-      "tag": "announcement",
-      "id": "rd-cce48fad01",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 85.937
-      },
-      "created_at": "2026-12-07T19:10:05+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-07T19:30:03+00:00",
       "text": "[5inch] «SimRushWeek10»\n🤏 Τόσο κοντά στο #1... **Agorastos** -> 99.860s στην «SimRushWeek10» - άλλη μία μπαταρία!\nΟ χάρτης έχει ακόμα κρυφά δευτερόλεπτα! 🗺️",
@@ -4218,6 +4193,31 @@ const FALLBACK = {
         "time": 190.385
       },
       "created_at": "2026-12-09T02:15:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-09T02:20:08+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🏺 Σπάνιο εύρημα: χρόνος του **Torque72** στα 183.319s — οι αρχαιολόγοι συγκλονίστηκαν! 🏛️\nΛίγο ακόμα και τα props θα πάρουν φωτιά! 🔥",
+      "tag": "announcement",
+      "id": "rd-a6a155b113",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Torque72"
+      ],
+      "pilot_ids": [
+        "torque72"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 183.319
+      },
+      "created_at": "2026-12-09T02:20:08+00:00",
       "expires_at": null
     }
   ],
@@ -4829,15 +4829,15 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 190.385,
-        "previous_best_time": null,
-        "time_improvement": null,
+        "best_time": 183.319,
+        "previous_best_time": 190.385,
+        "time_improvement": 7.066,
         "first_time": 190.385
       },
       "stats": {
-        "pbs": 19,
+        "pbs": 20,
         "tracks_improved": 5,
-        "best_improvement_pct": null
+        "best_improvement_pct": 3.71
       }
     },
     "zoup": {

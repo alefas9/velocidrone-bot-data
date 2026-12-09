@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T19:40:03+00:00",
+  "generated_at": "2026-12-09T19:45:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1308,8 +1308,8 @@
         "prev_time": 77.765,
         "improvements": 5,
         "user_id": 387184,
-        "pos_24h": 3,
-        "pos_change_24h": 0
+        "pos_24h": 2,
+        "pos_change_24h": -1
       },
       {
         "pilot": "tomahok",
@@ -1320,8 +1320,8 @@
         "prev_time": 81.335,
         "improvements": 8,
         "user_id": 17641,
-        "pos_24h": 2,
-        "pos_change_24h": -2
+        "pos_24h": 3,
+        "pos_change_24h": -1
       },
       {
         "pilot": "Agorastos",
@@ -1387,7 +1387,7 @@
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 68.17
+      "ZOUP": 68.25
     },
     "race_to_top": [
       {
@@ -3714,15 +3714,6 @@
       "opened": false
     },
     {
-      "leader": "tomahok",
-      "chaser": "DedalosFPV",
-      "gap": 0.836,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 0.836
-    },
-    {
       "leader": "DedalosFPV",
       "chaser": "TettixPro",
       "gap": 1.117,
@@ -4522,8 +4513,8 @@
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 3,
-        "previous_position": 3,
-        "position_change": 0,
+        "previous_position": 2,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 66.051,
         "previous_best_time": 77.765,
@@ -4833,8 +4824,8 @@
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 4,
-        "previous_position": 2,
-        "position_change": -2,
+        "previous_position": 3,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 76.929,
         "previous_best_time": 81.335,

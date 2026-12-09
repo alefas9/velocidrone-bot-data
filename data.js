@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T21:00:02+00:00",
+  "generated_at": "2026-12-09T21:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -49,7 +49,7 @@ const FALLBACK = {
       },
       {
         "pilot": "dimbazus",
-        "time": 99.058,
+        "time": 96.18,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
       },
@@ -1348,10 +1348,10 @@ const FALLBACK = {
         "pilot": "dimbazus",
         "class": "5inch",
         "pos": 6,
-        "time": 99.058,
+        "time": 96.18,
         "first_time": 118.895,
-        "prev_time": 103.119,
-        "improvements": 6,
+        "prev_time": 99.058,
+        "improvements": 7,
         "user_id": 309918,
         "pos_24h": 5,
         "pos_change_24h": -1
@@ -1396,7 +1396,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 69.5
+      "ZOUP": 69.58
     },
     "race_to_top": [
       {
@@ -1408,11 +1408,11 @@ const FALLBACK = {
         "improvements": 8
       },
       {
-        "pilot": "DedalosFPV",
-        "improvements": 6
+        "pilot": "dimbazus",
+        "improvements": 7
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "DedalosFPV",
         "improvements": 6
       },
       {
@@ -1515,6 +1515,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "dimbazus",
+      "track": "SimRushWeek10",
+      "time": 96.18,
+      "delta": 2.878,
+      "date": "2026-12-09T23:00:02+02:00"
+    },
     {
       "pilot": "DedalosFPV",
       "track": "SimRushWeek10",
@@ -3607,13 +3614,6 @@ const FALLBACK = {
       "time": 56.973,
       "delta": 1.161,
       "date": "2026-11-05T15:35:02+02:00"
-    },
-    {
-      "pilot": "dimbazus",
-      "track": "SimRushWeek-5",
-      "time": 61.365,
-      "delta": 2.226,
-      "date": "2026-11-05T00:55:02+02:00"
     }
   ],
   "pilot_stats": {
@@ -3623,7 +3623,7 @@ const FALLBACK = {
       "best_improvement_pct": 5.43
     },
     "dimbazus": {
-      "pbs": 106,
+      "pbs": 107,
       "tracks_improved": 11,
       "best_improvement_pct": 18.16
     },
@@ -3751,31 +3751,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-08T17:40:05+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🪜 Σκάλα ανέβηκε ο **Agorastos**: 96.922s - οι σκαλωσιές έπεσαν πίσω του!\nΤι να σας πω... το #1 δεν θα πάρει το αυτοκίνητο μόνο του! 🚗",
-      "tag": "announcement",
-      "id": "rd-f7f2dce6c0",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 96.922
-      },
-      "created_at": "2026-12-08T17:40:05+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-08T17:45:03+00:00",
       "text": "[5inch] «SimRushWeek10»\n🎩 Ο μάγος **Agorastos** εξαφάνισε χρόνο — άφησε μόνο 94.950s! Χειροκρότημα! 🐇",
@@ -4238,6 +4213,31 @@ const FALLBACK = {
       "metadata": {},
       "created_at": "2026-12-09T20:00:02+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-09T21:00:03+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎮 GG! Προσωπικό ρεκόρ για τον **dimbazus**: 96.180s στην «SimRushWeek10»!\nΟ χάρτης έχει ακόμα κρυφά δευτερόλεπτα! 🗺️",
+      "tag": "announcement",
+      "id": "rd-46c9c3bd63",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "dimbazus"
+      ],
+      "pilot_ids": [
+        "dimbazus"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 96.18
+      },
+      "created_at": "2026-12-09T21:00:03+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4548,13 +4548,13 @@ const FALLBACK = {
         "previous_position": 5,
         "position_change": -1,
         "comparison_period": "previous_24h",
-        "best_time": 99.058,
-        "previous_best_time": 103.119,
-        "time_improvement": 4.061,
+        "best_time": 96.18,
+        "previous_best_time": 99.058,
+        "time_improvement": 2.878,
         "first_time": 118.895
       },
       "stats": {
-        "pbs": 106,
+        "pbs": 107,
         "tracks_improved": 11,
         "best_improvement_pct": 18.16
       }
@@ -4981,14 +4981,9 @@ const FALLBACK = {
         "title": "Περισσότερα προσωπικά ρεκόρ",
         "holders": [
           {
-            "pilot_id": "agorastos",
-            "callsign": "Agorastos",
-            "value": 106
-          },
-          {
             "pilot_id": "dimbazus",
             "callsign": "dimbazus",
-            "value": 106
+            "value": 107
           }
         ]
       },

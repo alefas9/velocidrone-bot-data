@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T19:50:03+00:00",
+  "generated_at": "2026-12-09T19:55:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -15,16 +15,16 @@
         "pilot_id": "zoup"
       },
       {
+        "pilot": "DedalosFPV",
+        "time": 62.173,
+        "quad": "Bahamut",
+        "pilot_id": "dedalosfpv"
+      },
+      {
         "pilot": "TettixPro",
         "time": 64.698,
         "quad": "Bahamut",
         "pilot_id": "tettixpro"
-      },
-      {
-        "pilot": "DedalosFPV",
-        "time": 66.051,
-        "quad": "Bahamut",
-        "pilot_id": "dedalosfpv"
       },
       {
         "pilot": "tomahok",
@@ -1288,9 +1288,21 @@
         "pos_change_24h": 0
       },
       {
-        "pilot": "TettixPro",
+        "pilot": "DedalosFPV",
         "class": "5inch",
         "pos": 2,
+        "time": 62.173,
+        "first_time": 111.337,
+        "prev_time": 66.051,
+        "improvements": 6,
+        "user_id": 387184,
+        "pos_24h": 2,
+        "pos_change_24h": 0
+      },
+      {
+        "pilot": "TettixPro",
+        "class": "5inch",
+        "pos": 3,
         "time": 64.698,
         "first_time": 67.168,
         "prev_time": 67.168,
@@ -1298,18 +1310,6 @@
         "user_id": 372096,
         "pos_24h": null,
         "pos_change_24h": null
-      },
-      {
-        "pilot": "DedalosFPV",
-        "class": "5inch",
-        "pos": 3,
-        "time": 66.051,
-        "first_time": 111.337,
-        "prev_time": 77.765,
-        "improvements": 5,
-        "user_id": 387184,
-        "pos_24h": 2,
-        "pos_change_24h": -1
       },
       {
         "pilot": "tomahok",
@@ -1387,7 +1387,7 @@
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 68.33
+      "ZOUP": 68.42
     },
     "race_to_top": [
       {
@@ -1399,12 +1399,12 @@
         "improvements": 8
       },
       {
-        "pilot": "dimbazus",
+        "pilot": "DedalosFPV",
         "improvements": 6
       },
       {
-        "pilot": "DedalosFPV",
-        "improvements": 5
+        "pilot": "dimbazus",
+        "improvements": 6
       },
       {
         "pilot": "Liapos",
@@ -1506,6 +1506,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "DedalosFPV",
+      "track": "SimRushWeek10",
+      "time": 62.173,
+      "delta": 3.878,
+      "date": "2026-12-09T21:50:02+02:00"
+    },
     {
       "pilot": "TettixPro",
       "track": "SimRushWeek10",
@@ -3598,13 +3605,6 @@
       "time": 61.365,
       "delta": 2.226,
       "date": "2026-11-05T00:55:02+02:00"
-    },
-    {
-      "pilot": "dimbazus",
-      "track": "SimRushWeek-5",
-      "time": 63.591,
-      "delta": 4.854,
-      "date": "2026-11-05T00:50:02+02:00"
     }
   ],
   "pilot_stats": {
@@ -3639,7 +3639,7 @@
       "best_improvement_pct": 33.6
     },
     "DedalosFPV": {
-      "pbs": 99,
+      "pbs": 100,
       "tracks_improved": 11,
       "best_improvement_pct": 34.45
     },
@@ -3709,14 +3709,15 @@
       "leader": "TettixPro",
       "chaser": "DedalosFPV",
       "gap": 1.353,
-      "days": 6,
+      "days": 0,
       "class": "5inch",
-      "opened": false
+      "opened": true,
+      "was_gap": 1.353
     },
     {
       "leader": "DedalosFPV",
       "chaser": "TettixPro",
-      "gap": 1.117,
+      "gap": 2.525,
       "days": 0,
       "class": "5inch",
       "opened": true,
@@ -3741,31 +3742,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-07T20:00:06+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🧤 Με τα γάντια πιάστηκε: ο **tomahok** έκανε 81.335s — καθαρή δουλειά! 🫧\nΓάζωσε τώρα, κλάψε μετά! ⛽",
-      "tag": "announcement",
-      "id": "rd-c46564938a",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 81.335
-      },
-      "created_at": "2026-12-07T20:00:06+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-07T20:20:03+00:00",
       "text": "[5inch] «SimRushWeek10»\n🥁 Νταούλι και ζουρνάς για τον **tomahok**: 76.929s στην «SimRushWeek10» - γλέντι ως το πρωί!\nΝταξ, το είδατε - τώρα πηγαίνετε να το φτιάξετε! 🛠️",
@@ -4243,6 +4219,31 @@
       },
       "created_at": "2026-12-09T17:40:04+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-09T19:50:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🗣️ Άκου να δεις: ο **DedalosFPV** έκανε 62.173s και δεν το παίζει καν! ΠΩΣ γίνεται αυτό;",
+      "tag": "announcement",
+      "id": "rd-edd368794a",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "DedalosFPV"
+      ],
+      "pilot_ids": [
+        "dedalosfpv"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 62.173
+      },
+      "created_at": "2026-12-09T19:50:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4512,17 +4513,17 @@
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 3,
+        "current_position": 2,
         "previous_position": 2,
-        "position_change": -1,
+        "position_change": 0,
         "comparison_period": "previous_24h",
-        "best_time": 66.051,
-        "previous_best_time": 77.765,
-        "time_improvement": 11.714,
+        "best_time": 62.173,
+        "previous_best_time": 66.051,
+        "time_improvement": 3.878,
         "first_time": 111.337
       },
       "stats": {
-        "pbs": 99,
+        "pbs": 100,
         "tracks_improved": 11,
         "best_improvement_pct": 34.45
       }
@@ -4786,7 +4787,7 @@
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 2,
+        "current_position": 3,
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,

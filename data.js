@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T19:55:03+00:00",
+  "generated_at": "2026-12-09T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1396,7 +1396,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 68.42
+      "ZOUP": 68.5
     },
     "race_to_top": [
       {
@@ -3752,59 +3752,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-12-07T20:20:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🥁 Νταούλι και ζουρνάς για τον **tomahok**: 76.929s στην «SimRushWeek10» - γλέντι ως το πρωί!\nΝταξ, το είδατε - τώρα πηγαίνετε να το φτιάξετε! 🛠️",
-      "tag": "announcement",
-      "id": "rd-93f0bdedd5",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "tomahok"
-      ],
-      "pilot_ids": [
-        "tomahok"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 76.929
-      },
-      "created_at": "2026-12-07T20:20:03+00:00",
-      "expires_at": null
-    },
-    {
-      "date": "2026-12-07T22:40:02+00:00",
-      "text": "🥊 dimbazus vs Agorastos\n🧨 Δύο πιλότοι, μια πίστα, 0.802s διαφορά για 1 μέρες! @dimbazus vs @Agorastos - πόσο ακόμα; 😤",
-      "tag": "announcement",
-      "id": "rd-5fca3bdb8e",
-      "event_type": "DUEL_SUGGEST",
-      "category": "rivalries",
-      "priority": "normal",
-      "pilots": [
-        "dimbazus",
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "dimbazus",
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": null,
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "gap": 0.8019999999999925,
-        "days": 1
-      },
-      "created_at": "2026-12-07T22:40:02+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-08T17:40:05+00:00",
       "text": "[5inch] «SimRushWeek10»\n🪜 Σκάλα ανέβηκε ο **Agorastos**: 96.922s - οι σκαλωσιές έπεσαν πίσω του!\nΤι να σας πω... το #1 δεν θα πάρει το αυτοκίνητο μόνο του! 🚗",
       "tag": "announcement",
@@ -4252,6 +4199,44 @@ const FALLBACK = {
         "time": 62.173
       },
       "created_at": "2026-12-09T19:50:04+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-09T20:00:01+00:00",
+      "text": "📊 ΑΝΑΣΚΟΠΗΣΗ ΕΒΔΟΜΑΔΑΣ — «SimRushWeek10»\n🥇 **ZOUP**  57.521s\n🥈 **DedalosFPV**  62.173s  (+4.652s)\n🥉 **TettixPro**  64.698s  (+7.177s)\n**4.** **tomahok**  76.929s  (+19.408s)\n**5.** **Agorastos**  89.791s  (+32.270s)\n**6.** **dimbazus**  99.058s  (+41.537s)\n**7.** **Liapos**  109.625s  (+52.104s)\n**8.** **mpiskotaki**  117.429s  (+59.908s)\n**9.** **Torque72**  168.822s  (+111.301s)\n\n📈 **Εβδομαδιαία στατιστικά:** 78 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (78).",
+      "tag": "announcement",
+      "id": "rd-7894ea444e",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek10",
+      "class": null,
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-09T20:00:01+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-09T20:00:02+00:00",
+      "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **176** πόντοι\n🥈 TettixPro — **145** πόντοι\n🥉 DedalosFPV — **134** πόντοι\n**4.** Cbeikos — **89** πόντοι\n**5.** Exo_FPV — **86** πόντοι\n**6.** tomahok — **78** πόντοι\n**7.** dimbazus — **52** πόντοι\n**8.** Liapos — **46** πόντοι\n**9.** Agorastos — **46** πόντοι\n**10.** anthunder — **36** πόντοι",
+      "tag": "announcement",
+      "id": "rd-b459a51699",
+      "event_type": "SEASON_STANDINGS",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": "5inch",
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-09T20:00:02+00:00",
       "expires_at": null
     }
   ],

@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-09T02:25:03+00:00",
+  "generated_at": "2026-12-09T02:30:10+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -61,7 +61,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Torque72",
-        "time": 183.319,
+        "time": 168.822,
         "quad": "Bahamut",
         "pilot_id": "torque72"
       }
@@ -1366,10 +1366,10 @@ const FALLBACK = {
         "pilot": "Torque72",
         "class": "5inch",
         "pos": 8,
-        "time": 183.319,
+        "time": 168.822,
         "first_time": 190.385,
-        "prev_time": 190.385,
-        "improvements": 2,
+        "prev_time": 183.319,
+        "improvements": 3,
         "user_id": 454488,
         "pos_24h": null,
         "pos_change_24h": null
@@ -1378,7 +1378,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 50.92
+      "ZOUP": 51.0
     },
     "race_to_top": [
       {
@@ -1407,7 +1407,7 @@ const FALLBACK = {
       },
       {
         "pilot": "Torque72",
-        "improvements": 2
+        "improvements": 3
       },
       {
         "pilot": "ZOUP",
@@ -1493,6 +1493,13 @@ const FALLBACK = {
     ]
   },
   "improvements": [
+    {
+      "pilot": "Torque72",
+      "track": "SimRushWeek10",
+      "time": 168.822,
+      "delta": 14.497,
+      "date": "2026-12-09T04:25:02+02:00"
+    },
     {
       "pilot": "Torque72",
       "track": "SimRushWeek10",
@@ -3585,13 +3592,6 @@ const FALLBACK = {
       "time": 69.205,
       "delta": null,
       "date": "2026-11-05T00:30:02+02:00"
-    },
-    {
-      "pilot": "fpvchucky",
-      "track": "SimRushWeek-5",
-      "time": 116.136,
-      "delta": 3.728,
-      "date": "2026-11-05T00:05:02+02:00"
     }
   ],
   "pilot_stats": {
@@ -3656,9 +3656,9 @@ const FALLBACK = {
       "best_improvement_pct": 14.19
     },
     "Torque72": {
-      "pbs": 20,
+      "pbs": 21,
       "tracks_improved": 5,
-      "best_improvement_pct": 3.71
+      "best_improvement_pct": 7.91
     },
     "Gaston_FPV": {
       "pbs": 5,
@@ -3729,31 +3729,6 @@ const FALLBACK = {
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-07T19:30:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🤏 Τόσο κοντά στο #1... **Agorastos** -> 99.860s στην «SimRushWeek10» - άλλη μία μπαταρία!\nΟ χάρτης έχει ακόμα κρυφά δευτερόλεπτα! 🗺️",
-      "tag": "announcement",
-      "id": "rd-86dfc97f56",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 99.86
-      },
-      "created_at": "2026-12-07T19:30:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-07T20:00:02+00:00",
       "text": "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek10»\n🥇 **ZOUP**  57.521s\n🥈 **tomahok**  85.937s  (+28.416s)\n🥉 **dimbazus**  99.058s  (+41.537s)\n**4.** **Agorastos**  99.860s  (+42.339s)\n**5.** **mpiskotaki**  117.429s  (+59.908s)\n\n📈 **Εβδομαδιαία στατιστικά:** 78 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (78).",
@@ -4218,6 +4193,31 @@ const FALLBACK = {
         "time": 183.319
       },
       "created_at": "2026-12-09T02:20:08+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-09T02:25:03+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎩 Ο μάγος **Torque72** εξαφάνισε χρόνο — άφησε μόνο 168.822s! Χειροκρότημα! 🐇\nΗ πίστα γελάει με τους διστακτικούς! 😏",
+      "tag": "announcement",
+      "id": "rd-e64795abd3",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Torque72"
+      ],
+      "pilot_ids": [
+        "torque72"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 168.822
+      },
+      "created_at": "2026-12-09T02:25:03+00:00",
       "expires_at": null
     }
   ],
@@ -4829,15 +4829,15 @@ const FALLBACK = {
         "previous_position": null,
         "position_change": null,
         "comparison_period": null,
-        "best_time": 183.319,
-        "previous_best_time": 190.385,
-        "time_improvement": 7.066,
+        "best_time": 168.822,
+        "previous_best_time": 183.319,
+        "time_improvement": 14.497,
         "first_time": 190.385
       },
       "stats": {
-        "pbs": 20,
+        "pbs": 21,
         "tracks_improved": 5,
-        "best_improvement_pct": 3.71
+        "best_improvement_pct": 7.91
       }
     },
     "zoup": {

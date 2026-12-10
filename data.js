@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-10T17:30:03+00:00",
+  "generated_at": "2026-12-10T17:35:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1317,8 +1317,8 @@ const FALLBACK = {
         "prev_time": 67.168,
         "improvements": 2,
         "user_id": 372096,
-        "pos_24h": null,
-        "pos_change_24h": null
+        "pos_24h": 3,
+        "pos_change_24h": 0
       },
       {
         "pilot": "tomahok",
@@ -1329,8 +1329,8 @@ const FALLBACK = {
         "prev_time": 81.335,
         "improvements": 8,
         "user_id": 17641,
-        "pos_24h": 3,
-        "pos_change_24h": -1
+        "pos_24h": 4,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Agorastos",
@@ -1341,8 +1341,8 @@ const FALLBACK = {
         "prev_time": 94.95,
         "improvements": 14,
         "user_id": 128161,
-        "pos_24h": 4,
-        "pos_change_24h": -1
+        "pos_24h": 5,
+        "pos_change_24h": 0
       },
       {
         "pilot": "dimbazus",
@@ -1353,8 +1353,8 @@ const FALLBACK = {
         "prev_time": 99.058,
         "improvements": 7,
         "user_id": 309918,
-        "pos_24h": 5,
-        "pos_change_24h": -1
+        "pos_24h": 6,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Liapos",
@@ -1365,8 +1365,8 @@ const FALLBACK = {
         "prev_time": 115.32,
         "improvements": 4,
         "user_id": 155181,
-        "pos_24h": 6,
-        "pos_change_24h": -1
+        "pos_24h": 7,
+        "pos_change_24h": 0
       },
       {
         "pilot": "mpiskotaki",
@@ -1377,8 +1377,8 @@ const FALLBACK = {
         "prev_time": 118.963,
         "improvements": 4,
         "user_id": 320097,
-        "pos_24h": 7,
-        "pos_change_24h": -1
+        "pos_24h": 8,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Torque72",
@@ -1389,14 +1389,14 @@ const FALLBACK = {
         "prev_time": 183.319,
         "improvements": 3,
         "user_id": 454488,
-        "pos_24h": 8,
-        "pos_change_24h": -1
+        "pos_24h": 9,
+        "pos_change_24h": 0
       }
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 90.0
+      "ZOUP": 90.08
     },
     "race_to_top": [
       {
@@ -4393,8 +4393,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 5,
-        "previous_position": 4,
-        "position_change": -1,
+        "previous_position": 5,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 89.791,
         "previous_best_time": 94.95,
@@ -4545,8 +4545,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 6,
-        "previous_position": 5,
-        "position_change": -1,
+        "previous_position": 6,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 96.18,
         "previous_best_time": 99.058,
@@ -4682,8 +4682,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 7,
-        "previous_position": 6,
-        "position_change": -1,
+        "previous_position": 7,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 109.625,
         "previous_best_time": 115.32,
@@ -4719,8 +4719,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 8,
-        "previous_position": 7,
-        "position_change": -1,
+        "previous_position": 8,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 117.429,
         "previous_best_time": 118.963,
@@ -4782,9 +4782,9 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 3,
-        "previous_position": null,
-        "position_change": null,
-        "comparison_period": null,
+        "previous_position": 3,
+        "position_change": 0,
+        "comparison_period": "previous_24h",
         "best_time": 64.698,
         "previous_best_time": 67.168,
         "time_improvement": 2.47,
@@ -4819,8 +4819,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 4,
-        "previous_position": 3,
-        "position_change": -1,
+        "previous_position": 4,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 76.929,
         "previous_best_time": 81.335,
@@ -4856,8 +4856,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 9,
-        "previous_position": 8,
-        "position_change": -1,
+        "previous_position": 9,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 168.822,
         "previous_best_time": 183.319,

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-10T20:45:02+00:00",
+  "generated_at": "2026-12-10T20:50:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1387,7 +1387,7 @@
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 93.25
+      "ZOUP": 93.33
     },
     "race_to_top": [
       {

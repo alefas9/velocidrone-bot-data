@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-10T19:45:03+00:00",
+  "generated_at": "2026-12-10T19:50:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1305,8 +1305,8 @@ const FALLBACK = {
         "prev_time": 66.051,
         "improvements": 6,
         "user_id": 387184,
-        "pos_24h": 3,
-        "pos_change_24h": 1
+        "pos_24h": 2,
+        "pos_change_24h": 0
       },
       {
         "pilot": "TettixPro",
@@ -1317,8 +1317,8 @@ const FALLBACK = {
         "prev_time": 67.168,
         "improvements": 2,
         "user_id": 372096,
-        "pos_24h": 2,
-        "pos_change_24h": -1
+        "pos_24h": 3,
+        "pos_change_24h": 0
       },
       {
         "pilot": "tomahok",
@@ -1396,7 +1396,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 92.25
+      "ZOUP": 92.33
     },
     "race_to_top": [
       {
@@ -3713,17 +3713,7 @@ const FALLBACK = {
     },
     "week": 10
   },
-  "hot_battles": [
-    {
-      "leader": "TettixPro",
-      "chaser": "DedalosFPV",
-      "gap": 1.353,
-      "days": 0,
-      "class": "5inch",
-      "opened": true,
-      "was_gap": 1.353
-    }
-  ],
+  "hot_battles": [],
   "track_reveal": {
     "track": "SimRushWeek10",
     "track_id": 41596,
@@ -4499,8 +4489,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 2,
-        "previous_position": 3,
-        "position_change": 1,
+        "previous_position": 2,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 62.173,
         "previous_best_time": 66.051,
@@ -4773,8 +4763,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 3,
-        "previous_position": 2,
-        "position_change": -1,
+        "previous_position": 3,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 64.698,
         "previous_best_time": 67.168,

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-11T02:45:03+00:00",
+  "generated_at": "2026-12-11T02:50:07+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -43,6 +43,12 @@
         "time": 96.18,
         "quad": "Bahamut",
         "pilot_id": "dimbazus"
+      },
+      {
+        "pilot": "Cbeikos",
+        "time": 97.759,
+        "quad": "Bahamut",
+        "pilot_id": "cbeikos"
       },
       {
         "pilot": "Liapos",
@@ -1348,46 +1354,58 @@
         "pos_change_24h": 0
       },
       {
-        "pilot": "Liapos",
+        "pilot": "Cbeikos",
         "class": "5inch",
         "pos": 7,
+        "time": 97.759,
+        "first_time": 97.759,
+        "prev_time": null,
+        "improvements": 1,
+        "user_id": 258063,
+        "pos_24h": null,
+        "pos_change_24h": null
+      },
+      {
+        "pilot": "Liapos",
+        "class": "5inch",
+        "pos": 8,
         "time": 109.625,
         "first_time": 129.067,
         "prev_time": 115.32,
         "improvements": 4,
         "user_id": 155181,
         "pos_24h": 7,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       },
       {
         "pilot": "mpiskotaki",
         "class": "5inch",
-        "pos": 8,
+        "pos": 9,
         "time": 117.429,
         "first_time": 146.504,
         "prev_time": 118.963,
         "improvements": 4,
         "user_id": 320097,
         "pos_24h": 8,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       },
       {
         "pilot": "Torque72",
         "class": "5inch",
-        "pos": 9,
+        "pos": 10,
         "time": 168.822,
         "first_time": 190.385,
         "prev_time": 183.319,
         "improvements": 3,
         "user_id": 454488,
         "pos_24h": 9,
-        "pos_change_24h": 0
+        "pos_change_24h": -1
       }
     ],
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 99.25
+      "ZOUP": 99.33
     },
     "race_to_top": [
       {
@@ -1424,6 +1442,10 @@
       },
       {
         "pilot": "ZOUP",
+        "improvements": 1
+      },
+      {
+        "pilot": "Cbeikos",
         "improvements": 1
       }
     ]
@@ -1506,6 +1528,13 @@
     ]
   },
   "improvements": [
+    {
+      "pilot": "Cbeikos",
+      "track": "SimRushWeek10",
+      "time": 97.759,
+      "delta": null,
+      "date": "2026-12-11T04:45:02+02:00"
+    },
     {
       "pilot": "dimbazus",
       "track": "SimRushWeek10",
@@ -3598,13 +3627,6 @@
       "time": 93.819,
       "delta": null,
       "date": "2026-11-07T13:25:02+00:00"
-    },
-    {
-      "pilot": "Liapos",
-      "track": "SimRushWeek-5",
-      "time": 56.973,
-      "delta": 1.161,
-      "date": "2026-11-05T15:35:02+02:00"
     }
   ],
   "pilot_stats": {
@@ -3659,8 +3681,8 @@
       "best_improvement_pct": null
     },
     "Cbeikos": {
-      "pbs": 68,
-      "tracks_improved": 8,
+      "pbs": 69,
+      "tracks_improved": 9,
       "best_improvement_pct": 20.38
     },
     "Bakarim": {
@@ -3704,7 +3726,16 @@
     },
     "week": 10
   },
-  "hot_battles": [],
+  "hot_battles": [
+    {
+      "leader": "dimbazus",
+      "chaser": "Cbeikos",
+      "gap": 1.579,
+      "days": 0,
+      "class": "5inch",
+      "opened": false
+    }
+  ],
   "track_reveal": {
     "track": "SimRushWeek10",
     "track_id": 41596,
@@ -3723,31 +3754,6 @@
     }
   },
   "race_director_messages": [
-    {
-      "date": "2026-12-08T17:45:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🎩 Ο μάγος **Agorastos** εξαφάνισε χρόνο — άφησε μόνο 94.950s! Χειροκρότημα! 🐇",
-      "tag": "announcement",
-      "id": "rd-c05e82b998",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Agorastos"
-      ],
-      "pilot_ids": [
-        "agorastos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 94.95
-      },
-      "created_at": "2026-12-08T17:45:03+00:00",
-      "expires_at": null
-    },
     {
       "date": "2026-12-08T17:50:04+00:00",
       "text": "[5inch] «SimRushWeek10»\n🛺 Με σινιάλο και γκαζιές: ο **Agorastos** έκοψε 89.791s στην «SimRushWeek10»!",
@@ -4210,6 +4216,31 @@
       },
       "created_at": "2026-12-09T21:00:03+00:00",
       "expires_at": null
+    },
+    {
+      "date": "2026-12-11T02:45:04+00:00",
+      "text": "[5inch] «SimRushWeek10»\n🎵 Νέο hit από τον **Cbeikos**: 97.759s στην «SimRushWeek10»!",
+      "tag": "announcement",
+      "id": "rd-457e5e1795",
+      "event_type": "PERSONAL",
+      "category": "timing",
+      "priority": "normal",
+      "pilots": [
+        "Cbeikos"
+      ],
+      "pilot_ids": [
+        "cbeikos"
+      ],
+      "track": "SimRushWeek10",
+      "class": "5inch",
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {
+        "time": 97.759
+      },
+      "created_at": "2026-12-11T02:45:04+00:00",
+      "expires_at": null
     }
   ],
   "avatars": {},
@@ -4450,10 +4481,21 @@
         "comparison_period": "previous_completed_week",
         "comparison_reference": "SimRushWeek9"
       },
-      "current_week": null,
+      "current_week": {
+        "track": "SimRushWeek10",
+        "class": "5inch",
+        "current_position": 7,
+        "previous_position": null,
+        "position_change": null,
+        "comparison_period": null,
+        "best_time": 97.759,
+        "previous_best_time": null,
+        "time_improvement": null,
+        "first_time": 97.759
+      },
       "stats": {
-        "pbs": 68,
-        "tracks_improved": 8,
+        "pbs": 69,
+        "tracks_improved": 9,
         "best_improvement_pct": 20.38
       }
     },
@@ -4653,9 +4695,9 @@
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 7,
+        "current_position": 8,
         "previous_position": 7,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 109.625,
         "previous_best_time": 115.32,
@@ -4690,9 +4732,9 @@
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 8,
+        "current_position": 9,
         "previous_position": 8,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 117.429,
         "previous_best_time": 118.963,
@@ -4827,9 +4869,9 @@
       "current_week": {
         "track": "SimRushWeek10",
         "class": "5inch",
-        "current_position": 9,
+        "current_position": 10,
         "previous_position": 9,
-        "position_change": 0,
+        "position_change": -1,
         "comparison_period": "previous_24h",
         "best_time": 168.822,
         "previous_best_time": 183.319,

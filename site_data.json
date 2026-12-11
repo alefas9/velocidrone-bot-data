@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-11T20:50:02+00:00",
+  "generated_at": "2026-12-11T20:55:02+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1510,7 +1510,7 @@
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 117.33
+      "ZOUP": 117.42
     },
     "race_to_top": [
       {
@@ -3869,31 +3869,6 @@
   },
   "race_director_messages": [
     {
-      "date": "2026-12-08T22:05:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🎷 Τα σαξόφωνα κλαίνε: ο **Liapos** με 129.067s - τόσο γλυκιά η νίκη!",
-      "tag": "announcement",
-      "id": "rd-b98b5a0d8f",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 129.067
-      },
-      "created_at": "2026-12-08T22:05:03+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-08T22:10:03+00:00",
       "text": "[5inch] «SimRushWeek10»\n🎉 Γλέντι στην «SimRushWeek10»: ο **Liapos** με 121.877s - τα τραπέζια στρώθηκαν!",
       "tag": "announcement",
@@ -4324,6 +4299,25 @@
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-12-11T20:37:00+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-11T20:51:37+00:00",
+      "text": "🎅🎁 **SECRET SANTA TRACK!**\n\nΆλλοι στο Secret Santa παίρνουν κάλτσες. Εσείς θα πάρετε πίστα.\nΚαι, όπως με τις κάλτσες, κανείς δεν υποσχέθηκε ότι θα σας αρέσει.\n\nΟ Race Director ξέρει. Δεν λέει. Και, ειλικρινά, απολαμβάνει υπερβολικά τον πανικό.\n\nΜέχρι το μεγάλο ξετύλιγμα: μαντέψτε, ιδρώστε και ετοιμάστε δικαιολογίες.\nΘα τις χρειαστείτε. 🏁🔥\n\n📌 Το Week 10 έκλεισε μία μέρα νωρίτερα, ώστε αύριο να βρεθούμε όλοι στον αγώνα.",
+      "tag": "announcement",
+      "id": "rd-d73e51b3a7",
+      "event_type": "unknown",
+      "category": "general",
+      "priority": "normal",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": null,
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-11T20:51:37+00:00",
       "expires_at": null
     }
   ],

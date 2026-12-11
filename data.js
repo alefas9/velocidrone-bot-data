@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-11T19:55:03+00:00",
+  "generated_at": "2026-12-11T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1414,7 +1414,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 116.42
+      "ZOUP": 116.5
     },
     "race_to_top": [
       {
@@ -3773,31 +3773,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-12-08T19:15:05+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🎺 Σάλπιγγα ρεκόρ για τον **DedalosFPV**: 111.337s στην «SimRushWeek10» - ξύπνησε ολόκληρο χωριό!\nΤο #1 έχει μοναξιά - πήγαινέ το! 🫂",
-      "tag": "announcement",
-      "id": "rd-f8de6395ad",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "DedalosFPV"
-      ],
-      "pilot_ids": [
-        "dedalosfpv"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 111.337
-      },
-      "created_at": "2026-12-08T19:15:05+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-08T19:20:05+00:00",
       "text": "[5inch] «SimRushWeek10»\n🧈 Βούτυρο στα γκάζια: **DedalosFPV** -> 95.422s στην «SimRushWeek10»!",
       "tag": "announcement",
@@ -4167,10 +4142,10 @@ const FALLBACK = {
       "expires_at": null
     },
     {
-      "date": "2026-12-09T20:00:02+00:00",
+      "date": "2026-12-11T20:00:02+00:00",
       "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **176** πόντοι\n🥈 TettixPro — **145** πόντοι\n🥉 DedalosFPV — **134** πόντοι\n**4.** Cbeikos — **89** πόντοι\n**5.** Exo_FPV — **86** πόντοι\n**6.** tomahok — **78** πόντοι\n**7.** dimbazus — **52** πόντοι\n**8.** Liapos — **46** πόντοι\n**9.** Agorastos — **46** πόντοι\n**10.** anthunder — **36** πόντοι",
       "tag": "announcement",
-      "id": "rd-b459a51699",
+      "id": "rd-5376eccb1b",
       "event_type": "SEASON_STANDINGS",
       "category": "championship",
       "priority": "high",
@@ -4182,7 +4157,7 @@ const FALLBACK = {
       "season": 2026,
       "related_duel_id": null,
       "metadata": {},
-      "created_at": "2026-12-09T20:00:02+00:00",
+      "created_at": "2026-12-11T20:00:02+00:00",
       "expires_at": null
     },
     {
@@ -4258,6 +4233,25 @@ const FALLBACK = {
         "time": 89.036
       },
       "created_at": "2026-12-11T02:50:10+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-11T20:00:01+00:00",
+      "text": "📰 ΤΑ ΝΕΑ ΤΗΣ ΠΙΣΤΑΣ — «SimRushWeek10»\n🥇 **ZOUP**  57.521s\n🥈 **DedalosFPV**  62.173s  (+4.652s)\n🥉 **TettixPro**  64.698s  (+7.177s)\n**4.** **tomahok**  76.929s  (+19.408s)\n**5.** **Cbeikos**  89.036s  (+31.515s)\n**6.** **Agorastos**  89.791s  (+32.270s)\n**7.** **dimbazus**  96.180s  (+38.659s)\n**8.** **Liapos**  109.625s  (+52.104s)\n**9.** **mpiskotaki**  117.429s  (+59.908s)\n**10.** **Torque72**  168.822s  (+111.301s)\n\n📈 **Εβδομαδιαία στατιστικά:** 79 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (79).",
+      "tag": "announcement",
+      "id": "rd-89cbef7704",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek10",
+      "class": null,
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-11T20:00:01+00:00",
       "expires_at": null
     }
   ],

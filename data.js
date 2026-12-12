@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-12T02:45:03+00:00",
+  "generated_at": "2026-12-12T02:50:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1452,8 +1452,8 @@ const FALLBACK = {
         "prev_time": 97.759,
         "improvements": 2,
         "user_id": 258063,
-        "pos_24h": 7,
-        "pos_change_24h": 2
+        "pos_24h": 5,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Agorastos",
@@ -1464,8 +1464,8 @@ const FALLBACK = {
         "prev_time": 94.95,
         "improvements": 14,
         "user_id": 128161,
-        "pos_24h": 5,
-        "pos_change_24h": -1
+        "pos_24h": 6,
+        "pos_change_24h": 0
       },
       {
         "pilot": "dimbazus",
@@ -1476,8 +1476,8 @@ const FALLBACK = {
         "prev_time": 99.058,
         "improvements": 7,
         "user_id": 309918,
-        "pos_24h": 6,
-        "pos_change_24h": -1
+        "pos_24h": 7,
+        "pos_change_24h": 0
       },
       {
         "pilot": "Liapos",
@@ -1519,7 +1519,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 123.25
+      "ZOUP": 123.33
     },
     "race_to_top": [
       {
@@ -4513,8 +4513,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 6,
-        "previous_position": 5,
-        "position_change": -1,
+        "previous_position": 6,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 89.791,
         "previous_best_time": 94.95,
@@ -4602,8 +4602,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 5,
-        "previous_position": 7,
-        "position_change": 2,
+        "previous_position": 5,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 89.036,
         "previous_best_time": 97.759,
@@ -4676,8 +4676,8 @@ const FALLBACK = {
         "track": "SimRushWeek10",
         "class": "5inch",
         "current_position": 7,
-        "previous_position": 6,
-        "position_change": -1,
+        "previous_position": 7,
+        "position_change": 0,
         "comparison_period": "previous_24h",
         "best_time": 96.18,
         "previous_best_time": 99.058,

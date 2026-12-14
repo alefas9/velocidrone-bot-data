@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "generated_at": "2026-12-14T19:55:03+00:00",
+  "generated_at": "2026-12-14T20:00:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1510,7 +1510,7 @@
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 188.42
+      "ZOUP": 188.5
     },
     "race_to_top": [
       {
@@ -3860,31 +3860,6 @@
   },
   "race_director_messages": [
     {
-      "date": "2026-12-08T22:10:03+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🎉 Γλέντι στην «SimRushWeek10»: ο **Liapos** με 121.877s - τα τραπέζια στρώθηκαν!",
-      "tag": "announcement",
-      "id": "rd-75d6c25803",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 121.877
-      },
-      "created_at": "2026-12-08T22:10:03+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-08T23:55:04+00:00",
       "text": "[5inch] «SimRushWeek10»\n🪑 Ο **Liapos** κάθισε στη θέση του οδηγού: 115.320s - ο συνοδηγός κρατούσε το ρολόι!",
       "tag": "announcement",
@@ -4309,6 +4284,25 @@
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-12-11T20:51:37+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-14T20:00:02+00:00",
+      "text": "🎬 ΕΝΔΙΑΜΕΣΟ ΣΗΜΕΙΩΜΑ — «SimRushWeek10»\n🥇 **ZOUP**  57.521s\n🥈 **DedalosFPV**  62.173s  (+4.652s)\n🥉 **TettixPro**  64.698s  (+7.177s)\n**4.** **tomahok**  76.929s  (+19.408s)\n**5.** **Cbeikos**  89.036s  (+31.515s)\n**6.** **Agorastos**  89.791s  (+32.270s)\n**7.** **dimbazus**  96.180s  (+38.659s)\n**8.** **Liapos**  109.625s  (+52.104s)\n**9.** **mpiskotaki**  117.429s  (+59.908s)\n**10.** **Torque72**  168.822s  (+111.301s)\n\n📈 **Εβδομαδιαία στατιστικά:** 79 νέα ρεκόρ συνολικά - πιο ενεργός ο **dimbazus** (79).",
+      "tag": "announcement",
+      "id": "rd-a27c4b1986",
+      "event_type": "WEEK_RECAP",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": "SimRushWeek10",
+      "class": null,
+      "week": 10,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-14T20:00:02+00:00",
       "expires_at": null
     }
   ],

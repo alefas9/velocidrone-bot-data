@@ -9,7 +9,7 @@ const DATA_URL = "https://raw.githubusercontent.com/alefas9/velocidrone-bot-data
 
 const FALLBACK = {
   "schema_version": "2.1",
-  "generated_at": "2026-12-14T20:00:03+00:00",
+  "generated_at": "2026-12-14T20:05:03+00:00",
   "season": 2026,
   "current_track": "SimRushWeek10",
   "week_no": 10,
@@ -1519,7 +1519,7 @@ const FALLBACK = {
     "hours_at_top": {
       "Agorastos": 7.0,
       "tomahok": 4.0,
-      "ZOUP": 188.5
+      "ZOUP": 188.58
     },
     "race_to_top": [
       {
@@ -3869,31 +3869,6 @@ const FALLBACK = {
   },
   "race_director_messages": [
     {
-      "date": "2026-12-08T23:55:04+00:00",
-      "text": "[5inch] «SimRushWeek10»\n🪑 Ο **Liapos** κάθισε στη θέση του οδηγού: 115.320s - ο συνοδηγός κρατούσε το ρολόι!",
-      "tag": "announcement",
-      "id": "rd-21985e55c1",
-      "event_type": "PERSONAL",
-      "category": "timing",
-      "priority": "normal",
-      "pilots": [
-        "Liapos"
-      ],
-      "pilot_ids": [
-        "liapos"
-      ],
-      "track": "SimRushWeek10",
-      "class": "5inch",
-      "week": 10,
-      "season": 2026,
-      "related_duel_id": null,
-      "metadata": {
-        "time": 115.32
-      },
-      "created_at": "2026-12-08T23:55:04+00:00",
-      "expires_at": null
-    },
-    {
       "date": "2026-12-09T00:05:04+00:00",
       "text": "[5inch] «SimRushWeek10»\n🗞️ Από αύριο στα πρωτοσέλιδα: **Liapos** - 109.625s στην «SimRushWeek10»!",
       "tag": "announcement",
@@ -4312,6 +4287,25 @@ const FALLBACK = {
       "related_duel_id": null,
       "metadata": {},
       "created_at": "2026-12-14T20:00:02+00:00",
+      "expires_at": null
+    },
+    {
+      "date": "2026-12-14T20:00:04+00:00",
+      "text": "🏆 Βαθμολογία σεζόν [5inch]\n🥇 ZOUP — **201** πόντοι\n🥈 TettixPro — **160** πόντοι\n🥉 DedalosFPV — **152** πόντοι\n**4.** Cbeikos — **99** πόντοι\n**5.** tomahok — **90** πόντοι\n**6.** Exo_FPV — **86** πόντοι\n**7.** dimbazus — **58** πόντοι\n**8.** Agorastos — **54** πόντοι\n**9.** Liapos — **50** πόντοι\n**10.** anthunder — **36** πόντοι",
+      "tag": "announcement",
+      "id": "rd-318f1f6d9d",
+      "event_type": "SEASON_STANDINGS",
+      "category": "championship",
+      "priority": "high",
+      "pilots": [],
+      "pilot_ids": [],
+      "track": null,
+      "class": "5inch",
+      "week": null,
+      "season": 2026,
+      "related_duel_id": null,
+      "metadata": {},
+      "created_at": "2026-12-14T20:00:04+00:00",
       "expires_at": null
     }
   ],
